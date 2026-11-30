@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>GharKhojoNa – Team Panel</title>
+<meta name="robots" content="noindex, nofollow"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+<style>
+  :root{--accent:#1d6fa4;--accent-dark:#154f78;--warn:#c8651b;--dark:#181410;--surface:#f4f8fb;--card:#fff;--muted:#7a6f8a;--border:#dfe6ee;--pending:#e6a20a;--pending-bg:#fff8e6;--live:#2a8a4a;--live-bg:#eaf7ef;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'DM Sans',sans-serif;background:var(--surface);color:var(--dark);min-height:100vh;}
+  .wrap{max-width:760px;margin:0 auto;padding:22px 16px 60px;}
+  .topbar{display:flex;align-items:center;gap:10px;margin-bottom:22px;}
+  .topbar .logo{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--accent);}
+  .topbar .logo span{color:var(--warn);}
+  .topbar .sub{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:-2px;}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;margin-bottom:18px;box-shadow:0 4px 18px rgba(20,40,70,.05);}
+  label{display:block;font-size:.72rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;}
+  input,select,textarea{width:100%;border:1.5px solid var(--border);border-radius:8px;padding:10px 12px;font-size:.88rem;font-family:'DM Sans',sans-serif;color:var(--dark);background:#fff;outline:none;}
+  input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(29,111,164,.12);}
+  .btn{border:none;border-radius:8px;padding:11px 20px;font-weight:700;font-size:.88rem;cursor:pointer;font-family:'DM Sans',sans-serif;}
+  .btn-accent{background:var(--accent);color:#fff;}
+  .btn-accent:hover{background:var(--accent-dark);}
+  .btn-ghost{background:#fff;border:1.5px solid var(--border);color:var(--dark);}
+  .btn-danger{background:#fdf0f0;color:#c0392b;border:1.5px solid #f0c8c8;}
+  .row{display:grid;gap:12px;margin-bottom:14px;}
+  .row.g2{grid-template-columns:1fr 1fr;}
+  .row.g3{grid-template-columns:1fr 1fr 1fr;}
+  @media(max-width:600px){.row.g2,.row.g3{grid-template-columns:1fr;}}
+  .hint{font-size:.7rem;color:var(--muted);margin-top:4px;}
+
+  /* Gate screens */
+  #gateWrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;}
+  .gate-card{max-width:380px;width:100%;background:var(--card);border-radius:16px;padding:32px 26px;box-shadow:0 20px 60px rgba(20,40,70,.12);text-align:center;}
+  .gate-icon{width:56px;height:56px;border-radius:14px;background:rgba(29,111,164,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.5rem;color:var(--accent);}
+  .gate-title{font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:6px;}
+  .gate-sub{font-size:.82rem;color:var(--muted);margin-bottom:20px;line-height:1.5;}
+  .gate-error{color:#c0392b;font-size:.8rem;margin-top:10px;min-height:16px;}
+
+  /* Status pills */
+  .pill{display:inline-flex;align-items:center;gap:5px;font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:20px;}
+  .pill-pending{background:var(--pending-bg);color:#8a6000;}
+  .pill-live{background:var(--live-bg);color:var(--live);}
+  .pill-removed{background:#fdf0f0;color:#c0392b;}
+
+  .sub-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--border);border-radius:10px;margin-bottom:8px;}
+  .sub-item .ttl{font-weight:600;font-size:.86rem;}
+  .sub-item .meta{font-size:.74rem;color:var(--muted);margin-top:2px;}
+
+  .section-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;}
+  .section-hd h2{font-family:'Playfair Display',serif;font-size:1.05rem;}
+
+  #toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--dark);color:#fff;padding:11px 20px;border-radius:9px;font-size:.85rem;font-weight:600;opacity:0;transition:all .3s;pointer-events:none;z-index:9999;}
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  .remove-list{max-height:260px;overflow-y:auto;}
+</style>
+</head>
+<body>
+
+<!-- ══════════════ GATE: team member login ══════════════ -->
+<div id="gateWrap">
+  <div class="gate-card">
+    <div class="gate-icon"><i class="bi bi-shield-lock"></i></div>
+    <div class="gate-title">Team Panel Login</div>
+    <div id="gateStep1">
+      <div class="gate-sub">Sign in with the username and password given to you by the owner.</div>
+      <div style="text-align:left;margin-bottom:12px;">
+        <label style="display:block;font-size:.72rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Username</label>
+        <input type="text" id="userInput" placeholder="e.g. rajat" autocomplete="username" onkeydown="if(event.key==='Enter')document.getElementById('passInput').focus()">
+      </div>
+      <div style="text-align:left;">
+        <label style="display:block;font-size:.72rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Password</label>
+        <input type="password" id="passInput" placeholder="••••••••••" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLogin()">
+      </div>
+      <button class="btn btn-accent" style="width:100%;margin-top:14px;" onclick="doLogin()">Log In</button>
+      <div class="gate-error" id="passError"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ MAIN PANEL (shown after login) ══════════════ -->
+<div class="wrap" id="mainPanel" style="display:none;">
+  <div class="topbar">
+    <div>
+      <div class="logo"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa<span> · Team</span></div>
+      <div class="sub" id="whoAmI">—</div>
+    </div>
+    <div style="margin-left:auto;">
+      <button class="btn btn-ghost" onclick="doLogout()"><i class="bi bi-box-arrow-right me-1"></i>Log out</button>
+    </div>
+  </div>
+
+  <div class="card" style="background:var(--pending-bg);border-color:#f2dd9c;">
+    <i class="bi bi-info-circle me-1"></i>
+    Anything you add here is saved as <strong>Pending</strong>. It will be developed by the Website developer before it appears on the public website.
+  </div>
+
+  <!-- ADD PROPERTY -->
+  <div class="card">
+    <div class="section-hd"><h2><i class="bi bi-plus-circle me-1"></i>Add a Property</h2></div>
+    <div class="row g2">
+      <div><label>Property Title *</label><input type="text" id="fTitle" placeholder="e.g. 2 BHK Flat – KW Srishti"></div>
+      <div><label>Price *</label><input type="text" id="fPrice" placeholder="e.g. ₹45 Lakh or ₹12,000/mo"></div>
+    </div>
+    <div class="row g3">
+      <div><label>Location *</label><input type="text" id="fLoc" placeholder="e.g. KW Srishti, Rajnagar Extension"></div>
+      <div>
+        <label>Society / Project Name *</label>
+        <input type="text" id="fSociety" list="societyList">
+        <datalist id="societyList">
+          <option value="KW Srishti"></option><option value="SG Grand Rajnagar Extension"></option>
+          <option value="SCC Sapphire Rajnagar Extn."></option><option value="MCC Signature Heights"></option>
+          <option value="River Heights"></option><option value="Ajnara Integrity"></option>
+          <option value="Ajnara Fragrance"></option><option value="VVIP Addresses"></option>
+          <option value="VVIP Mangal"></option><option value="Charms Castle"></option>
+          <option value="Charms County"></option><option value="SVP Gulmohur Garden"></option>
+          <option value="Uninav Heights"></option><option value="Uninav Residena"></option>
+          <option value="Vasu Fortune Residency"></option>
+          <option value="Techman Moti Residency"></option><option value="Mahagun Puram"></option>
+          <option value="Migsun Roof"></option><option value="Migsun Migente"></option>
+          <option value="JKG Palm Resort"></option><option value="KDP Grand Savanna"></option>
+          <option value="LR Bluemoon Homes"></option><option value="Nilaya Greens"></option>
+          <option value="Proview Officer City"></option><option value="Gaurs Cascades"></option>
+          <option value="Mittal Rajnagar Residency"></option><option value="KW Delhi 6 Mall"></option>
+          <option value="VVIP Style Mall"></option><option value="The Great Northern Bazaar (GNB Mall)"></option>
+          <option value="City Centre Raj Nagar Extension"></option><option value="ANSA City Center"></option>
+          <option value="Charms 58 High Street"></option><option value="AVS City Palace"></option>
+          <option value="AVS City Square"></option>
+        </datalist>
+      </div>
+      <div>
+        <label>Property Type</label>
+        <select id="fType"><option value="residential">Residential</option><option value="commercial">Commercial</option></select>
+      </div>
+    </div>
+    <div class="row g3">
+      <div>
+        <label>Category</label>
+        <select id="fCat"><option value="buy">For Sale</option><option value="rent">For Rent</option><option value="new">New Launch</option></select>
+      </div>
+      <div><label>BHK / Config</label><input type="text" id="fBhk" placeholder="2 BHK"></div>
+      <div><label>Area (sq.ft)</label><input type="text" id="fArea" placeholder="1,050"></div>
+    </div>
+    <div class="row g2">
+      <div><label>Floor</label><input type="text" id="fFloor" placeholder="5th Floor"></div>
+      <div>
+        <label>Badge Label</label>
+        <select id="fBadge">
+          <option value="buy">For Sale (green)</option><option value="rent">For Rent (blue)</option>
+          <option value="new">New Launch (orange)</option><option value="hot">Hot (yellow)</option>
+          <option value="comm">Commercial (purple)</option>
+        </select>
+      </div>
+    </div>
+    <div class="row" style="margin-bottom:14px;">
+      <div><label>Description (optional)</label><textarea id="fDesc" rows="2" placeholder="Highlights, furnishing status, key features..."></textarea></div>
+    </div>
+    <div class="row" style="margin-bottom:14px;">
+      <div><label>Main Image * — Google Drive share link or direct URL</label><input type="url" id="fImg" placeholder="Paste Google Drive share link or direct image URL"></div>
+    </div>
+    <div class="row" style="margin-bottom:14px;">
+      <div><label>Extra Images — one link per line</label><textarea id="fImgExtra" rows="3" placeholder="Paste Google Drive links or direct URLs (one per line)"></textarea></div>
+    </div>
+    <div class="row g2">
+      <div><label>YouTube Video (optional)</label><input type="url" id="fYt" placeholder="Paste any YouTube link"></div>
+    </div>
+    <button class="btn btn-accent" id="submitBtn" onclick="submitProperty()" style="width:100%;"><i class="bi bi-send-check me-1"></i>Submit for Approval</button>
+  </div>
+
+  <!-- MY SUBMISSIONS -->
+  <div class="card">
+    <div class="section-hd"><h2><i class="bi bi-clock-history me-1"></i>My Submissions</h2></div>
+    <div id="mySubmissions"><div class="hint">Loading…</div></div>
+  </div>
+
+  <!-- REMOVE A LISTING -->
+  <div class="card">
+    <div class="section-hd"><h2><i class="bi bi-dash-circle me-1"></i>Remove My Live Listing</h2></div>
+    <div class="hint" style="margin-bottom:10px;">You can only remove live listings posted by you. Removed listings are hidden from the public site and kept in the database so the owner can reactivate them anytime.</div>
+    <input type="text" id="removeSearch" placeholder="Search your live listings by title or society…" oninput="renderRemovableList()" style="margin-bottom:10px;">
+    <div class="remove-list" id="removeList"></div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+// ══════════════════════════════════════════════════════
+// SAME deployed Apps Script Web App URL used by index.html
+// ══════════════════════════════════════════════════════
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGkht2SeK9sbfTAJBTNjsAup4G-Q2rlo-BS3NGd6wQ5fgHMvR/exec';
+// Shared key that lets the team panel talk to the Google script (must match TEAM_KEY in google-apps-script-v5.js)
+const TEAM_KEY = '3M9Kzd-2xwFJEvcg7LLec_mA';
+
+// ══════════════════════════════════════════════════════
+// TEAM MEMBER CREDENTIALS
+// ══════════════════════════════════════════════════════
+const TEAM_MEMBERS = [
+  { username: 'rajat', name: 'Rajat', passHash: 'e46f5d0ff99fa25fecc7db1ac424b68963857e067b12d78be525c5e0b25b0563' },
+  { username: 'krish', name: 'Krish', passHash: '9fe9a6e36498cce9750c2c8106dad630499add0d7cf08b484854af8fcd081a5b' },
+  { username: 'monika', name: 'Monika', passHash: '00808ad7d076570e6ba929c55eb8f03ee75e19b4ce6cd1d9a35ebee5bb3dd870' },
+  { username: 'great', name: 'Great', passHash: '158ae72daa8bc105391c505ba3dbcbb3eee6271bf910a71da7cd18f2daa6c59b' },
+  { username: 'gharkhojo', name: 'Gharkhojo', passHash: '64255b141ae5819e1cdb718b5cb38115adeefe5bbcd3221097b4d59c712aebc3' },
+  { username: 'pankaj', name: 'Pankaj Srivastava Ji', passHash: 'e0fe2d0317d9cf2981abdf728adfa839201696ef58d56fb50bf254fd7b8529ed' },
+  { username: 'rahul', name: 'Rahul Dev Ji', passHash: '4c915f2b1ee33376f3ef9151d37a16ae12c54e1b943da18458a0015cd2c82788' },
+  { username: 'sonu', name: 'Arora Properties', passHash: '637fd5caeaa19ccf033562e913458c5367f35a2ec1e37ca6e5d4496bef14c81b' },
+];
+
+async function sha256Hex(text) {
+  const enc = new TextEncoder();
+  const hashBuffer = await crypto.subtle.digest('SHA-256', enc.encode(text));
+  return Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2,'0')).join('');
+}
+
+let teamMemberName = '';
+async function doLogin() {
+  const username = document.getElementById('userInput').value.trim().toLowerCase();
+  const password = document.getElementById('passInput').value;
+  const errorEl  = document.getElementById('passError');
+  if (!username || !password) { errorEl.textContent = 'Enter both username and password.'; return; }
+
+  const member = TEAM_MEMBERS.find(m => m.username.toLowerCase() === username);
+  if (!member) { errorEl.textContent = "That username isn't set up. Ask the owner."; return; }
+
+  const enteredHash = await sha256Hex(username + ':' + password);
+  if (enteredHash !== member.passHash) {
+    errorEl.textContent = 'Incorrect password.';
+    return;
+  }
+
+  errorEl.textContent = '';
+  teamMemberName = member.name;
+  sessionStorage.setItem('gk_team_username', member.username);
+  document.getElementById('gateWrap').style.display = 'none';
+  document.getElementById('mainPanel').style.display = 'block';
+  document.getElementById('whoAmI').textContent = 'Signed in as ' + member.name;
+  await refreshData();
+}
+
+function doLogout() {
+  teamMemberName = '';
+  sessionStorage.removeItem('gk_team_username');
+  document.getElementById('userInput').value = '';
+  document.getElementById('passInput').value = '';
+  document.getElementById('passError').textContent = '';
+  document.getElementById('mainPanel').style.display = 'none';
+  document.getElementById('gateWrap').style.display = 'flex';
+}
+
+// ══════════════════════════════════════════════════════
+// URL NORMALIZERS — same logic as the main site
+// ══════════════════════════════════════════════════════
+function normalizeImgUrl(url) {
+  if (!url) return url;
+  let driveId = null;
+  const m1 = url.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+  if (m1) driveId = m1[1];
+  if (!driveId) { const m2 = url.match(/drive\.google\.com\/open\?.*?id=([a-zA-Z0-9_-]+)/); if (m2) driveId = m2[1]; }
+  if (!driveId) { const m3 = url.match(/drive\.google\.com\/uc[^?]*\?.*?id=([a-zA-Z0-9_-]+)/); if (m3) driveId = m3[1]; }
+  if (driveId) return 'https://drive.google.com/thumbnail?id=' + driveId + '&sz=w800';
+  return url;
+}
+function extractYtId(url) {
+  if (!url) return '';
+  const m = url.match(/(?:youtu\.be\/|\/embed\/|\/shorts\/|\/live\/|[?&]v=)([a-zA-Z0-9_-]{11})/);
+  return m ? m[1] : '';
+}
+function normalizeYtUrl(url) {
+  if (!url) return '';
+  if (url.includes('youtube.com/embed/') && !url.includes('youtube.com/embed/http')) return url.split('?')[0];
+  const id = extractYtId(url);
+  return id ? 'https://www.youtube.com/embed/' + id : '';
+}
+function uid(){ return 'p_'+Math.random().toString(36).slice(2,9)+'_'+Date.now(); }
+
+// ══════════════════════════════════════════════════════
+// DATA
+// ══════════════════════════════════════════════════════
+let _allProps = null;
+
+async function fetchAll() {
+  try {
+    const res = await fetch(SHEET_URL + '?action=getTeam&key=' + encodeURIComponent(TEAM_KEY), {method:'GET'});
+    const data = await res.json();
+    if (Array.isArray(data)) return data;
+  } catch(e) { console.warn('Fetch failed:', e); }
+  return [];
+}
+
+async function refreshData() {
+  _allProps = await fetchAll();
+  renderMySubmissions();
+  renderRemovableList();
+}
+
+function renderMySubmissions() {
+  const box = document.getElementById('mySubmissions');
+  if (!_allProps) { box.innerHTML = '<div class="hint">Loading…</div>'; return; }
+  const mine = _allProps.filter(p => p.postedBy === teamMemberName).sort((a,b) => (b.ts||0)-(a.ts||0));
+  if (!mine.length) { box.innerHTML = '<div class="hint">You haven\'t submitted anything yet.</div>'; return; }
+  box.innerHTML = mine.map(p => {
+    let pill = '<span class="pill pill-live"><i class="bi bi-check-circle"></i> Published</span>';
+    if (p.status === 'pending') pill = '<span class="pill pill-pending"><i class="bi bi-hourglass-split"></i> Pending Review</span>';
+    if (p.status === 'deleted') pill = '<span class="pill pill-removed"><i class="bi bi-x-circle"></i> Removed' + (p.removedBy ? ' by '+p.removedBy : '') + '</span>';
+    return `<div class="sub-item">
+      <div><div class="ttl">${p.title}</div><div class="meta">${p.society||p.loc||''}</div></div>
+      ${pill}
+    </div>`;
+  }).join('');
+}
+
+function renderRemovableList() {
+  const box = document.getElementById('removeList');
+  if (!box) return;
+  if (!_allProps) { box.innerHTML = '<div class="hint">Loading…</div>'; return; }
+  const q = (document.getElementById('removeSearch')?.value||'').toLowerCase();
+  const live = _allProps.filter(p => p.postedBy === teamMemberName && (p.status==='active'||p.status==='sold'||p.status==='rented'))
+    .filter(p => !q || (p.title+ (p.society||'')).toLowerCase().includes(q));
+  if (!live.length) { box.innerHTML = '<div class="hint">No matching live listings posted by you.</div>'; return; }
+  box.innerHTML = live.slice(0,40).map(p => `
+    <div class="sub-item">
+      <div><div class="ttl">${p.title}</div><div class="meta">${p.society||p.loc||''} · ₹${p.price||''}</div></div>
+      <button class="btn btn-danger" onclick="requestRemoval('${p.id}','${(p.title||'').replace(/'/g,"\\'")}')"><i class="bi bi-trash3 me-1"></i>Remove</button>
+    </div>`).join('');
+}
+
+async function requestRemoval(id, title) {
+  const target = (_allProps || []).find(p => String(p.id) === String(id));
+  if (!target || target.postedBy !== teamMemberName) {
+    showToast('⚠️ You can only remove listings posted by you');
+    return;
+  }
+  if (!confirm('Remove "'+title+'" from the live site? It can still be reactivated by the owner.')) return;
+  try {
+    await fetch(SHEET_URL, { method:'POST', mode:'no-cors', body: JSON.stringify({ action:'delete', id, removedBy: teamMemberName, key: TEAM_KEY }) });
+    showToast('Listing removed and logged under your name');
+    await refreshData();
+  } catch(e) {
+    showToast('⚠️ Could not remove — check your connection');
+  }
+}
+
+// ══════════════════════════════════════════════════════
+// SUBMIT NEW PROPERTY (always saved as 'pending')
+// ══════════════════════════════════════════════════════
+async function submitProperty() {
+  const title = document.getElementById('fTitle').value.trim();
+  const price = document.getElementById('fPrice').value.trim();
+  const loc   = document.getElementById('fLoc').value.trim();
+  const society = document.getElementById('fSociety').value.trim();
+  const img   = document.getElementById('fImg').value.trim();
+  if (!title || !price || !loc || !society || !img) {
+    showToast('⚠️ Fill Title, Price, Location, Society & Main Image'); return;
+  }
+
+  const extraRaw = document.getElementById('fImgExtra').value.trim();
+  const extraImgs = extraRaw ? extraRaw.split('\n').map(s=>normalizeImgUrl(s.trim())).filter(Boolean) : [];
+
+  const p = {
+    id: uid(), title, price, loc, society,
+    type: document.getElementById('fType').value,
+    cat:  document.getElementById('fCat').value,
+    bhk:  document.getElementById('fBhk').value.trim(),
+    area: document.getElementById('fArea').value.trim(),
+    floor: document.getElementById('fFloor').value.trim(),
+    desc: document.getElementById('fDesc').value.trim(),
+    img:  normalizeImgUrl(img),
+    extraImgs,
+    yt:   normalizeYtUrl(document.getElementById('fYt').value.trim()),
+    badge: document.getElementById('fBadge').value,
+    status: 'pending',
+    postedBy: teamMemberName,
+    ts: Date.now()
+  };
+
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner-border spinner-border-sm me-1"></span>Submitting…';
+
+  try {
+    await fetch(SHEET_URL, { method:'POST', mode:'no-cors', body: JSON.stringify({ action:'add', prop:p, key: TEAM_KEY }) });
+    showToast('Submitted! Waiting for the Gharkhojona to publish it.');
+    ['fTitle','fPrice','fLoc','fSociety','fBhk','fArea','fFloor','fDesc','fImg','fImgExtra','fYt'].forEach(id => document.getElementById(id).value = '');
+    await refreshData();
+  } catch(e) {
+    showToast('⚠️ Submit failed — check your connection and try again');
+  }
+  btn.disabled = false;
+  btn.innerHTML = '<i class="bi bi-send-check me-1"></i>Submit for Approval';
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 3000);
+}
+</script>
+</body>
+</html>

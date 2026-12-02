@@ -449,6 +449,14 @@
 .pv-ck{display:flex;gap:8px;align-items:flex-start;font-size:.82rem;line-height:1.45;padding:5px 0}
 .pv-ck i{margin-top:2px;flex-shrink:0}
 @media(max-width:700px){#pvBody{grid-template-columns:1fr!important}}
+
+/* Partner Catalogue UI */
+.gk-idx-cat-banner{background:#181410;color:#fff;border-radius:14px;padding:18px 22px;margin-bottom:20px;border-left:5px solid #c8651b;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.gk-idx-cat-badge{display:inline-block;background:#f5c842;color:#181410;font-size:.7rem;font-weight:800;padding:3px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;}
+.gk-idx-cat-title{font-family:'Playfair Display',serif;font-size:1.35rem;margin:0 0 4px 0;color:#fff;}
+.gk-idx-cat-sub{font-size:.84rem;color:rgba(255,255,255,.82);margin:0;}
+.gk-idx-cat-reset{background:#fff;color:#181410;text-decoration:none;font-weight:700;font-size:.84rem;padding:9px 16px;border-radius:8px;white-space:nowrap;}
+.gk-idx-cat-reset:hover{background:#f5c842;color:#181410;}
 </style>
 </head>
 <body>
@@ -505,9 +513,6 @@
     </div>
   </div>
 </div>
-<nav class="d-none" style="display:none!important">
-  </div>
-</nav>
 <!-- ── HERO ────────────────────────────────────────── -->
 <section class="hero">
   <div class="hero-top">
@@ -646,31 +651,7 @@
     </div>
   </div>
 </div>
-<!-- ══════════════════════════════════════════════════ -->
 <!-- ── RESIDENTIAL LISTINGS ─────────────────────────── -->
-<!-- ══════════════════════════════════════════════════ -->
-<!--
-╔══════════════════════════════════════════════════════════════════════╗
-║        HOW TO ADD / EDIT / REMOVE PROPERTY LISTINGS                 ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  Each property is a <div class="col-md-6 col-lg-4"> block           ║
-║  with TWO data attributes:                                          ║
-║    data-type="residential"  OR  data-type="commercial"              ║
-║    data-cat="buy"  OR  data-cat="rent"  OR  data-cat="new"          ║
-║                                                                      ║
-║  TO ADD → Copy any card block, paste before the /propGrid div,      ║
-║           then edit: image, price, title, location, BHK, data attrs ║
-║  TO EDIT → Find by prop-title, change any value                     ║
-║  TO REMOVE → Delete the entire col-md-6 div block                  ║
-║                                                                      ║
-║  BADGE CLASSES:                                                      ║
-║    badge-buy   = green   (For Sale)                                 ║
-║    badge-rent  = blue    (For Rent)                                 ║
-║    badge-sell  = orange  (Premium / New Launch)                     ║
-║    badge-new   = yellow  (New / Hot)                                ║
-║    badge-comm  = purple  (Commercial)                               ║
-╚══════════════════════════════════════════════════════════════════════╝
--->
 <section id="listings" class="py-5 mt-2">
   <div class="container">
     <div class="row align-items-end mb-3">
@@ -690,15 +671,13 @@
     <div id="no-results-res"><p class="text-muted py-4 text-center">No properties match this filter.</p></div>
     <div class="row g-4" id="resGrid">
       <!-- Properties rendered by JS admin system -->
-    </div><!-- /resGrid -->
+    </div>
     <div class="text-center mt-4">
       <a href="#contact" class="btn btn-outline-secondary px-5 py-2 rounded-pill fw-semibold">Enquire for More Residential Properties <i class="bi bi-arrow-right ms-1"></i></a>
     </div>
   </div>
 </section>
-<!-- ══════════════════════════════════════════════════ -->
 <!-- ── COMMERCIAL LISTINGS ──────────────────────────── -->
-<!-- ══════════════════════════════════════════════════ -->
 <section id="commercial" class="py-5" style="background:#fff">
   <div class="container">
     <div class="row align-items-end mb-3">
@@ -718,7 +697,7 @@
     <div id="no-results-comm"><p class="text-muted py-4 text-center">No commercial properties match this filter.</p></div>
     <div class="row g-4" id="commGrid">
       <!-- Commercial properties rendered by JS admin system -->
-    </div><!-- /commGrid -->
+    </div>
     <div class="text-center mt-4">
       <a href="#contact" class="btn btn-outline-secondary px-5 py-2 rounded-pill fw-semibold">Enquire for More Commercial Properties <i class="bi bi-arrow-right ms-1"></i></a>
     </div>
@@ -1095,36 +1074,27 @@ function openSearchPopup(mode, societyFilter) {
   const empty = document.getElementById('searchPopupEmpty');
   const title = document.getElementById('searchPopupTitle');
   const count = document.getElementById('searchPopupCount');
-  // Gather all property cards from both grids
   const allCards = Array.from(document.querySelectorAll('#resGrid [data-cat], #commGrid [data-cat]'));
-  // Filter based on mode
   let matched = [];
   if (mode === 'all') {
     matched = allCards;
   } else if (mode === 'commercial') {
     matched = allCards.filter(c => c.dataset.type === 'commercial');
   } else if (mode === 'sell') {
-    // "Sell" = anything currently listed For Sale, residential OR commercial
     matched = allCards.filter(c => cardHasTag(c, 'buy'));
   } else if (mode === 'new') {
     matched = allCards.filter(c => cardHasTag(c, 'new'));
   } else {
-    // "Buy" / "Rent" — match the category across BOTH residential and
-    // commercial. A commercial property marked "For Rent" must surface
-    // here too, not just under the dedicated Commercial tab.
     matched = allCards.filter(c => cardHasTag(c, mode));
   }
-  // Further narrow by society if requested (e.g. clicked from "Browse by Society")
   if (societyFilter) {
     const wanted = societyFilter.trim().toLowerCase();
     matched = matched.filter(c => (c.dataset.society||'').trim().toLowerCase() === wanted);
   }
-  // Build popup grid
   grid.innerHTML = '';
   matched.forEach(card => {
     const clone = card.cloneNode(true);
     clone.className = 'col-md-6 col-lg-4';
-    // Re-attach heart toggle on clone
     clone.querySelectorAll('.prop-fav').forEach(btn => {
       btn.addEventListener('click', e => {
         e.stopPropagation();
@@ -1134,13 +1104,11 @@ function openSearchPopup(mode, societyFilter) {
         icon.style.color = icon.classList.contains('bi-heart-fill') ? '#e74c3c' : 'var(--primary)';
       });
     });
-    // Re-attach gallery open on clone's prop-img-wrap
     const wrap = clone.querySelector('.prop-img-wrap');
     if (wrap && wrap.querySelector('.main-media')) {
       wrap.style.cursor = 'pointer';
       wrap.addEventListener('click', function() { openGallery(this); });
     }
-    // Re-attach gallery-thumb swapMain on clone
     clone.querySelectorAll('.gallery-thumb[onclick]').forEach(thumb => {
       const origOnclick = thumb.getAttribute('onclick');
       thumb.removeAttribute('onclick');
@@ -1152,7 +1120,6 @@ function openSearchPopup(mode, societyFilter) {
     });
     grid.appendChild(clone);
   });
-  // Show/hide empty state
   empty.style.display = matched.length === 0 ? 'block' : 'none';
   title.textContent = societyFilter ? ('🏘️ ' + societyFilter) : (modeLabels[mode] || 'Search Results');
   count.textContent = matched.length > 0 ? matched.length + ' properties found' + (societyFilter ? '' : ' in Ghaziabad') : '';
@@ -1163,15 +1130,12 @@ function closeSearchPopup() {
   document.getElementById('searchPopupOverlay').style.display = 'none';
   document.body.style.overflow = '';
 }
-// Close popup when clicking outside the white box
 document.getElementById('searchPopupOverlay').addEventListener('click', function(e) {
   if (e.target === this) closeSearchPopup();
 });
 // ═══════════════════════════════════════════════════════════════
-// SECTION FILTER BARS (Residential + Commercial tabs on page)
+// SECTION FILTER BARS
 // ═══════════════════════════════════════════════════════════════
-// A card belongs to a filter if its category OR its badge matches.
-// "New" also covers the legacy 'sell' badge (which is labelled New Launch).
 function cardHasTag(card, key) {
   const c = card.dataset.cat || '', b = card.dataset.badge || '';
   if (key === 'new') return c === 'new' || b === 'new' || b === 'sell';
@@ -1254,16 +1218,13 @@ function renderLb() {
   const item = lbItems[lbIdx];
   const content = document.getElementById('lbContent');
   if (item.type === 'yt') {
-    // Always use clean embed URL with autoplay
     const embedBase = item.src.split('?')[0];
     content.innerHTML = `<iframe src="${embedBase}?autoplay=1&rel=0" allow="autoplay; fullscreen; encrypted-media" allowfullscreen style="width:100%;aspect-ratio:16/9;border-radius:10px;border:none;max-height:70vh;"></iframe>`;
   } else {
     content.innerHTML = `<img src="${item.src}" style="max-width:100%;max-height:75vh;border-radius:10px;object-fit:contain;" alt="Property photo" onerror="this.src='https://placehold.co/900x600/f5ece3/c8651b?text=Image+Not+Found'">`;
   }
-  // Prev/Next
   document.getElementById('lbPrev').style.display = lbItems.length > 1 ? '' : 'none';
   document.getElementById('lbNext').style.display = lbItems.length > 1 ? '' : 'none';
-  // Thumbnails
   const thumbsEl = document.getElementById('lbThumbs');
   thumbsEl.innerHTML = '';
   lbItems.forEach((it, i) => {
@@ -1287,16 +1248,13 @@ function lbNav(dir) {
 }
 function closeLb() {
   document.getElementById('lbOverlay').classList.remove('open');
-  // Stop any video
   const iframe = document.querySelector('#lbContent iframe');
   if (iframe) iframe.src = iframe.src;
   document.body.style.overflow = '';
 }
-// Close lightbox on overlay click
 document.getElementById('lbOverlay').addEventListener('click', function(e) {
   if (e.target === this) closeLb();
 });
-// Keyboard nav for lightbox
 document.addEventListener('keydown', e => {
   const lb = document.getElementById('lbOverlay');
   if (!lb.classList.contains('open')) return;
@@ -1304,7 +1262,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') lbNav(-1);
   if (e.key === 'Escape') closeLb();
 });
-// ── GALLERY THUMB SWAP (inline card thumbnails) ────────────────
 function swapMain(thumb, newSrc) {
   const card = thumb.closest('.prop-card');
   if (!card) return;
@@ -1313,7 +1270,6 @@ function swapMain(thumb, newSrc) {
   card.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
   thumb.classList.add('active');
 }
-// Click a YT thumbnail in card strip → open lightbox at that index
 function swapMainYt(thumb, idx) {
   const card = thumb.closest('.prop-card');
   if (!card) return;
@@ -1412,12 +1368,6 @@ function closeDrawer() {
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDrawer(); });
 </script>
 
-<!-- ═══════════════════════════════════════════════
-     ADMIN PANEL + PROPERTY MANAGEMENT SYSTEM
-     Access: footer "Admin Login" link → username + password.
-     The login is checked by the Google Apps Script (v5), not in this page.
-═══════════════════════════════════════════════ -->
-
 <!-- ADMIN LOGIN MODAL -->
 <div id="adminLoginModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:99000;align-items:center;justify-content:center;">
   <div style="background:#fff;border-radius:16px;width:100%;max-width:380px;margin:16px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.3);">
@@ -1447,7 +1397,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
 
 <!-- ADMIN PANEL OVERLAY -->
 <div id="adminPanel" style="display:none;position:fixed;inset:0;z-index:98000;background:var(--surface);overflow-y:auto;font-family:'DM Sans',sans-serif;">
-  <!-- Admin Topbar -->
   <div style="background:#fff;border-bottom:1px solid var(--border);padding:13px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;gap:12px;">
     <div style="display:flex;align-items:center;gap:12px;">
       <div style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--primary);"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa <span style="font-family:'DM Sans',sans-serif;font-size:.78rem;color:var(--text-muted);font-weight:400;">Admin Panel</span></div>
@@ -1459,7 +1408,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
   </div>
 
-  <!-- Sheet Status Badge -->
   <div style="background:#fff;border-bottom:1px solid var(--border);padding:7px 20px;text-align:center;">
     <span id="sheetStatus" style="font-size:.75rem;font-weight:600;color:var(--text-muted);letter-spacing:.03em;">🟡 Checking connection...</span>
   </div>
@@ -1520,7 +1468,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
   </div>
 
-  <!-- Recently Removed (collapsible) -->
+  <!-- Recently Removed -->
   <div style="padding:16px 20px 0;max-width:1200px;margin:0 auto;">
     <button onclick="toggleRemovedSection()" id="removedToggleBtn" style="background:#fff;border:1px solid var(--border);border-radius:13px;width:100%;padding:12px 18px;display:flex;align-items:center;gap:10px;cursor:pointer;font-family:'DM Sans',sans-serif;">
       <i class="bi bi-trash3" style="color:#c0392b;"></i>
@@ -1530,6 +1478,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </button>
     <div id="removedList" style="display:none;background:#fff;border:1px solid var(--border);border-top:none;border-radius:0 0 13px 13px;padding:14px 18px;margin-top:-1px;"></div>
   </div>
+
   <!-- Stats Row -->
   <div style="padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:1200px;margin:0 auto;">
     <div style="background:#fff;border-radius:12px;padding:16px;border:1px solid var(--border);display:flex;align-items:center;gap:12px;">
@@ -1604,7 +1553,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
     <div style="padding:22px;">
       <input type="hidden" id="eid">
-      <!-- Row 1: Title + Price -->
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;">
         <div>
           <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Property Title *</label>
@@ -1615,7 +1563,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
           <input type="text" id="fPrice" placeholder="e.g. ₹45 Lakh or ₹12,000/mo" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;font-family:'DM Sans',sans-serif;color:var(--dark);background:#fff;outline:none;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--border)'">
         </div>
       </div>
-      <!-- Row 2: Location + Society + Type -->
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:14px;">
         <div>
           <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Location *</label>
@@ -1676,7 +1623,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
           </select>
         </div>
       </div>
-      <!-- Row 3: Category + BHK + Area + Floor -->
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;margin-bottom:14px;">
         <div>
           <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Category</label>
@@ -1699,23 +1645,19 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
           <input type="text" id="fFloor" placeholder="5th Floor" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;font-family:'DM Sans',sans-serif;color:var(--dark);background:#fff;outline:none;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--border)'">
         </div>
       </div>
-      <!-- Description -->
       <div style="margin-bottom:14px;">
         <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Description (optional)</label>
         <textarea id="fDesc" rows="2" placeholder="Highlights, furnishing status, key features..." style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;font-family:'DM Sans',sans-serif;color:var(--dark);background:#fff;outline:none;resize:vertical;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--border)'"></textarea>
       </div>
-      <!-- Image URLs -->
       <div style="margin-bottom:14px;">
         <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Main Image * — Google Drive share link or direct URL</label>
         <input type="url" id="fImg" placeholder="Paste Google Drive share link or direct image URL" oninput="prevImg()" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;font-family:'DM Sans',sans-serif;color:var(--dark);background:#fff;outline:none;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--border)'">
         <div id="imgPrev" style="margin-top:8px;"></div>
       </div>
-      <!-- Extra Images -->
       <div style="margin-bottom:14px;">
         <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">Extra Images — one Google Drive link or URL per line</label>
         <textarea id="fImgExtra" rows="3" placeholder="Paste Google Drive share links or direct URLs (one per line)" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;font-family:'DM Sans',sans-serif;color:var(--dark);background:#fff;outline:none;resize:vertical;" onfocus="this.style.borderColor='var(--primary)'" onblur="this.style.borderColor='var(--border)'"></textarea>
       </div>
-      <!-- YouTube + Badge -->
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;">
         <div>
           <label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px;">YouTube Video (optional) — any link format works</label>
@@ -1740,7 +1682,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- TOAST -->
 <!-- Share a property -->
 <div id="shareModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100200;align-items:center;justify-content:center;padding:16px;" onclick="if(event.target===this)closeShare()">
   <div role="dialog" aria-label="Share this property" style="background:#fff;border-radius:16px;width:100%;max-width:400px;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:'DM Sans',sans-serif;">
@@ -1773,7 +1714,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- Owner preview: the tile as visitors will see it -->
+<!-- Owner preview -->
 <div id="previewModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:99400;overflow-y:auto;padding:12px;align-items:flex-start;justify-content:center;font-family:'DM Sans',sans-serif;" onclick="if(event.target===this)closePreview()">
   <div style="background:#fff;border-radius:14px;max-width:980px;width:100%;margin:16px auto;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden;">
     <div style="padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
@@ -1806,14 +1747,9 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
 
 <script>
 // ══════════════════════════════════════════════════════
-// ADMIN SYSTEM — GharKhojoNa
+// ADMIN SYSTEM & DATA LAYER — GharKhojoNa
 // ══════════════════════════════════════════════════════
 
-// ══════════════════════════════════════════════════════
-// URL NORMALIZERS — Fix Google Drive & YouTube links
-// ══════════════════════════════════════════════════════
-
-// Converts any Google Drive share/view link to a direct image URL
 function normalizeImgUrl(url) {
   if (!url) return url;
   let driveId = null;
@@ -1825,53 +1761,32 @@ function normalizeImgUrl(url) {
   return url;
 }
 
-// Extracts YouTube video ID from any URL format
 function extractYtId(url) {
   if (!url) return '';
   const m = url.match(/(?:youtu\.be\/|\/embed\/|\/shorts\/|\/live\/|[?&]v=)([a-zA-Z0-9_-]{11})/);
   return m ? m[1] : '';
 }
 
-// Converts any YouTube URL to the embed format required for iframes
 function normalizeYtUrl(url) {
   if (!url) return '';
-  // Already a clean embed URL
   if (url.includes('youtube.com/embed/') && !url.includes('youtube.com/embed/http')) {
-    return url.split('?')[0]; // strip any stale params
+    return url.split('?')[0];
   }
   const id = extractYtId(url);
   if (id) return 'https://www.youtube.com/embed/' + id;
-  return ''; // unrecognised format — discard
+  return '';
 }
 
-// ══════════════════════════════════════════════════════
-//  ▶ PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL BELOW
-//    How to get it:
-//    1. Open your Apps Script project (script.google.com)
-//    2. Click Deploy → Manage deployments
-//    3. Copy the Web App URL (ends with /exec)
-//    4. Paste it between the quotes below
-//    5. Save & re-upload this file to Netlify
-// ══════════════════════════════════════════════════════
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGkht2SeK9sbfTAJBTNjsAup4G-Q2rlo-BS3NGd6wQ5fgHMvR/exec';
 
-
-// ── In-memory cache (always up to date) ──────────────
 let _props = null;
-let _adminAuth = null;   // set only after a successful server-side login (kept in memory, never saved)
-
-// ══════════════════════════════════════════════════════
-// GOOGLE SHEETS API CALLS
-// ══════════════════════════════════════════════════════
-
-// Fetch ALL properties from Sheet (GET) — includes pending & deleted.
-// index.html doubles as the public site AND the owner's admin panel,
-// so it needs full visibility. renderWebsiteCards() below filters
-// this down to published-only statuses for the public-facing grids.
-let _feedError = '';      // why the last public load failed (shown on the page, never silent)
+let _adminAuth = null;
+let _feedError = '';
 const FEED_CACHE_KEY = 'gkn_feed_v1';
+
 function readFeedCache(){ try{ const c=JSON.parse(localStorage.getItem(FEED_CACHE_KEY)||'null'); return Array.isArray(c)?c:null; }catch(e){ return null; } }
 function writeFeedCache(d){ try{ localStorage.setItem(FEED_CACHE_KEY, JSON.stringify(d)); }catch(e){} }
+
 async function fetchJson(url, opts){
   const ctl = new AbortController(); const t = setTimeout(()=>ctl.abort(), 25000);
   try{
@@ -1881,9 +1796,9 @@ async function fetchJson(url, opts){
     catch(e){ throw new Error('The script did not return data (got a web page instead — check the Apps Script deployment: access must be "Anyone").'); }
   } finally { clearTimeout(t); }
 }
+
 async function fetchFromSheet() {
   if(!SHEET_URL) { _feedError='SHEET_URL is empty.'; return null; }
-  // Owner (logged in): full feed through the secure POST
   if(_adminAuth){
     try{
       const d = await fetchJson(SHEET_URL, {method:'POST', body: JSON.stringify({action:'getAll', auth:_adminAuth})});
@@ -1891,7 +1806,6 @@ async function fetchFromSheet() {
       console.warn('Owner feed error:', d);
     }catch(e){ console.warn('Owner feed failed:', e); }
   }
-  // Public visitors: try the published feed, then the older name, retry once
   const urls = [SHEET_URL + '?action=get', SHEET_URL + '?action=getAll', SHEET_URL + '?action=get'];
   for(let i=0;i<urls.length;i++){
     try{
@@ -1904,9 +1818,7 @@ async function fetchFromSheet() {
   }
   return null;
 }
-// ── Writes to the Google Sheet (owner only) ──
-// Uses a readable POST so we KNOW whether the script accepted the change,
-// instead of assuming success. The reason for any failure is kept in _lastSaveError.
+
 let _lastSaveError = '';
 async function scriptPost(body, ms){
   const ctl = new AbortController(); const t = setTimeout(()=>ctl.abort(), ms || 30000);
@@ -1917,6 +1829,7 @@ async function scriptPost(body, ms){
     catch(e){ throw new Error('The Google script did not answer properly. Check the deployment (Who has access must be "Anyone").'); }
   } finally { clearTimeout(t); }
 }
+
 async function writeToSheet(body){
   _lastSaveError = '';
   if(!SHEET_URL){ _lastSaveError = 'SHEET_URL is empty.'; return false; }
@@ -1935,6 +1848,7 @@ async function writeToSheet(body){
   console.warn('Sheet write failed:', _lastSaveError);
   return false;
 }
+
 async function saveToSheet(prop, action){ return writeToSheet({action, prop}); }
 async function deleteFromSheet(id, removedBy){ return writeToSheet({action:'delete', id, removedBy: removedBy || 'Owner'}); }
 async function publishToSheet(id){ return writeToSheet({action:'update', prop:{id, status:'active'}}); }
@@ -1945,7 +1859,6 @@ async function loadProps() {
   if(!fromSheet && !_adminAuth){ const c = readFeedCache(); if(c){ fromSheet = c; console.warn('Showing last saved listings (live load failed).'); } }
   if(fromSheet && fromSheet.length > 0) {
     _props = fromSheet.map(p => {
-      // Normalize extraImgs (stored as pipe-separated string in Sheet)
       const rawExtra = typeof p.extraImgs === 'string'
         ? p.extraImgs.split('|').filter(Boolean)
         : (p.extraImgs || []);
@@ -1958,7 +1871,6 @@ async function loadProps() {
       };
     });
   } else {
-    // No sheet connected or empty — show empty grids (no dummy stock photos)
     _props = [];
   }
   return _props;
@@ -2016,9 +1928,10 @@ function buildCardHTML(p) {
   const shareBtn = sid ? `<button type="button" class="prop-share" title="Share this property" aria-label="Share this property" onclick="event.stopPropagation();shareProp('${sid}')"><i class="bi bi-share-fill"></i><span class="sh-long">Share this property</span><span class="sh-short">Share</span></button>` : '';
   const societyAttr = (p.society||'').replace(/"/g,'&quot;');
   const societyTag  = p.society ? `<span class="prop-city-tag" style="display:inline-block;background:rgba(200,101,27,.1);color:var(--primary);font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:20px;margin-left:6px;letter-spacing:.04em;">${p.society}</span>` : '';
+  const postedByAttr = escHtml((p.postedBy||'').trim().toLowerCase());
   const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in this property:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share more details.');
   return `
-  <div class="col-6 col-lg-4" data-type="${p.type}" data-cat="${p.cat}" data-badge="${p.badge||''}" data-propid="${p.id}" data-society="${societyAttr}">
+  <div class="col-6 col-lg-4" data-type="${p.type}" data-cat="${p.cat}" data-badge="${p.badge||''}" data-propid="${p.id}" data-society="${societyAttr}" data-posted-by="${postedByAttr}">
     <div class="prop-card">
       <div class="prop-img-wrap" style="cursor:pointer" onclick="openGallery(this)">
         <img class="main-media" loading="lazy" decoding="async" src="${mainSrc}" alt="${p.title}" data-gallery="${galleryJson}" data-title="${p.title}" onerror="this.src='https://placehold.co/600x400/f5ece3/c8651b?text=Image+Not+Found'">
@@ -2046,8 +1959,6 @@ function buildCardHTML(p) {
   </div>`;
 }
 
-// Statuses allowed to show on the public-facing site.
-// 'pending' (awaiting owner publish) and 'deleted' never appear here.
 const PUBLIC_STATUSES = ['active', 'sold', 'rented'];
 
 async function retryListings(){ await loadProps(); renderWebsiteCards(); updateStats(); }
@@ -2076,11 +1987,6 @@ function renderWebsiteCards() {
   renderSocietyCounts();
 }
 
-// ══════════════════════════════════════════════════════
-// SOCIETY LINKING — one upload satisfies every filter
-// ══════════════════════════════════════════════════════
-// Updates the "X properties available" text under every
-// "Browse by Society" / "Browse by Site" card using live data.
 function renderSocietyCounts() {
   const props = getProps();
   document.querySelectorAll('.locality-card[data-society]').forEach(card => {
@@ -2088,7 +1994,7 @@ function renderSocietyCounts() {
     const matches = props.filter(p => (p.society||'').trim().toLowerCase() === name.trim().toLowerCase());
     const countEl = card.querySelector('.locality-count');
     if (!countEl) return;
-    if (matches.length === 0) return; // keep the curated placeholder text until a real listing exists
+    if (matches.length === 0) return;
     const buyCount  = matches.filter(p=>p.cat==='buy').length;
     const rentCount = matches.filter(p=>p.cat==='rent').length;
     const parts = [];
@@ -2098,17 +2004,12 @@ function renderSocietyCounts() {
   });
 }
 
-// Clicking a society/site card filters live properties by that
-// society and shows them in the same popup used by the search bar.
-// Because every property already carries data-type, data-cat AND
-// data-society, this single click reuses the exact same filtered
-// data as "For Sale", "Residential", etc. — no separate data source.
 function showSocietyProperties(societyName) {
   openSearchPopup('all', societyName);
 }
 
 // ══════════════════════════════════════════════════════
-// ADMIN LOGIN — username + password, verified by the Google Apps Script
+// ADMIN LOGIN & PANEL
 // ══════════════════════════════════════════════════════
 function openAdminLogin(){
   document.getElementById('adminLoginModal').style.display='flex';
@@ -2140,7 +2041,7 @@ async function doAdminLogin(){
     if(data && data.ok){
       _adminAuth={user,pass};
       closeAdminLogin();
-      await loadProps();          // now loads ALL listings (pending, removed) for the owner
+      await loadProps();
       renderWebsiteCards();
       openAdminPanel();
     } else if(data && data.error==='Too many attempts'){
@@ -2158,13 +2059,10 @@ async function doLogout(){
   _adminAuth=null;
   closeAdminPanel();
   showToast('Logged out','#555');
-  await loadProps();              // drop owner-only data from the page
+  await loadProps();
   renderWebsiteCards();
 }
 
-// ══════════════════════════════════════════════════════
-// ADMIN PANEL
-// ══════════════════════════════════════════════════════
 function openAdminPanel(){
   document.getElementById('adminPanel').style.display='block';
   document.body.style.overflow='hidden';
@@ -2172,7 +2070,6 @@ function openAdminPanel(){
   updateStats();
   renderPendingSection();
   renderRemovedSection();
-  // Show Sheet status
   const badge = document.getElementById('sheetStatus');
   if(badge){
     if(SHEET_URL){
@@ -2195,7 +2092,6 @@ function closeAdminPanel(){
   document.body.style.overflow='';
 }
 function updateStats(){
-  // Stats reflect published listings only (what visitors actually see)
   const p=getProps().filter(x=>PUBLIC_STATUSES.includes(x.status||'active'));
   document.getElementById('statRes').textContent  = p.filter(x=>x.type==='residential').length;
   document.getElementById('statComm').textContent = p.filter(x=>x.type==='commercial').length;
@@ -2203,8 +2099,6 @@ function updateStats(){
   document.getElementById('statRent').textContent = p.filter(x=>x.cat==='rent').length;
 }
 function renderAdminTable(){
-  // Main table = published listings only. Pending items live in their
-  // own section above; removed items live in "Recently Removed" below.
   const props  = getProps().filter(p=>PUBLIC_STATUSES.includes(p.status||'active'));
   const search = (document.getElementById('adminSearch')?.value||'').toLowerCase();
   const filter = document.getElementById('adminFilter')?.value||'all';
@@ -2239,9 +2133,6 @@ function renderAdminTable(){
     </tr>`).join('');
 }
 
-// ══════════════════════════════════════════════════════
-// TEAM MEMBER ACCOUNTS — generate a login line for team-panel.html
-// ══════════════════════════════════════════════════════
 function toggleTeamAccountsPanel() {
   const body = document.getElementById('teamAcctBody');
   const chevron = document.getElementById('teamAcctChevron');
@@ -2283,9 +2174,6 @@ function copyTeamSnippet() {
   });
 }
 
-// ══════════════════════════════════════════════════════
-// PENDING APPROVAL — submissions from the Team Panel
-// ══════════════════════════════════════════════════════
 function renderPendingSection() {
   const pending = getProps().filter(p => p.status === 'pending');
   document.getElementById('pendingCountBadge').textContent = pending.length;
@@ -2330,9 +2218,6 @@ async function rejectProp(id) {
   showToast('Submission rejected','#dc3545');
 }
 
-// ══════════════════════════════════════════════════════
-// RECENTLY REMOVED — audit trail + restore
-// ══════════════════════════════════════════════════════
 function toggleRemovedSection() {
   const list = document.getElementById('removedList');
   const chevron = document.getElementById('removedChevron');
@@ -2367,9 +2252,6 @@ async function restoreProp(id) {
   showToast('Property restored and live again','#2a8a4a');
 }
 
-// ══════════════════════════════════════════════════════
-// ADD / EDIT PROPERTY MODAL
-// ══════════════════════════════════════════════════════
 function openPropModal(prefill){
   document.getElementById('eid').value       = prefill?.id||'';
   document.getElementById('fTitle').value    = prefill?.title||'';
@@ -2393,7 +2275,7 @@ function openPropModal(prefill){
 }
 function closePropModal(){
   document.getElementById('propModal').style.display='none';
-  if(_previewReturnId){ const id=_previewReturnId; _previewReturnId=null; openPreview(id); }   // came from the preview — go back to it
+  if(_previewReturnId){ const id=_previewReturnId; _previewReturnId=null; openPreview(id); }
 }
 function prevImg(){
   const raw=document.getElementById('fImg').value.trim();
@@ -2406,7 +2288,6 @@ async function delProp(id){
   if(!confirm('Delete this property? This cannot be undone.')) return;
   showToast('Deleting...','#555');
   if(!(await deleteFromSheet(id, 'Owner'))){ showToast('Not deleted: ' + _lastSaveError, '#dc3545', 7000); return; }
-  // Soft-delete in-memory too (keep it so "Recently Removed" can show it)
   const p = _props?.find(x=>x.id===id);
   if (p) { p.status = 'deleted'; p.removedBy = 'Owner'; p.deletedAt = new Date().toLocaleString('en-IN'); }
   renderWebsiteCards();
@@ -2441,23 +2322,16 @@ async function saveProp(){
     extraImgs,
     yt:    normalizeYtUrl(document.getElementById('fYt').value.trim()),
     badge: document.getElementById('fBadge').value,
-    // Editing preserves the original submitter & publish status (a
-    // pending item stays pending unless you hit Publish); new adds
-    // made from this owner panel are attributed to Owner and go live
-    // immediately.
     postedBy: existing ? (existing.postedBy || 'Owner') : 'Owner',
     status:   existing ? (existing.status || 'active') : 'active',
     ts: existing ? existing.ts : Date.now()
   };
 
-  // Disable button while saving
   const btn=document.getElementById('saveBtn');
   btn.disabled=true;
   btn.innerHTML='<span class="spinner-border spinner-border-sm me-1"></span>Saving...';
 
   const action = eid ? 'update' : 'add';
-
-  // Show the change straight away; undo it if the Sheet refuses
   const prev = _props ? _props.slice() : null;
   if(!_props) _props = [];
   if(eid){ const i=_props.findIndex(x=>x.id===eid); if(i>=0) _props[i]=p; else _props.unshift(p); }
@@ -2470,9 +2344,9 @@ async function saveProp(){
   btn.innerHTML='<i class="bi bi-check-lg me-1"></i>Save Property';
 
   if(!ok){
-    _props = prev;                       // undo — nothing was saved
+    _props = prev;
     showToast('Not saved: ' + (_lastSaveError || 'unknown error'), '#dc3545', 7000);
-    return;                              // keep the form open so nothing typed is lost
+    return;
   }
 
   renderWebsiteCards();
@@ -2482,7 +2356,6 @@ async function saveProp(){
   renderPendingSection();
   showToast(eid ? 'Property updated!' : 'Property added & live!');
 
-  // Refresh from the Sheet in the background (does not block the screen)
   fetchFromSheet().then(refreshed => {
     if(refreshed && refreshed.length > 0){
       _props = refreshed.map(r => {
@@ -2494,7 +2367,6 @@ async function saveProp(){
   }).catch(()=>{});
 }
 
-// ══════════════════════════════════════════════════════
 let _toastTimer;
 function showToast(msg,color,ms){
   const t=document.getElementById('adminToast');
@@ -2506,14 +2378,11 @@ function showToast(msg,color,ms){
 }
 
 // ══════════════════════════════════════════════════════
-// INIT
-// ══════════════════════════════════════════════════════
-// ══════════════════════════════════════════════════════
-// SAFETY HELPERS (partner-typed text is never trusted)
+// SAFETY HELPERS & LIGHTBOX UTILS
 // ══════════════════════════════════════════════════════
 function escHtml(v){ return String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function safeUrl(u){ const x=String(u||'').trim(); return /^https:\/\/[^\s<>"'`\\]{4,600}$/.test(x) ? x : ''; }
-// A copy of a property that is safe to pass to buildCardHTML (text escaped, links checked)
+
 function safeProp(p){
   const q = Object.assign({}, p);
   ['id','title','price','loc','society','type','cat','bhk','area','floor','desc','badge','furnishing'].forEach(k=>{ if(q[k]!=null) q[k]=escHtml(q[k]); });
@@ -2523,7 +2392,7 @@ function safeProp(p){
   q.yt = /^https:\/\/www\.youtube\.com\/embed\/[A-Za-z0-9_-]{11}$/.test(yt) ? yt : '';
   return q;
 }
-// The tile exactly as the website draws it, in a single-column holder
+
 function tileInto(holder, p){
   const tmp = document.createElement('div'); tmp.innerHTML = buildCardHTML(safeProp(p));
   const col = tmp.firstElementChild;
@@ -2534,7 +2403,7 @@ function tileInto(holder, p){
 }
 
 // ══════════════════════════════════════════════════════
-// SHARE A PROPERTY (WhatsApp link that opens the property directly)
+// SHARE A PROPERTY
 // ══════════════════════════════════════════════════════
 function propUrl(id){
   const web = /^https?:$/.test(location.protocol);
@@ -2571,7 +2440,6 @@ function shareProp(id){
 }
 function closeShare(){ document.getElementById('shareModal').style.display = 'none'; }
 
-// ── Someone opened a shared link (?p=PROPERTY_ID) ──
 function openSharedFromUrl(){
   let id = ''; try { id = new URLSearchParams(location.search).get('p') || ''; } catch(e){}
   if(!id) return;
@@ -2592,19 +2460,18 @@ function closeSharedView(){
   if(document.getElementById('adminPanel').style.display !== 'block') document.body.style.overflow = '';
   try { history.replaceState(null, '', location.pathname + location.hash); } catch(e){}
 }
-// Esc closes the top-most box. Runs first (capture) so that a photo viewer
-// that is open keeps its own Esc and the box behind it stays open.
+
 document.addEventListener('keydown', e=>{
   if(e.key !== 'Escape') return;
   const lb = document.getElementById('lbOverlay');
-  if(lb && getComputedStyle(lb).display !== 'none') return;                 // photo viewer handles its own Esc
+  if(lb && getComputedStyle(lb).display !== 'none') return;
   if(document.getElementById('shareModal').style.display === 'flex') closeShare();
   else if(document.getElementById('previewModal').style.display === 'flex') closePreview();
   else if(document.getElementById('sharedModal').style.display === 'flex') closeSharedView();
 }, true);
 
 // ══════════════════════════════════════════════════════
-// PREVIEW — the tile exactly as visitors will see it, before approval
+// PREVIEW CHECKLIST & MODAL
 // ══════════════════════════════════════════════════════
 let _previewReturnId = null, _previewId = null;
 const STATUS_LBL = { active:['Live','#e8f6ee','#1f7a45'], pending:['Pending approval','#fff4d6','#8a6000'], sold:['Sold','#fde8c8','#8a4b00'], rented:['Rented','#e6f1f8','#1d6fa4'], deleted:['Removed','#fdecec','#c0392b'] };
@@ -2670,20 +2537,121 @@ function previewEdit(){ const id=_previewId; closePreview(); _previewReturnId=id
 async function previewPublish(){ const id=_previewId; closePreview(); await publishProp(id); }
 function previewReject(){ const id=_previewId; closePreview(); rejectProp(id); }
 
+// ══════════════════════════════════════════════════════
+// INIT
+// ══════════════════════════════════════════════════════
 document.addEventListener('DOMContentLoaded', async function(){
   (function(){
     const v=document.querySelector('.hero-video'); if(!v) return;
     const c=navigator.connection||{};
-    if(c.saveData){ v.remove(); return; }          // Data Saver on: keep the still image
-    v.muted=true;                                   // some browsers need this set in JS to autoplay
+    if(c.saveData){ v.remove(); return; }
+    v.muted=true;
     const pr=v.play(); if(pr&&pr.catch) pr.catch(()=>{});
   })();
   await loadProps();
   renderWebsiteCards();
   updateStats();
-  openSharedFromUrl();          // someone clicked a shared property link
+  openSharedFromUrl();
 });
 </script>
 
+<!-- ================= START: INDEX PARTNER CATALOGUE FILTER ================= -->
+<script>
+(function() {
+  var GKH_DESK_NUMBER = "919625027172";
+  var params = new URLSearchParams(window.location.search);
+  var rawAgent = params.get("agent");
+  if (!rawAgent || !rawAgent.trim()) return;
+
+  var agentSlug = rawAgent.trim().toLowerCase();
+  var agentToken = agentSlug.replace(/[^a-z0-9]/g, "");
+
+  function gkCardMatchesAgent(card) {
+    var postedBy = (card.getAttribute("data-posted-by") || "").trim().toLowerCase();
+    if (!postedBy) return false;
+    if (postedBy === agentSlug) return true;
+    var postedToken = postedBy.replace(/[^a-z0-9]/g, "");
+    return Boolean(agentToken && postedToken && postedToken.indexOf(agentToken) === 0);
+  }
+
+  function gkRouteWaToGkhDesk(card) {
+    var titleEl = card.querySelector(".prop-title");
+    var priceEl = card.querySelector(".prop-price");
+    var locEl = card.querySelector(".prop-location");
+    var propId = card.getAttribute("data-propid") || "";
+
+    var title = titleEl ? (titleEl.textContent || "").trim() : "Property";
+    var price = priceEl ? (priceEl.textContent || "").trim() : "";
+    var loc = locEl ? (locEl.textContent || "").trim() : "";
+
+    var text =
+      "Hello GharKhojoNa, I am interested in this property from Partner Catalogue [" + agentSlug.toUpperCase() + "]:\n" +
+      title +
+      (price ? "\nPrice: " + price : "") +
+      (loc ? "\nLocation: " + loc : "") +
+      (propId ? "\nProperty ID: " + propId : "") +
+      "\nPlease share more details.";
+
+    var links = card.querySelectorAll("a.prop-wa, a[href*='wa.me']");
+    for (var i = 0; i < links.length; i++) {
+      links[i].setAttribute("href", "https://wa.me/" + GKH_DESK_NUMBER + "?text=" + encodeURIComponent(text));
+    }
+  }
+
+  function gkRenderBanner(count) {
+    var resGrid = document.getElementById("resGrid");
+    var parent = resGrid ? resGrid.parentElement : null;
+    if (!parent) return;
+
+    var banner = document.getElementById("gkIdxCatalogueBanner");
+    if (!banner) {
+      banner = document.createElement("div");
+      banner.id = "gkIdxCatalogueBanner";
+      banner.className = "gk-idx-cat-banner";
+      parent.insertBefore(banner, resGrid);
+    }
+
+    var allUrl = window.location.origin + window.location.pathname;
+    banner.innerHTML =
+      "<div>" +
+        "<div class=\"gk-idx-cat-badge\">Partner Portfolio</div>" +
+        "<h3 class=\"gk-idx-cat-title\">Properties by " + agentSlug.toUpperCase() + " (" + count + ")</h3>" +
+        "<p class=\"gk-idx-cat-sub\">All inquiries are handled by GharKhojoNa (+91 96250 27172) without exposing partner numbers.</p>" +
+      "</div>" +
+      "<a href=\"" + allUrl + "\" class=\"gk-idx-cat-reset\">Show All Properties</a>";
+  }
+
+  function gkFilterCatalogue() {
+    var cards = document.querySelectorAll("#resGrid [data-propid], #commGrid [data-propid]");
+    if (!cards.length) return;
+
+    var matched = 0;
+    for (var i = 0; i < cards.length; i++) {
+      var card = cards[i];
+      if (gkCardMatchesAgent(card)) {
+        card.style.display = "";
+        gkRouteWaToGkhDesk(card);
+        matched++;
+      } else {
+        card.style.display = "none";
+      }
+    }
+
+    gkRenderBanner(matched);
+  }
+
+  document.addEventListener("DOMContentLoaded", function() {
+    gkFilterCatalogue();
+    var target = document.getElementById("resGrid") || document.body;
+    var observer = new MutationObserver(function() {
+      gkFilterCatalogue();
+    });
+    observer.observe(target, { childList: true, subtree: true });
+    setTimeout(function() { observer.disconnect(); }, 15000);
+  });
+})();
+</script>
+<!-- ================= END: INDEX PARTNER CATALOGUE FILTER ================= -->
 </body>
 </html>
+```[cite: 2]

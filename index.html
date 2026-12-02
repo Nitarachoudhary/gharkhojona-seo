@@ -400,7 +400,6 @@
     .pv-ck i{margin-top:2px;flex-shrink:0}
     @media(max-width:700px){#pvBody{grid-template-columns:1fr!important}}
 
-    /* Partner Showcase Banner - Clean & Focused */
     .gk-partner-showcase-banner{background:#181410;color:#fff;border-radius:14px;padding:20px 24px;margin-bottom:24px;border-left:5px solid #f5c842;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
     .gk-partner-showcase-badge{display:inline-block;background:#f5c842;color:#181410;font-size:.72rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;}
     .gk-partner-showcase-title{font-family:'Playfair Display',serif;font-size:1.45rem;margin:0;color:#fff;font-weight:700;}
@@ -410,7 +409,6 @@
   </style>
 </head>
 <body>
-<!-- ── NAVBAR ──────────────────────────────────────── -->
 <nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex flex-column text-decoration-none" href="#" id="logoTrigger" title="GharKhojoNa">
@@ -433,7 +431,6 @@
     </div>
   </div>
 </nav>
-<!-- ── LEFT DRAWER (mobile) ───────────────────────── -->
 <div id="drawerOverlay" onclick="closeDrawer()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10100;transition:opacity .3s;"></div>
 <div id="sideDrawer" style="position:fixed;top:0;left:0;height:100%;width:280px;background:#fff;z-index:10200;transform:translateX(-100%);transition:transform .32s cubic-bezier(.4,0,.2,1);box-shadow:4px 0 32px rgba(0,0,0,.18);display:flex;flex-direction:column;">
   <div style="background:var(--primary);padding:20px 18px 16px;display:flex;align-items:center;justify-content:space-between;">
@@ -459,7 +456,6 @@
     </div>
   </div>
 </div>
-<!-- ── HERO ────────────────────────────────────────── -->
 <section class="hero" id="heroSection">
   <div class="hero-top">
     <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Hero_poster.webp" aria-hidden="true" tabindex="-1">
@@ -583,7 +579,6 @@
     </div>
   </div>
 </section>
-<!-- ── STATS ────────────────────────────────────────── -->
 <div class="stats-bar" id="statsBar">
   <div class="container">
     <div class="row text-center gy-3">
@@ -594,7 +589,6 @@
     </div>
   </div>
 </div>
-<!-- ── RESIDENTIAL LISTINGS ─────────────────────────── -->
 <section id="listings" class="py-5 mt-2">
   <div class="container">
     <div id="partnerShowcaseBannerSlot"></div>
@@ -618,7 +612,6 @@
     </div>
   </div>
 </section>
-<!-- ── COMMERCIAL LISTINGS ──────────────────────────── -->
 <section id="commercial" class="py-5" style="background:#fff">
   <div class="container">
     <div class="row align-items-end mb-3">
@@ -642,7 +635,6 @@
   </div>
 </section>
 
-<!-- ── POST FREE PROPERTY BANNER ──────────────────── -->
 <section class="post-banner" id="postBannerSection">
   <div class="container">
     <div class="pb-inner">
@@ -654,7 +646,6 @@
     </div>
   </div>
 </section>
-<!-- ── WHY US ─────────────────────────────────────── -->
 <section id="why" class="py-5" style="background:var(--surface)">
   <div class="container">
     <div class="text-center mb-5">
@@ -670,7 +661,6 @@
     </div>
   </div>
 </section>
-<!-- ── GHAZIABAD LOCALITIES ───────────────────────── -->
 <section id="areas" class="py-5" style="background:var(--surface)">
   <div class="container">
     <div class="text-center mb-4">
@@ -706,7 +696,6 @@
     </div>
   </div>
 </section>
-<!-- ── SOCIETIES / LOCALITIES ────────────────────── -->
 <section id="localities" class="py-5" style="background:#fff">
   <div class="container">
     <div class="row align-items-end mb-4">
@@ -734,7 +723,6 @@
     </div>
   </div>
 </section>
-<!-- ── COMMERCIAL SITES ───────────────────────────── -->
 <section id="commercial-sites" class="py-5" style="background:var(--surface)">
   <div class="container">
     <div class="row align-items-end mb-4">
@@ -762,7 +750,6 @@
     </div>
   </div>
 </section>
-<!-- ── CTA ──────────────────────────────────────────── -->
 <section class="cta-band">
   <div class="container text-center" style="position:relative;z-index:1">
     <p class="section-eyebrow text-white opacity-75">Ready to Get Started?</p>
@@ -774,7 +761,6 @@
     </div>
   </div>
 </section>
-<!-- ── TESTIMONIALS ──────────────────────────────────── -->
 <section id="testimonialsSection" class="py-5" style="background:var(--surface)">
   <div class="container">
     <div class="text-center mb-5">
@@ -789,7 +775,6 @@
     </div>
   </div>
 </section>
-<!-- ── CONTACT ────────────────────────────────────────── -->
 <section id="contact" class="contact-section">
   <div class="container">
     <div class="row g-5">
@@ -848,7 +833,6 @@
     </div>
   </div>
 </section>
-<!-- ── FOOTER ─────────────────────────────────────────── -->
 <footer>
   <div class="container">
     <div class="row g-4">
@@ -910,7 +894,6 @@
     </div>
   </div>
 </footer>
-<!-- ── GALLERY LIGHTBOX ────────────────────────────────── -->
 <div class="lb-overlay" id="lbOverlay">
   <div class="lb-title" id="lbTitle"></div>
   <div class="lb-close" onclick="closeLb()"><i class="bi bi-x-lg"></i></div>
@@ -921,7 +904,6 @@
   </div>
   <div class="lb-thumbs" id="lbThumbs"></div>
 </div>
-<!-- ── SEARCH RESULTS POPUP ────────────────────────────── -->
 <div id="searchPopupOverlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9500;overflow-y:auto;padding:20px 0;">
   <div style="max-width:1100px;margin:0 auto;padding:0 16px;">
     <div style="background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 80px rgba(0,0,0,.3);">
@@ -1104,7 +1086,6 @@ function setupFilter(barId, gridId, noResultsId) {
       const cards = grid.querySelectorAll('[data-cat]');
       let visible = 0;
       cards.forEach(card => {
-        // If in partner catalogue mode, only show cards belonging to that partner
         if (window.GK_ACTIVE_CATALOGUE_AGENT) {
           if (!card.classList.contains('gk-partner-match')) {
             card.style.display = 'none';
@@ -1286,7 +1267,6 @@ function closeDrawer() {
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDrawer(); });
 </script>
 
-<!-- ADMIN LOGIN MODAL -->
 <div id="adminLoginModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:99000;align-items:center;justify-content:center;">
   <div style="background:#fff;border-radius:16px;width:100%;max-width:380px;margin:16px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.3);">
     <div style="background:var(--primary);padding:20px 22px;display:flex;align-items:center;justify-content:space-between;">
@@ -1313,7 +1293,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- ADMIN PANEL OVERLAY -->
 <div id="adminPanel" style="display:none;position:fixed;inset:0;z-index:98000;background:var(--surface);overflow-y:auto;font-family:'DM Sans',sans-serif;">
   <div style="background:#fff;border-bottom:1px solid var(--border);padding:13px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;gap:12px;">
     <div style="display:flex;align-items:center;gap:12px;">
@@ -1330,7 +1309,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     <span id="sheetStatus" style="font-size:.75rem;font-weight:600;color:var(--text-muted);letter-spacing:.03em;">🟡 Checking connection...</span>
   </div>
 
-  <!-- Team Member Accounts -->
   <div style="padding:16px 20px 0;max-width:1200px;margin:0 auto;">
     <div style="background:#fff;border:1px solid var(--border);border-radius:13px;overflow:hidden;">
       <div style="padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;cursor:pointer;" onclick="toggleTeamAccountsPanel()">
@@ -1373,7 +1351,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
   </div>
 
-  <!-- Pending Approval -->
   <div style="padding:16px 20px 0;max-width:1200px;margin:0 auto;" id="pendingSection">
     <div style="background:#fff;border:1px solid var(--border);border-radius:13px;overflow:hidden;">
       <div style="padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;">
@@ -1386,7 +1363,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
   </div>
 
-  <!-- Recently Removed -->
   <div style="padding:16px 20px 0;max-width:1200px;margin:0 auto;">
     <button onclick="toggleRemovedSection()" id="removedToggleBtn" style="background:#fff;border:1px solid var(--border);border-radius:13px;width:100%;padding:12px 18px;display:flex;align-items:center;gap:10px;cursor:pointer;font-family:'DM Sans',sans-serif;">
       <i class="bi bi-trash3" style="color:#c0392b;"></i>
@@ -1397,7 +1373,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     <div id="removedList" style="display:none;background:#fff;border:1px solid var(--border);border-top:none;border-radius:0 0 13px 13px;padding:14px 18px;margin-top:-1px;"></div>
   </div>
 
-  <!-- Stats Row -->
   <div style="padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:1200px;margin:0 auto;">
     <div style="background:#fff;border-radius:12px;padding:16px;border:1px solid var(--border);display:flex;align-items:center;gap:12px;">
       <div style="width:42px;height:42px;border-radius:10px;background:rgba(42,138,74,.1);display:flex;align-items:center;justify-content:center;font-size:1rem;color:#2a8a4a;flex-shrink:0;"><i class="bi bi-house-fill"></i></div>
@@ -1417,7 +1392,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
   </div>
 
-  <!-- Property Table -->
   <div style="padding:0 20px 80px;max-width:1200px;margin:0 auto;">
     <div style="background:#fff;border-radius:13px;border:1px solid var(--border);overflow:hidden;">
       <div style="padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
@@ -1462,7 +1436,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- ADD / EDIT PROPERTY MODAL -->
 <div id="propModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:99500;overflow-y:auto;padding:16px;align-items:flex-start;justify-content:center;">
   <div style="background:#fff;border-radius:15px;width:100%;max-width:700px;margin:auto;box-shadow:0 20px 70px rgba(0,0,0,.25);overflow:hidden;">
     <div style="background:var(--primary);padding:16px 22px;display:flex;align-items:center;justify-content:space-between;">
@@ -1600,7 +1573,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- Share a property -->
 <div id="shareModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100200;align-items:center;justify-content:center;padding:16px;" onclick="if(event.target===this)closeShare()">
   <div role="dialog" aria-label="Share this property" style="background:#fff;border-radius:16px;width:100%;max-width:400px;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.3);font-family:'DM Sans',sans-serif;">
     <div style="display:flex;align-items:center;gap:8px;">
@@ -1619,7 +1591,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- Shared-link view: opened when someone clicks a shared property link (?p=...) -->
 <div id="sharedModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9700;overflow-y:auto;padding:14px;align-items:flex-start;justify-content:center;font-family:'DM Sans',sans-serif;" onclick="if(event.target===this)closeSharedView()">
   <div role="dialog" aria-label="Shared property" style="background:#fff;border-radius:16px;width:100%;max-width:420px;margin:10px auto;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.35);">
     <div style="padding:12px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px;background:#fdfaf7;">
@@ -1632,7 +1603,6 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   </div>
 </div>
 
-<!-- Owner preview -->
 <div id="previewModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:99400;overflow-y:auto;padding:12px;align-items:flex-start;justify-content:center;font-family:'DM Sans',sans-serif;" onclick="if(event.target===this)closePreview()">
   <div style="background:#fff;border-radius:14px;max-width:980px;width:100%;margin:16px auto;box-shadow:0 20px 60px rgba(0,0,0,.3);overflow:hidden;">
     <div style="padding:14px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
@@ -1798,9 +1768,6 @@ function getProps() {
   return _props || [];
 }
 
-// ══════════════════════════════════════════════════════
-// RENDER CARDS ON THE LIVE WEBSITE
-// ══════════════════════════════════════════════════════
 function buildCardHTML(p) {
   const badgeMap = {
     buy:  ['badge-buy','For Sale'],
@@ -1848,7 +1815,6 @@ function buildCardHTML(p) {
   const societyTag  = p.society ? `<span class="prop-city-tag" style="display:inline-block;background:rgba(200,101,27,.1);color:var(--primary);font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:20px;margin-left:6px;letter-spacing:.04em;">${p.society}</span>` : '';
   const postedByAttr = escHtml(String(p.postedBy||'').trim());
 
-  // Check if partner catalogue mode is active and format WhatsApp inquiry appropriately
   let waMsg = 'Hello GharKhojoNa, I am interested in this property:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share more details.';
   if (window.GK_ACTIVE_CATALOGUE_AGENT) {
     waMsg = 'Hello GharKhojoNa, I am interested in this property from ' + window.GK_ACTIVE_CATALOGUE_NAME + '\'s catalogue:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share details.';
@@ -1886,9 +1852,6 @@ function buildCardHTML(p) {
 
 const PUBLIC_STATUSES = ['active', 'sold', 'rented'];
 
-// ══════════════════════════════════════════════════════
-// PARTNER CATALOGUE MATCHING ENGINE
-// ══════════════════════════════════════════════════════
 const GK_PARTNER_MAP = {
   'gharkhojo': ['gharkhojo', 'gharkhono'],
   'rajat':     ['rajat'],
@@ -1909,22 +1872,13 @@ function gkGetTargetAgent() {
 
 function gkPropertyMatchesAgent(prop, targetAgent) {
   if (!prop || !targetAgent) return false;
-  const rawOwner = String(prop.postedBy || '').trim().toLowerCase();
-  if (!rawOwner) return false;
-
-  const targetClean = targetAgent.replace(/[^a-z0-9]/g, '');
-  const ownerClean  = rawOwner.replace(/[^a-z0-9]/g, '');
-
-  if (rawOwner === targetAgent || ownerClean === targetClean) return true;
-  if (ownerClean.includes(targetClean) || targetClean.includes(ownerClean)) return true;
-
-  // Check aliases
-  const aliases = GK_PARTNER_MAP[targetClean] || [];
-  for (let i = 0; i < aliases.length; i++) {
-    const aliasClean = aliases[i].replace(/[^a-z0-9]/g, '');
-    if (ownerClean === aliasClean || ownerClean.includes(aliasClean)) return true;
-  }
-  return false;
+  const owner = String(prop.postedBy || '').trim().toLowerCase();
+  const target = targetAgent.trim().toLowerCase().replace(/[^a-z0-9]/g, '');
+  const ownerClean = owner.replace(/[^a-z0-9]/g, '');
+  if (owner === targetAgent || ownerClean === target) return true;
+  if (ownerClean && target && (ownerClean.includes(target) || target.includes(ownerClean))) return true;
+  const aliases = GK_PARTNER_MAP[target] || [];
+  return aliases.some(a => ownerClean.includes(a.replace(/[^a-z0-9]/g, '')));
 }
 
 async function retryListings(){ await loadProps(); renderWebsiteCards(); updateStats(); }
@@ -1937,20 +1891,17 @@ function renderWebsiteCards() {
   if(!resGrid||!commGrid) return;
 
   if (targetAgent) {
-    // ════════ PARTNER CATALOGUE MODE ════════
     const partnerProps = allLiveProps.filter(p => gkPropertyMatchesAgent(p, targetAgent));
     const partnerName  = (partnerProps[0] && partnerProps[0].postedBy) ? partnerProps[0].postedBy : targetAgent.toUpperCase();
-    
+
     window.GK_ACTIVE_CATALOGUE_AGENT = targetAgent;
     window.GK_ACTIVE_CATALOGUE_NAME  = partnerName;
 
-    // Adapt Headings
     const eyebrow = document.getElementById('resSectionEyebrow');
     const title   = document.getElementById('resSectionTitle');
     if (eyebrow) eyebrow.textContent = 'Partner Portfolio';
     if (title)   title.textContent   = 'Properties by ' + partnerName;
 
-    // Inject Clean Banner without any intrusive messages
     const bannerSlot = document.getElementById('partnerShowcaseBannerSlot');
     if (bannerSlot) {
       const allUrl = window.location.origin + window.location.pathname;
@@ -1968,28 +1919,23 @@ function renderWebsiteCards() {
       `;
     }
 
-    // Split partner's listings into residential and commercial
     const res  = partnerProps.filter(p => p.type === 'residential');
     const comm = partnerProps.filter(p => p.type === 'commercial');
 
     resGrid.innerHTML  = res.length  ? res.map(buildCardHTML).join('')  : '<div class="col-12 text-center py-4 text-muted">No residential properties currently listed under this partner.</div>';
     commGrid.innerHTML = comm.length ? comm.map(buildCardHTML).join('') : '<div class="col-12 text-center py-4 text-muted">No commercial properties currently listed under this partner.</div>';
 
-    // Mark matched cards with class for filter buttons
     document.querySelectorAll('#resGrid .col-6, #commGrid .col-6').forEach(c => c.classList.add('gk-partner-match'));
 
-    // Hide commercial section if partner has no commercial listings
     const commSection = document.getElementById('commercial');
     if (commSection) commSection.style.display = comm.length ? '' : 'none';
 
-    // Scroll smoothly to the listings
     const listingsSec = document.getElementById('listings');
     if (listingsSec && !window.location.hash) {
       setTimeout(() => listingsSec.scrollIntoView({ behavior: 'smooth' }), 300);
     }
 
   } else {
-    // ════════ STANDARD MARKETPLACE MODE ════════
     window.GK_ACTIVE_CATALOGUE_AGENT = '';
     window.GK_ACTIVE_CATALOGUE_NAME  = '';
 
@@ -2048,9 +1994,6 @@ function showSocietyProperties(societyName) {
   openSearchPopup('all', societyName);
 }
 
-// ══════════════════════════════════════════════════════
-// ADMIN LOGIN & PANEL
-// ══════════════════════════════════════════════════════
 function openAdminLogin(){
   document.getElementById('adminLoginModal').style.display='flex';
   document.getElementById('loginError').style.display='none';

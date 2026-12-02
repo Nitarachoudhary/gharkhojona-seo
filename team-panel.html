@@ -97,7 +97,23 @@
     Anything you add here is saved as <strong>Pending</strong>. It will be developed by the Website developer before it appears on the public website.
   </div>
 
-  <!-- ADD PROPERTY -->
+    <!-- PARTNER SINGLE-LINK CATALOGUE -->
+  <div class="card" id="gkTpCatalogueCard">
+    <div class="section-hd">
+      <h2><i class="bi bi-collection-play-fill me-1" style="color:var(--accent);"></i>Share Your Property Catalogue</h2>
+    </div>
+    <div class="hint" style="margin-bottom:12px;">Share one link showing only your live listings. Inquiries route directly to GharKhojoNa (9625027172) without exposing your personal number.</div>
+    <div style="margin-bottom:12px;padding:9px 12px;background:var(--surface);border:1px dashed var(--border);border-radius:8px;font-size:.78rem;color:var(--dark);word-break:break-all;" id="gkTpCatalogueUrlDisplay">
+      Sign in to view your catalogue link.
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <button type="button" class="btn btn-ghost" id="gkTpPreviewCatBtn"><i class="bi bi-box-arrow-up-right me-1"></i>Preview</button>
+      <button type="button" class="btn btn-accent" id="gkTpCopyCatBtn"><i class="bi bi-link-45deg me-1"></i>Copy Link</button>
+      <button type="button" class="btn" style="background:#25d366;color:#fff;" id="gkTpWaCatBtn"><i class="bi bi-whatsapp me-1"></i>Share on WhatsApp</button>
+    </div>
+  </div>
+
+<!-- ADD PROPERTY -->
   <div class="card">
     <div class="section-hd"><h2><i class="bi bi-plus-circle me-1"></i>Add a Property</h2></div>
     <div class="row g2">
@@ -397,6 +413,75 @@ function showToast(msg) {
   t.classList.add('show');
   setTimeout(()=>t.classList.remove('show'), 3000);
 }
+
+// ══════════════════════════════════════════════════════
+// PARTNER CATALOGUE SHARE LOGIC
+// ══════════════════════════════════════════════════════
+function gkGetAgentSlug() {
+  var u = "";
+  try { u = sessionStorage.getItem("gk_team_username") || ""; } catch (e) {}
+  if (u && u.trim()) return u.trim().toLowerCase();
+  if (typeof teamMemberName === "string" && teamMemberName.trim()) {
+    return teamMemberName.trim().toLowerCase().replace(/\s+/g, "_");
+  }
+  return "";
+}
+
+function gkBuildPartnerUrl() {
+  var slug = gkGetAgentSlug();
+  var base = "https://www.gharkhojona.com/";
+  return slug ? (base + "?agent=" + encodeURIComponent(slug)) : base;
+}
+
+function gkSyncPartnerLinkText() {
+  var el = document.getElementById("gkTpCatalogueUrlDisplay");
+  if (!el) return;
+  var slug = gkGetAgentSlug();
+  el.textContent = slug
+    ? ("Your Catalogue Link: " + gkBuildPartnerUrl())
+    : "Sign in to generate your personal catalogue link.";
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+  gkSyncPartnerLinkText();
+  setInterval(gkSyncPartnerLinkText, 1000);
+
+  var previewBtn = document.getElementById("gkTpPreviewCatBtn");
+  var copyBtn = document.getElementById("gkTpCopyCatBtn");
+  var waBtn = document.getElementById("gkTpWaCatBtn");
+
+  if (previewBtn) {
+    previewBtn.addEventListener("click", function() {
+      gkSyncPartnerLinkText();
+      window.open(gkBuildPartnerUrl(), "_blank", "noopener,noreferrer");
+    });
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function() {
+      gkSyncPartnerLinkText();
+      var url = gkBuildPartnerUrl();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+          showToast("Catalogue link copied!");
+        }).catch(function() {
+          window.prompt("Copy your catalogue link:", url);
+        });
+      } else {
+        window.prompt("Copy your catalogue link:", url);
+      }
+    });
+  }
+
+  if (waBtn) {
+    waBtn.addEventListener("click", function() {
+      gkSyncPartnerLinkText();
+      var url = gkBuildPartnerUrl();
+      var msg = "Namaste! Browse my verified property listings in Rajnagar Extension on GharKhojoNa:\n" + url;
+      window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+    });
+  }
+});
 </script>
 </body>
 </html>

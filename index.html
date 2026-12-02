@@ -1852,11 +1852,10 @@ function buildCardHTML(p) {
   const postedByAttr = escHtml(String(p.postedBy||'').trim());
 
   // Check if partner catalogue mode is active and format WhatsApp inquiry appropriately
-  let waMsg = 'Hello GharKhojoNa, I am interested in this property:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share more details.';
-  if (window.GK_ACTIVE_CATALOGUE_AGENT) {
-    waMsg = 'Hello GharKhojoNa, I am interested in this property from ' + window.GK_ACTIVE_CATALOGUE_NAME + '\'s catalogue:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share details.';
-  }
-  const waText = encodeURIComponent(waMsg);
+  const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in this property:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share more details.');
+  const waBtnHtml = window.GK_ACTIVE_CATALOGUE_AGENT
+    ? ''
+    : `<a class="prop-wa" href="https://wa.me/919625027172?text=${waText}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><i class="bi bi-whatsapp"></i> <span class="wa-long">WhatsApp about this property</span><span class="wa-short">WhatsApp</span></a>`;
 
   return `
   <div class="col-6 col-lg-4" data-type="${p.type}" data-cat="${p.cat}" data-badge="${p.badge||''}" data-propid="${p.id}" data-society="${societyAttr}" data-posted-by="${postedByAttr}">
@@ -1882,7 +1881,7 @@ function buildCardHTML(p) {
         ${p.floor ? `<span><i class="bi bi-layers"></i> ${p.floor}</span>` : ''}
         ${shareBtn}
       </div>
-      <a class="prop-wa" href="https://wa.me/919625027172?text=${waText}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><i class="bi bi-whatsapp"></i> <span class="wa-long">WhatsApp about this property</span><span class="wa-short">WhatsApp</span></a>
+      ${waBtnHtml}
     </div>
   </div>`;
 }

@@ -407,6 +407,167 @@
     .gk-partner-showcase-sub{font-size:.86rem;color:rgba(255,255,255,.85);margin-top:4px;}
     .gk-partner-showcase-btn{background:#fff;color:#181410;text-decoration:none;font-weight:700;font-size:.84rem;padding:9px 18px;border-radius:8px;white-space:nowrap;transition:background .2s;}
     .gk-partner-showcase-btn:hover{background:#f5c842;color:#181410;}
+  
+    /* Mobile horizontal overflow lock & smooth vertical scroll */
+    html, body {
+      max-width: 100%;
+      overflow-x: clip;
+      touch-action: pan-y;
+    }
+    section, .container, .row {
+      max-width: 100%;
+    }
+
+    /* Hero Banner Crossfade & CTA Overlay */
+    .hero-banner-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      z-index: 0;
+      pointer-events: none;
+      transition: opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1), transform 6s ease;
+      transform: scale(1.03);
+    }
+    .hero-banner-img.is-visible {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .hero-video {
+      transition: opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-video.is-faded {
+      opacity: 0;
+    }
+    .hero-banner-cta-bar {
+      position: relative;
+      z-index: 3;
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding: 9px 14px;
+      background: rgba(14, 18, 29, 0.88);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(245, 200, 66, 0.55);
+      border-radius: 12px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+    }
+    @media (min-width: 992px) {
+      .hero.banner-active .hero-banner-cta-bar {
+        position: absolute;
+        right: 36px;
+        bottom: 28px;
+        margin-top: 0;
+        z-index: 4;
+      }
+    }
+    .hero-banner-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #f5c842;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-right: 4px;
+    }
+    .hero-bn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #25d366;
+      color: #fff !important;
+      text-decoration: none !important;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 8px 15px;
+      border-radius: 8px;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .hero-bn-wa:hover {
+      background: #1ebe5b;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+    }
+    .hero-bn-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #f5c842;
+      color: #181410 !important;
+      text-decoration: none !important;
+      font-weight: 800;
+      font-size: 0.86rem;
+      padding: 8px 15px;
+      border-radius: 8px;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .hero-bn-call:hover {
+      background: #ffd659;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(245, 200, 66, 0.35);
+    }
+
+    /* Desktop 3D Hover Effects */
+    @media (hover: hover) and (min-width: 992px) {
+      #resGrid .col-6, #commGrid .col-6,
+      #why .col-md-6, #testimonialsSection .col-md-4,
+      #resSocietyGrid .col-6, #commSocietyGrid .col-6,
+      #areas .col-6 {
+        perspective: 1100px;
+      }
+      .prop-card, .why-card, .testi-card, .area-mini {
+        transform-style: preserve-3d;
+        will-change: transform, box-shadow;
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .prop-card:hover {
+        transform: translateY(-8px) rotateX(2.5deg) rotateY(-2.5deg);
+        box-shadow: 0 22px 45px rgba(24, 20, 16, 0.16), 0 0 0 1px rgba(200, 101, 27, 0.18);
+      }
+      .why-card:hover, .testi-card:hover {
+        transform: translateY(-7px) rotateX(2deg) rotateY(2deg);
+        box-shadow: 0 18px 38px rgba(24, 20, 16, 0.13);
+      }
+      .area-mini:hover {
+        transform: translateY(-5px) rotateX(2deg) rotateY(-2deg);
+        box-shadow: 0 14px 30px rgba(24, 20, 16, 0.12);
+      }
+      .locality-card {
+        transform-style: preserve-3d;
+        will-change: transform, box-shadow;
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .locality-card:hover {
+        transform: translateY(-5px) scale(1.03) rotateX(2deg) rotateY(2deg);
+        box-shadow: 0 18px 36px rgba(24, 20, 16, 0.22);
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .hero-top .hero-banner-img {
+        z-index: 0;
+      }
+      .hero-banner-cta-bar {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        padding: 8px 10px;
+        gap: 8px;
+      }
+      .hero-banner-label {
+        display: none;
+      }
+      .hero-bn-wa, .hero-bn-call {
+        flex: 1;
+        justify-content: center;
+        font-size: 0.78rem;
+        padding: 8px 10px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -469,9 +630,19 @@
     <div class="container" style="position:relative;z-index:2">
       <div class="row">
         <div class="col-lg-7">
+        <img class="hero-banner-img" id="heroBannerImg" src="assets/atulyam-hero.jpg" alt="Atulyam Residency Rajnagar Extension">
         <p class="section-eyebrow text-white opacity-75 fade-up">Ghaziabad</p>
         <h1 class="hero-title fade-up delay-1">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
         <p class="hero-sub fade-up delay-2">Buy, sell or rent verified residential & commercial properties in Ghaziabad – Rajnagar Extension &amp; Indirapuram. Hundreds of verified listings await.</p>
+        <div class="hero-banner-cta-bar fade-up delay-3" id="heroBannerCtaBar">
+          <span class="hero-banner-label">Atulyam Residency:</span>
+          <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20want%20details%20for%20Atulyam%20Residency%20in%20Rajnagar%20Extension." target="_blank" rel="noopener" class="hero-bn-wa">
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </a>
+          <a href="tel:+919625027172" class="hero-bn-call">
+            <i class="bi bi-telephone-fill"></i> Call Now
+          </a>
+        </div>
         </div>
       </div>
     </div>
@@ -2574,6 +2745,35 @@ document.addEventListener('DOMContentLoaded', async function(){
   updateStats();
   openSharedFromUrl();
 });
+
+// Smooth transition from hero video to Atulyam banner image
+(function() {
+  function initHeroBannerTransition() {
+    var video = document.querySelector('.hero-video');
+    var banner = document.getElementById('heroBannerImg');
+    if (!banner) return;
+
+    function revealBanner() {
+      var heroEl = document.getElementById('heroSection');
+      if (heroEl) heroEl.classList.add('banner-active');
+      if (video) video.classList.add('is-faded');
+      banner.classList.add('is-visible');
+    }
+
+    if (video) {
+      video.addEventListener('ended', revealBanner, { once: true });
+      setTimeout(revealBanner, 6500);
+    } else {
+      setTimeout(revealBanner, 1200);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHeroBannerTransition);
+  } else {
+    initHeroBannerTransition();
+  }
+})();
 </script>
 </body>
 </html>

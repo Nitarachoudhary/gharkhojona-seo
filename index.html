@@ -407,7 +407,7 @@
     .gk-partner-showcase-sub{font-size:.86rem;color:rgba(255,255,255,.85);margin-top:4px;}
     .gk-partner-showcase-btn{background:#fff;color:#181410;text-decoration:none;font-weight:700;font-size:.84rem;padding:9px 18px;border-radius:8px;white-space:nowrap;transition:background .2s;}
     .gk-partner-showcase-btn:hover{background:#f5c842;color:#181410;}
-  
+
     /* Mobile horizontal overflow lock & smooth vertical scroll */
     html, body {
       max-width: 100%;
@@ -416,98 +416,6 @@
     }
     section, .container, .row {
       max-width: 100%;
-    }
-
-    /* Hero Banner Crossfade & CTA Overlay */
-    .hero-banner-img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0;
-      z-index: 0;
-      pointer-events: none;
-      transition: opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1), transform 6s ease;
-      transform: scale(1.03);
-    }
-    .hero-banner-img.is-visible {
-      opacity: 1;
-      transform: scale(1);
-    }
-    .hero-video {
-      transition: opacity 1.25s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .hero-video.is-faded {
-      opacity: 0;
-    }
-    .hero-banner-cta-bar {
-      position: relative;
-      z-index: 3;
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-top: 14px;
-      padding: 9px 14px;
-      background: rgba(14, 18, 29, 0.88);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(245, 200, 66, 0.55);
-      border-radius: 12px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
-    }
-    @media (min-width: 992px) {
-      .hero.banner-active .hero-banner-cta-bar {
-        position: absolute;
-        right: 36px;
-        bottom: 28px;
-        margin-top: 0;
-        z-index: 4;
-      }
-    }
-    .hero-banner-label {
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: #f5c842;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      margin-right: 4px;
-    }
-    .hero-bn-wa {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: #25d366;
-      color: #fff !important;
-      text-decoration: none !important;
-      font-weight: 700;
-      font-size: 0.86rem;
-      padding: 8px 15px;
-      border-radius: 8px;
-      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-    }
-    .hero-bn-wa:hover {
-      background: #1ebe5b;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
-    }
-    .hero-bn-call {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: #f5c842;
-      color: #181410 !important;
-      text-decoration: none !important;
-      font-weight: 800;
-      font-size: 0.86rem;
-      padding: 8px 15px;
-      border-radius: 8px;
-      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-    }
-    .hero-bn-call:hover {
-      background: #ffd659;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(245, 200, 66, 0.35);
     }
 
     /* Desktop 3D Hover Effects */
@@ -546,28 +454,133 @@
       }
     }
 
-    @media (max-width: 767.98px) {
-      .hero-top .hero-banner-img {
-        z-index: 0;
+    /* Hero Banner Popup Modal */
+    .gk-banner-popup-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 14, 20, 0.78);
+      backdrop-filter: blur(5px);
+      z-index: 100400;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+    .gk-banner-popup-overlay.is-open {
+      display: flex;
+    }
+    .gk-banner-popup-card {
+      position: relative;
+      background: #141824;
+      border: 1.5px solid rgba(245, 200, 66, 0.45);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 860px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
+      overflow: visible;
+      margin: auto;
+    }
+    .gk-banner-popup-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #c8651b;
+      color: #fff;
+      border: 2.5px solid #fff;
+      font-size: 1.05rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .gk-banner-popup-close:hover {
+      background: #a04e10;
+      transform: scale(1.08);
+    }
+    .gk-banner-popup-media {
+      border-radius: 14px 14px 0 0;
+      overflow: hidden;
+      background: #0d1018;
+    }
+    .gk-banner-popup-media img {
+      display: block;
+      width: 100%;
+      max-height: 68vh;
+      object-fit: contain;
+    }
+    .gk-banner-popup-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 12px;
+      padding: 14px 18px;
+      background: #141824;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 0 0 16px 16px;
+    }
+    .gk-popup-call-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #f5c842;
+      color: #181410 !important;
+      text-decoration: none !important;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 10px 20px;
+      border-radius: 9px;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .gk-popup-call-btn:hover {
+      background: #ffd659;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(245, 200, 66, 0.35);
+    }
+    .gk-popup-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #25d366;
+      color: #fff !important;
+      text-decoration: none !important;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 20px;
+      border-radius: 9px;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .gk-popup-wa-btn:hover {
+      background: #1ebe5b;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+    }
+    @media (max-width: 575.98px) {
+      .gk-banner-popup-close {
+        top: -10px;
+        right: -6px;
+        width: 34px;
+        height: 34px;
       }
-      .hero-banner-cta-bar {
-        display: flex;
-        width: 100%;
-        justify-content: space-between;
-        padding: 8px 10px;
+      .gk-banner-popup-footer {
+        padding: 12px;
         gap: 8px;
       }
-      .hero-banner-label {
-        display: none;
-      }
-      .hero-bn-wa, .hero-bn-call {
+      .gk-popup-call-btn, .gk-popup-wa-btn {
         flex: 1;
-        justify-content: center;
-        font-size: 0.78rem;
-        padding: 8px 10px;
+        font-size: 0.84rem;
+        padding: 10px 12px;
       }
     }
-
   </style>
 </head>
 <body>
@@ -630,19 +643,9 @@
     <div class="container" style="position:relative;z-index:2">
       <div class="row">
         <div class="col-lg-7">
-        <img class="hero-banner-img" id="heroBannerImg" src="assets/atulyam-hero.jpg" alt="Atulyam Residency Rajnagar Extension">
         <p class="section-eyebrow text-white opacity-75 fade-up">Ghaziabad</p>
         <h1 class="hero-title fade-up delay-1">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
         <p class="hero-sub fade-up delay-2">Buy, sell or rent verified residential & commercial properties in Ghaziabad – Rajnagar Extension &amp; Indirapuram. Hundreds of verified listings await.</p>
-        <div class="hero-banner-cta-bar fade-up delay-3" id="heroBannerCtaBar">
-          <span class="hero-banner-label">Atulyam Residency:</span>
-          <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20want%20details%20for%20Atulyam%20Residency%20in%20Rajnagar%20Extension." target="_blank" rel="noopener" class="hero-bn-wa">
-            <i class="bi bi-whatsapp"></i> WhatsApp
-          </a>
-          <a href="tel:+919625027172" class="hero-bn-call">
-            <i class="bi bi-telephone-fill"></i> Call Now
-          </a>
-        </div>
         </div>
       </div>
     </div>
@@ -1275,7 +1278,6 @@ function setupFilter(barId, gridId, noResultsId) {
       const cards = grid.querySelectorAll('[data-cat]');
       let visible = 0;
       cards.forEach(card => {
-        // If in partner catalogue mode, only show cards belonging to that partner
         if (window.GK_ACTIVE_CATALOGUE_AGENT) {
           if (!card.classList.contains('gk-partner-match')) {
             card.style.display = 'none';
@@ -2022,7 +2024,6 @@ function buildCardHTML(p) {
   const societyTag  = p.society ? `<span class="prop-city-tag" style="display:inline-block;background:rgba(200,101,27,.1);color:var(--primary);font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:20px;margin-left:6px;letter-spacing:.04em;">${p.society}</span>` : '';
   const postedByAttr = escHtml(String(p.postedBy||'').trim());
 
-  // Check if partner catalogue mode is active and format WhatsApp inquiry appropriately
   const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in this property:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share more details.');
   const waBtnHtml = window.GK_ACTIVE_CATALOGUE_AGENT
     ? ''
@@ -2101,20 +2102,17 @@ function renderWebsiteCards() {
   if(!resGrid||!commGrid) return;
 
   if (targetAgent) {
-    // ════════ PARTNER CATALOGUE MODE ════════
     const partnerProps = allLiveProps.filter(p => gkPropertyMatchesAgent(p, targetAgent));
     const partnerName  = (partnerProps[0] && partnerProps[0].postedBy) ? partnerProps[0].postedBy : targetAgent.toUpperCase();
     
     window.GK_ACTIVE_CATALOGUE_AGENT = targetAgent;
     window.GK_ACTIVE_CATALOGUE_NAME  = partnerName;
 
-    // Adapt Headings
     const eyebrow = document.getElementById('resSectionEyebrow');
     const title   = document.getElementById('resSectionTitle');
     if (eyebrow) eyebrow.textContent = 'Partner Portfolio';
     if (title)   title.textContent   = 'Properties by ' + partnerName;
 
-    // Inject Clean Banner without any intrusive messages
     const bannerSlot = document.getElementById('partnerShowcaseBannerSlot');
     if (bannerSlot) {
       const allUrl = window.location.origin + window.location.pathname;
@@ -2132,28 +2130,23 @@ function renderWebsiteCards() {
       `;
     }
 
-    // Split partner's listings into residential and commercial
     const res  = partnerProps.filter(p => p.type === 'residential');
     const comm = partnerProps.filter(p => p.type === 'commercial');
 
     resGrid.innerHTML  = res.length  ? res.map(buildCardHTML).join('')  : '<div class="col-12 text-center py-4 text-muted">No residential properties currently listed under this partner.</div>';
     commGrid.innerHTML = comm.length ? comm.map(buildCardHTML).join('') : '<div class="col-12 text-center py-4 text-muted">No commercial properties currently listed under this partner.</div>';
 
-    // Mark matched cards with class for filter buttons
     document.querySelectorAll('#resGrid .col-6, #commGrid .col-6').forEach(c => c.classList.add('gk-partner-match'));
 
-    // Hide commercial section if partner has no commercial listings
     const commSection = document.getElementById('commercial');
     if (commSection) commSection.style.display = comm.length ? '' : 'none';
 
-    // Scroll smoothly to the listings
     const listingsSec = document.getElementById('listings');
     if (listingsSec && !window.location.hash) {
       setTimeout(() => listingsSec.scrollIntoView({ behavior: 'smooth' }), 300);
     }
 
   } else {
-    // ════════ STANDARD MARKETPLACE MODE ════════
     window.GK_ACTIVE_CATALOGUE_AGENT = '';
     window.GK_ACTIVE_CATALOGUE_NAME  = '';
 
@@ -2746,34 +2739,58 @@ document.addEventListener('DOMContentLoaded', async function(){
   openSharedFromUrl();
 });
 
-// Smooth transition from hero video to Atulyam banner image
+// Hero Banner Popup Modal
+function openBannerPopup() {
+  var popup = document.getElementById('gkBannerPopup');
+  if (!popup) return;
+  popup.classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+}
+function closeBannerPopup() {
+  var popup = document.getElementById('gkBannerPopup');
+  if (!popup) return;
+  popup.classList.remove('is-open');
+  if (document.getElementById('adminPanel').style.display !== 'block') {
+    document.body.style.overflow = '';
+  }
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    var popup = document.getElementById('gkBannerPopup');
+    if (popup && popup.classList.contains('is-open')) {
+      closeBannerPopup();
+    }
+  }
+});
 (function() {
-  function initHeroBannerTransition() {
-    var video = document.querySelector('.hero-video');
-    var banner = document.getElementById('heroBannerImg');
-    if (!banner) return;
-
-    function revealBanner() {
-      var heroEl = document.getElementById('heroSection');
-      if (heroEl) heroEl.classList.add('banner-active');
-      if (video) video.classList.add('is-faded');
-      banner.classList.add('is-visible');
-    }
-
-    if (video) {
-      video.addEventListener('ended', revealBanner, { once: true });
-      setTimeout(revealBanner, 6500);
-    } else {
-      setTimeout(revealBanner, 1200);
-    }
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initHeroBannerTransition);
-  } else {
-    initHeroBannerTransition();
-  }
+  try {
+    if (sessionStorage.getItem('gk_banner_popup_shown')) return;
+  } catch(e) {}
+  setTimeout(function() {
+    openBannerPopup();
+    try { sessionStorage.setItem('gk_banner_popup_shown', '1'); } catch(e) {}
+  }, 2500);
 })();
 </script>
+
+<div class="gk-banner-popup-overlay" id="gkBannerPopup" role="dialog" aria-modal="true" aria-label="Featured Property Banner" onclick="if(event.target===this)closeBannerPopup()">
+  <div class="gk-banner-popup-card">
+    <button type="button" class="gk-banner-popup-close" id="gkBannerPopupClose" onclick="closeBannerPopup()" aria-label="Close popup">
+      <i class="bi bi-x-lg"></i>
+    </button>
+    <div class="gk-banner-popup-media">
+      <img src="assets/atulyam-hero.jpg" alt="Atulyam Residency Rajnagar Extension" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='assets/Rajnagar_extension.jpeg';}">
+    </div>
+    <div class="gk-banner-popup-footer">
+      <a href="tel:+919625027172" class="gk-popup-call-btn">
+        <i class="bi bi-telephone-fill"></i> Call Now
+      </a>
+      <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20would%20like%20details%20about%20the%20featured%20property%20banner." target="_blank" rel="noopener" class="gk-popup-wa-btn">
+        <i class="bi bi-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
 </body>
 </html>

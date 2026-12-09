@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>GharKhojoNa – Team Panel</title>
 <meta name="robots" content="noindex, nofollow"/>
+<link rel="icon" href="/assets/favicon.png" type="image/png"/>
+<link rel="apple-touch-icon" href="/assets/favicon.png"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
 <style>
@@ -94,10 +96,10 @@
 
   <div class="card" style="background:var(--pending-bg);border-color:#f2dd9c;">
     <i class="bi bi-info-circle me-1"></i>
-    Anything you add here is saved as <strong>Pending</strong>. It will be developed by the Website developer before it appears on the public website.
+    Anything you add here is saved as <strong>Pending</strong>. It will be reviewed by the GharKhojoNa Admin before it appears on the public website.
   </div>
 
-    <!-- PARTNER SINGLE-LINK CATALOGUE -->
+  <!-- PARTNER SINGLE-LINK CATALOGUE -->
   <div class="card" id="gkTpCatalogueCard">
     <div class="section-hd">
       <h2><i class="bi bi-collection-play-fill me-1" style="color:var(--accent);"></i>Share Your Property Catalogue</h2>
@@ -113,42 +115,104 @@
     </div>
   </div>
 
-<!-- ADD PROPERTY -->
+  <!-- ADD PROPERTY -->
   <div class="card">
     <div class="section-hd"><h2><i class="bi bi-plus-circle me-1"></i>Add a Property</h2></div>
     <div class="row g2">
-      <div><label>Property Title *</label><input type="text" id="fTitle" placeholder="e.g. 2 BHK Flat – KW Srishti"></div>
-      <div><label>Price *</label><input type="text" id="fPrice" placeholder="e.g. ₹45 Lakh or ₹12,000/mo"></div>
+      <div><label>Property Title *</label><input type="text" id="fTitle" placeholder="e.g. 2 BHK Flat – KW Srishti or 4 BHK Luxury Floor"></div>
+      <div><label>Price *</label><input type="text" id="fPrice" placeholder="e.g. ₹45 Lakh or ₹12,000/mo or ₹2.5 Cr"></div>
     </div>
     <div class="row g3">
       <div><label>Location *</label><input type="text" id="fLoc" placeholder="e.g. KW Srishti, Rajnagar Extension"></div>
       <div>
         <label>Society / Project Name *</label>
-        <input type="text" id="fSociety" list="societyList">
+        <input type="text" id="fSociety" list="societyList" placeholder="Pick or type society/project">
         <datalist id="societyList">
-          <option value="KW Srishti"></option><option value="SG Grand Rajnagar Extension"></option>
-          <option value="SCC Sapphire Rajnagar Extn."></option><option value="MCC Signature Heights"></option>
-          <option value="River Heights"></option><option value="Ajnara Integrity"></option>
-          <option value="Ajnara Fragrance"></option><option value="VVIP Addresses"></option>
-          <option value="VVIP Mangal"></option><option value="Charms Castle"></option>
-          <option value="Charms County"></option><option value="SVP Gulmohur Garden"></option>
-          <option value="Uninav Heights"></option><option value="Uninav Residena"></option>
+          <option value="KW Srishti"></option>
+          <option value="SG Grand Rajnagar Extension"></option>
+          <option value="SCC Sapphire Rajnagar Extn."></option>
+          <option value="MCC Signature Heights"></option>
+          <option value="River Heights"></option>
+          <option value="Ajnara Integrity"></option>
+          <option value="Ajnara Fragrance"></option>
+          <option value="VVIP Addresses"></option>
+          <option value="VVIP Mangal"></option>
+          <option value="Charms Castle"></option>
+          <option value="Charms County"></option>
+          <option value="SVP Gulmohur Garden"></option>
+          <option value="Uninav Heights"></option>
+          <option value="Uninav Residena"></option>
           <option value="Vasu Fortune Residency"></option>
-          <option value="Techman Moti Residency"></option><option value="Mahagun Puram"></option>
-          <option value="Migsun Roof"></option><option value="Migsun Migente"></option>
-          <option value="JKG Palm Resort"></option><option value="KDP Grand Savanna"></option>
-          <option value="LR Bluemoon Homes"></option><option value="Nilaya Greens"></option>
-          <option value="Proview Officer City"></option><option value="Gaurs Cascades"></option>
-          <option value="Mittal Rajnagar Residency"></option><option value="KW Delhi 6 Mall"></option>
-          <option value="VVIP Style Mall"></option><option value="The Great Northern Bazaar (GNB Mall)"></option>
-          <option value="City Centre Raj Nagar Extension"></option><option value="ANSA City Center"></option>
-          <option value="Charms 58 High Street"></option><option value="AVS City Palace"></option>
+          <option value="Techman Moti Residency"></option>
+          <option value="Mahagun Puram"></option>
+          <option value="Migsun Roof"></option>
+          <option value="Migsun Migente"></option>
+          <option value="JKG Palm Resort"></option>
+          <option value="KDP Grand Savanna"></option>
+          <option value="LR Bluemoon Homes"></option>
+          <option value="Nilaya Greens"></option>
+          <option value="Proview Officer City"></option>
+          <option value="Gaurs Cascades"></option>
+          <option value="Mittal Rajnagar Residency"></option>
+          <option value="Meghna Atulyam Residency"></option>
+          <option value="T&T Atlas"></option>
+          <option value="SG Orchard"></option>
+          <option value="SG Vista"></option>
+          <option value="SCC Blossom"></option>
+          <option value="Uninav Eden"></option>
+          <option value="Addela Palm Resort"></option>
+          <option value="VVIP Nest"></option>
+          <option value="VVIP Namah"></option>
+          <option value="Windsor Majesty"></option>
+          <option value="Migsun Atharva"></option>
+          <option value="Eureka Diya Greencity"></option>
+          <option value="LandCraft MetroHomes"></option>
+          <option value="Baba Kailasha Estate"></option>
+          <option value="Indus Palm Drive"></option>
+          <option value="Homfix Brookside Valley"></option>
+          <option value="Ascent Laxmi Villas"></option>
+          <option value="MNG Smart Villa"></option>
+          <option value="Planet Royal Green City"></option>
+          <option value="Jagdishpuram Grand Homz"></option>
+          <option value="Aamra Nivaasa"></option>
+          <option value="Harnandipuram Township"></option>
+          <option value="SKA Siddharth Vihar"></option>
+          <option value="AU Siddharth Vihar"></option>
+          <option value="KW Delhi 6 Mall"></option>
+          <option value="VVIP Style Mall"></option>
+          <option value="The Great Northern Bazaar (GNB Mall)"></option>
+          <option value="City Centre Raj Nagar Extension"></option>
+          <option value="ANSA City Center"></option>
+          <option value="Charms 58 High Street"></option>
+          <option value="AVS City Palace"></option>
+          <option value="Himalaya City Center Gold"></option>
+          <option value="Ajnara Fragrance Walk"></option>
+          <option value="Migsun Roof Commercial"></option>
           <option value="AVS City Square"></option>
+          <option value="JKB Commercial Hub"></option>
+          <option value="Grand Home Commercial"></option>
+          <option value="KDMG Central Point"></option>
+          <option value="Himalaya City Center"></option>
+          <option value="SVP Anandam Square"></option>
+          <option value="Shrinath The Grand Emporio"></option>
+          <option value="GKY Gold Square"></option>
+          <option value="Jyotisuper The Hub"></option>
+          <option value="Progressive Bluemoon Central"></option>
+          <option value="Global City Walk"></option>
+          <option value="Spacetech Spotlite The Mall Of Joy"></option>
+          <option value="MNG Smart I"></option>
+          <option value="Nakshatr AVS High Street"></option>
+          <option value="Shivoy High Street"></option>
+          <option value="Grace World"></option>
         </datalist>
       </div>
       <div>
         <label>Property Type</label>
-        <select id="fType"><option value="residential">Residential</option><option value="commercial">Commercial</option></select>
+        <select id="fType">
+          <option value="residential">Residential</option>
+          <option value="commercial">Commercial</option>
+          <option value="luxe">✦ Luxe (Villa / Luxury Floor)</option>
+        </select>
       </div>
     </div>
     <div class="row g3">
@@ -156,17 +220,20 @@
         <label>Category</label>
         <select id="fCat"><option value="buy">For Sale</option><option value="rent">For Rent</option><option value="new">New Launch</option></select>
       </div>
-      <div><label>BHK / Config</label><input type="text" id="fBhk" placeholder="2 BHK"></div>
+      <div><label>BHK / Config</label><input type="text" id="fBhk" placeholder="2 BHK / 4 BHK Villa / Luxury Floor"></div>
       <div><label>Area (sq.ft)</label><input type="text" id="fArea" placeholder="1,050"></div>
     </div>
     <div class="row g2">
-      <div><label>Floor</label><input type="text" id="fFloor" placeholder="5th Floor"></div>
+      <div><label>Floor</label><input type="text" id="fFloor" placeholder="5th Floor / Stilt + 4 / Duplex Villa"></div>
       <div>
         <label>Badge Label</label>
         <select id="fBadge">
-          <option value="buy">For Sale (green)</option><option value="rent">For Rent (blue)</option>
-          <option value="new">New Launch (orange)</option><option value="hot">Hot (yellow)</option>
+          <option value="buy">For Sale (green)</option>
+          <option value="rent">For Rent (blue)</option>
+          <option value="new">New Launch (orange)</option>
+          <option value="hot">Hot (yellow)</option>
           <option value="comm">Commercial (purple)</option>
+          <option value="luxe">✦ Luxe Exclusive (black &amp; gold)</option>
         </select>
       </div>
     </div>
@@ -203,16 +270,9 @@
 <div id="toast"></div>
 
 <script>
-// ══════════════════════════════════════════════════════
-// SAME deployed Apps Script Web App URL used by index.html
-// ══════════════════════════════════════════════════════
 const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGkht2SeK9sbfTAJBTNjsAup4G-Q2rlo-BS3NGd6wQ5fgHMvR/exec';
-// Shared key that lets the team panel talk to the Google script (must match TEAM_KEY in google-apps-script-v5.js)
 const TEAM_KEY = '3M9Kzd-2xwFJEvcg7LLec_mA';
 
-// ══════════════════════════════════════════════════════
-// TEAM MEMBER CREDENTIALS
-// ══════════════════════════════════════════════════════
 const TEAM_MEMBERS = [
   { username: 'rajat', name: 'Rajat', passHash: 'e46f5d0ff99fa25fecc7db1ac424b68963857e067b12d78be525c5e0b25b0563' },
   { username: 'krish', name: 'Krish', passHash: '9fe9a6e36498cce9750c2c8106dad630499add0d7cf08b484854af8fcd081a5b' },
@@ -265,9 +325,6 @@ function doLogout() {
   document.getElementById('gateWrap').style.display = 'flex';
 }
 
-// ══════════════════════════════════════════════════════
-// URL NORMALIZERS — same logic as the main site
-// ══════════════════════════════════════════════════════
 function normalizeImgUrl(url) {
   if (!url) return url;
   let driveId = null;
@@ -291,9 +348,6 @@ function normalizeYtUrl(url) {
 }
 function uid(){ return 'p_'+Math.random().toString(36).slice(2,9)+'_'+Date.now(); }
 
-// ══════════════════════════════════════════════════════
-// DATA
-// ══════════════════════════════════════════════════════
 let _allProps = null;
 
 async function fetchAll() {
@@ -337,7 +391,7 @@ function renderRemovableList() {
   if (!live.length) { box.innerHTML = '<div class="hint">No matching live listings posted by you.</div>'; return; }
   box.innerHTML = live.slice(0,40).map(p => `
     <div class="sub-item">
-      <div><div class="ttl">${p.title}</div><div class="meta">${p.society||p.loc||''} · ₹${p.price||''}</div></div>
+      <div><div class="ttl">${p.title}</div><div class="meta">${p.society||p.loc||''} · ${p.price||''}</div></div>
       <button class="btn btn-danger" onclick="requestRemoval('${p.id}','${(p.title||'').replace(/'/g,"\\'")}')"><i class="bi bi-trash3 me-1"></i>Remove</button>
     </div>`).join('');
 }
@@ -358,9 +412,6 @@ async function requestRemoval(id, title) {
   }
 }
 
-// ══════════════════════════════════════════════════════
-// SUBMIT NEW PROPERTY (always saved as 'pending')
-// ══════════════════════════════════════════════════════
 async function submitProperty() {
   const title = document.getElementById('fTitle').value.trim();
   const price = document.getElementById('fPrice').value.trim();
@@ -397,7 +448,7 @@ async function submitProperty() {
 
   try {
     await fetch(SHEET_URL, { method:'POST', mode:'no-cors', body: JSON.stringify({ action:'add', prop:p, key: TEAM_KEY }) });
-    showToast('Submitted! Waiting for the Gharkhojona to publish it.');
+    showToast('Submitted! Waiting for GharKhojoNa Admin to publish it.');
     ['fTitle','fPrice','fLoc','fSociety','fBhk','fArea','fFloor','fDesc','fImg','fImgExtra','fYt'].forEach(id => document.getElementById(id).value = '');
     await refreshData();
   } catch(e) {
@@ -414,9 +465,6 @@ function showToast(msg) {
   setTimeout(()=>t.classList.remove('show'), 3000);
 }
 
-// ══════════════════════════════════════════════════════
-// PARTNER CATALOGUE SHARE LOGIC
-// ══════════════════════════════════════════════════════
 function gkGetAgentSlug() {
   var u = "";
   try { u = sessionStorage.getItem("gk_team_username") || ""; } catch (e) {}

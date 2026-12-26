@@ -100,7 +100,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
   <style>
     :root{
-      --cta-tint:.38; --footer-tint-top:.40; --footer-tint-bottom:.62;--primary:#c8651b;--primary-dark:#a04e10;--accent:#f5c842;--gold:#f5c842;--dark:#181410;--surface:#faf8f5;--card-bg:#fff;--text-muted:#7a6f65;--border:#e8e0d6;}
+      --cta-tint:.38; --footer-tint-top:.40; --footer-tint-bottom:.62;--primary:#c8651b;--primary-dark:#a04e10;--accent:#f5c842;--gold:#c9a44c;--luxe-gold:#c9a44c;--luxe-gold-light:#e3c777;--luxe-gold-deep:#9a7728;--dark:#181410;--surface:#faf8f5;--card-bg:#fff;--text-muted:#7a6f65;--border:#e8e0d6;}
     *{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;}
     body{font-family:'DM Sans',sans-serif;background:var(--surface);color:var(--dark);padding-bottom:64px;}
@@ -109,8 +109,8 @@
     .logo-sub{font-size:0.72rem;color:var(--text-muted);display:block;letter-spacing:.15em;text-transform:uppercase;margin-top:-3px;}
     .nav-link{color:var(--dark)!important;font-weight:500;font-size:.9rem;padding:6px 12px!important;}
     .nav-link:hover{color:var(--primary)!important;}
-    .nav-link-luxe{background:#12100d!important;color:var(--accent)!important;border:1px solid rgba(245,200,66,.55);border-radius:20px;padding:6px 14px!important;font-weight:700!important;margin:0 4px;}
-    .nav-link-luxe:hover{background:#000!important;color:#ffd659!important;}
+    .nav-link-luxe{background:#11100d!important;color:var(--luxe-gold-light)!important;border:1px solid rgba(201,164,76,.5);border-radius:20px;padding:6px 14px!important;font-weight:700!important;margin:0 4px;}
+    .nav-link-luxe:hover{background:#000!important;color:#f0d998!important;border-color:rgba(227,199,119,.75);}
     .btn-post{background:var(--primary);color:#fff!important;border-radius:6px;padding:8px 18px!important;font-weight:600;}
     .btn-post:hover{background:var(--primary-dark);}
     .hero{min-height:90vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:stretch;position:relative;overflow:hidden;padding:40px 0;}
@@ -126,8 +126,8 @@
     .search-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
     .search-tabs .stab{background:var(--surface);border:1.5px solid var(--border);border-radius:8px;color:var(--dark);font-weight:600;font-size:.84rem;padding:7px 14px;cursor:pointer;transition:all .2s;}
     .search-tabs .stab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
-    .search-tabs .stab.stab-luxe{background:#12100d;color:var(--accent);border-color:rgba(245,200,66,.6);}
-    .search-tabs .stab.stab-luxe.active,.search-tabs .stab.stab-luxe:hover{background:var(--accent);color:#12100d;border-color:var(--accent);}
+    .search-tabs .stab.stab-luxe{background:#11100d;color:var(--luxe-gold-light);border-color:rgba(201,164,76,.55);}
+    .search-tabs .stab.stab-luxe.active,.search-tabs .stab.stab-luxe:hover{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));color:#11100d;border-color:var(--luxe-gold);}
     .search-input{border:1px solid var(--border);border-radius:8px;padding:10px 13px;font-size:.9rem;width:100%;}
     .search-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.12);outline:none;}
     select.search-input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0l6 8 6-8z' fill='%237a6f65'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px;}
@@ -152,24 +152,24 @@
     .fbtn.f-residential.active,.fbtn.f-residential:hover{background:#2a8a4a;border-color:#2a8a4a;color:#fff;}
     .fbtn.f-commercial{border-color:#6b4fa0;}
     .fbtn.f-commercial.active,.fbtn.f-commercial:hover{background:#6b4fa0;border-color:#6b4fa0;color:#fff;}
-    .fbtn.f-luxe{background:#181510;border-color:rgba(245,200,66,.45);color:rgba(255,255,255,.85);}
-    .fbtn.f-luxe.active,.fbtn.f-luxe:hover{background:var(--accent);border-color:var(--accent);color:#0e0c09;}
-    /* Black & Gold Luxe Section */
-    .luxe-section{background:radial-gradient(circle at 85% 15%,rgba(245,200,66,.13),transparent 42%),linear-gradient(160deg,#0c0a08 0%,#17140f 55%,#0c0a08 100%);color:#fff;border-top:2px solid rgba(245,200,66,.45);border-bottom:2px solid rgba(245,200,66,.45);}
-    .luxe-section .section-eyebrow{color:var(--accent);}
+    .fbtn.f-luxe{background:#14120e;border-color:rgba(201,164,76,.4);color:rgba(255,255,255,.84);}
+    .fbtn.f-luxe.active,.fbtn.f-luxe:hover{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));border-color:var(--luxe-gold);color:#0d0b08;}
+    /* Private Luxe Collection Section */
+    .luxe-section{background:radial-gradient(circle at 85% 15%,rgba(201,164,76,.14),transparent 45%),linear-gradient(160deg,#0a0c12 0%,#131214 55%,#0b0a09 100%);color:#fff;border-top:1px solid rgba(201,164,76,.35);border-bottom:1px solid rgba(201,164,76,.35);}
+    .luxe-section .section-eyebrow{color:var(--luxe-gold-light);}
     .luxe-section .section-title{color:#fff;}
-    .luxe-section .section-divider{background:var(--accent);}
-    .btn-luxe-explore{background:linear-gradient(135deg,#f5c842,#d4af37);color:#0e0c09!important;font-weight:800;border-radius:30px;padding:10px 26px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 26px rgba(245,200,66,.22);transition:transform .2s;}
-    .btn-luxe-explore:hover{transform:translateY(-2px);}
+    .luxe-section .section-divider{background:linear-gradient(90deg,var(--luxe-gold-light),var(--luxe-gold-deep));height:2px;width:56px;}
+    .btn-luxe-explore{background:linear-gradient(135deg,var(--luxe-gold-light) 0%,var(--luxe-gold) 100%);color:#0c0a08!important;font-weight:700;border-radius:999px;padding:10px 26px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(227,199,119,.45);box-shadow:0 8px 24px rgba(201,164,76,.2);transition:transform .18s,box-shadow .18s;}
+    .btn-luxe-explore:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,164,76,.3);}
     .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);transition:transform .28s,box-shadow .28s;border:1px solid var(--border);height:100%;display:flex;flex-direction:column;}
     .prop-card:hover{transform:translateY(-6px);box-shadow:0 14px 40px rgba(0,0,0,.13);}
-    .prop-card-luxe{background:#15120e;border:1px solid rgba(245,200,66,.35);color:#fff;}
-    .prop-card-luxe .prop-price{color:var(--accent);}
+    .prop-card-luxe{background:#131210;border:1px solid rgba(201,164,76,.32);color:#fff;}
+    .prop-card-luxe .prop-price{color:var(--luxe-gold-light);}
     .prop-card-luxe .prop-title{color:#fff;}
     .prop-card-luxe .prop-location,.prop-card-luxe .prop-desc{color:rgba(255,255,255,.72);}
-    .prop-card-luxe .prop-location i,.prop-card-luxe .prop-footer i{color:var(--accent);}
-    .prop-card-luxe .prop-footer{background:#0e0c09;border-top-color:rgba(245,200,66,.2);color:rgba(255,255,255,.78);}
-    .prop-card-luxe .prop-wa{background:linear-gradient(135deg,#f5c842,#d4af37);color:#0e0c09!important;}
+    .prop-card-luxe .prop-location i,.prop-card-luxe .prop-footer i{color:var(--luxe-gold);}
+    .prop-card-luxe .prop-footer{background:#0c0b09;border-top-color:rgba(201,164,76,.2);color:rgba(255,255,255,.78);}
+    .prop-card-luxe .prop-wa{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));color:#0d0b08!important;}
     .prop-img-wrap{position:relative;overflow:hidden;height:200px;}
     .prop-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
     .prop-card:hover .prop-img-wrap img{transform:scale(1.06);}
@@ -180,10 +180,10 @@
     .badge-sell{background:var(--primary);color:#fff;}
     .badge-new{background:var(--accent);color:var(--dark);}
     .badge-comm{background:#6b4fa0;color:#fff;}
-    .badge-luxe{background:#0c0a08;color:#f5c842;border:1px solid rgba(245,200,66,.65);}
+    .badge-luxe{background:#0c0a08;color:#e3c777;border:1px solid rgba(201,164,76,.6);}
     .cat-residential{background:rgba(42,138,74,.85);color:#fff;}
     .cat-commercial{background:rgba(107,79,160,.85);color:#fff;}
-    .cat-luxe{background:rgba(12,10,8,.9);color:#f5c842;border:1px solid rgba(245,200,66,.5);}
+    .cat-luxe{background:rgba(12,10,8,.9);color:#e3c777;border:1px solid rgba(201,164,76,.45);}
     .prop-fav{position:absolute;top:10px;right:10px;width:32px;height:32px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);}
     .prop-fav i{color:var(--primary);font-size:.9rem;}
     .prop-body{padding:16px 16px 12px;flex:1 1 auto;display:flex;flex-direction:column;}
@@ -410,15 +410,269 @@
     .gk-partner-showcase-btn{background:#fff;color:#181410;text-decoration:none;font-weight:700;font-size:.84rem;padding:9px 18px;border-radius:8px;white-space:nowrap;}
     html, body{max-width:100%;overflow-x:clip;touch-action:pan-y;}
     section,.container,.row{max-width:100%;}
-    .gk-banner-popup-overlay{display:none;position:fixed;inset:0;background:rgba(12,14,20,.78);backdrop-filter:blur(5px);z-index:100400;align-items:center;justify-content:center;padding:16px;overflow-y:auto;}
+    .gk-banner-popup-overlay{display:none;position:fixed;inset:0;background:rgba(7,10,16,.84);backdrop-filter:blur(7px);z-index:100400;align-items:center;justify-content:center;padding:22px 16px;overflow-y:auto;}
     .gk-banner-popup-overlay.is-open{display:flex;}
-    .gk-banner-popup-card{position:relative;background:#141824;border:1.5px solid rgba(245,200,66,.45);border-radius:16px;width:100%;max-width:860px;box-shadow:0 28px 80px rgba(0,0,0,.55);margin:auto;}
-    .gk-banner-popup-close{position:absolute;top:-14px;right:-14px;width:38px;height:38px;border-radius:50%;background:#c8651b;color:#fff;border:2.5px solid #fff;font-size:1.05rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;}
-    .gk-banner-popup-media{border-radius:14px 14px 0 0;overflow:hidden;background:#0d1018;}
-    .gk-banner-popup-media img{display:block;width:100%;max-height:68vh;object-fit:contain;}
-    .gk-banner-popup-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px;padding:14px 18px;background:#141824;border-top:1px solid rgba(255,255,255,.1);border-radius:0 0 16px 16px;}
-    .gk-popup-call-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#f5c842;color:#181410!important;text-decoration:none!important;font-weight:800;font-size:.92rem;padding:10px 20px;border-radius:9px;}
-    .gk-popup-wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#25d366;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:.92rem;padding:10px 20px;border-radius:9px;}
+    .gk-banner-popup-card{position:relative;background:#0b111d;border:1px solid rgba(201,164,76,.42);border-radius:18px;width:100%;max-width:900px;box-shadow:0 32px 90px rgba(0,0,0,.62);margin:auto;}
+    .gk-banner-popup-close{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;background:#111726;color:#f5f2eb;border:1.5px solid rgba(201,164,76,.75);font-size:.92rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;z-index:12;box-shadow:0 8px 20px rgba(0,0,0,.4);transition:background .18s,border-color .18s,transform .18s;}
+    .gk-banner-popup-close:hover{background:#c8651b;border-color:#fff;transform:scale(1.06);}
+    .gk-banner-popup-media{border-radius:17px 17px 0 0;overflow:hidden;background:#0b111d;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;}
+    .gk-banner-popup-media img{display:block;width:100%;height:100%;object-fit:contain;max-height:70vh;cursor:pointer;}
+    .gk-banner-popup-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:linear-gradient(90deg,#0b111d 0%,#141a28 100%);border-top:1px solid rgba(201,164,76,.28);border-radius:0 0 17px 17px;}
+    .gk-popup-call-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3c777,#c9a44c);color:#0b111d!important;text-decoration:none!important;font-weight:700;font-size:.82rem;padding:8px 16px;border-radius:999px;white-space:nowrap;transition:transform .15s,filter .15s;}
+    .gk-popup-call-btn:hover{transform:translateY(-1px);filter:brightness(1.05);}
+    .gk-popup-wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#25d366,#1ba950);color:#fff!important;text-decoration:none!important;font-weight:700;font-size:.82rem;padding:8px 16px;border-radius:999px;white-space:nowrap;transition:transform .15s,filter .15s;}
+    .gk-popup-wa-btn:hover{transform:translateY(-1px);filter:brightness(1.05);}
+
+    /* ── Navbar Channel Partners Pill ── */
+    .nav-link-cp{background:rgba(200,101,27,.10)!important;color:var(--primary)!important;border:1px solid rgba(200,101,27,.32);border-radius:20px;padding:6px 13px!important;font-weight:700!important;margin:0 3px;white-space:nowrap;}
+    .nav-link-cp:hover{background:var(--primary)!important;color:#fff!important;border-color:var(--primary);}
+    @media(min-width:992px){.navbar-nav .nav-link{padding:6px 9px!important;white-space:nowrap;font-size:.87rem;}.btn-post{padding:8px 14px!important;white-space:nowrap;}}
+
+    /* ── Channel Partners & 1-Click Project Directory ── */
+    .gkn-cp-section{background:#fff;padding:60px 0;border-bottom:1px solid var(--border);scroll-margin-top:76px;}
+    .gkn-cp-head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:20px;}
+    .gkn-cp-sub{color:var(--text-muted);font-size:.93rem;max-width:650px;margin:10px 0 0;line-height:1.55;}
+    .gkn-cp-view-toggle{display:inline-flex;background:var(--surface);border:1px solid var(--border);padding:4px;border-radius:999px;gap:3px;}
+    .gkn-cp-toggle-btn{border:none;background:transparent;padding:8px 16px;border-radius:999px;font-size:.81rem;font-weight:700;color:#5c5248;cursor:pointer;transition:background .18s,color .18s,box-shadow .18s;white-space:nowrap;}
+    .gkn-cp-toggle-btn.is-active{background:var(--dark);color:var(--accent);box-shadow:0 3px 10px rgba(24,20,16,.18);}
+    .gkn-cp-toggle-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+    /* Quick-Jump Developer Strip inside Section */
+    .gkn-cp-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:18px;}
+    .gkn-cp-strip-label{font-size:.69rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary-dark);white-space:nowrap;padding-right:4px;}
+    .gkn-cp-strip-pills{display:flex;gap:8px;flex-wrap:wrap;flex:1;min-width:160px;}
+    .gkn-cp-strip-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border-radius:999px;background:#fff;border:1px solid var(--border);color:var(--dark);font-size:.8rem;font-weight:600;text-decoration:none;cursor:pointer;transition:border-color .18s,transform .18s,background .18s;}
+    .gkn-cp-strip-pill:hover{border-color:var(--primary);background:#fdf3ec;color:var(--dark);transform:translateY(-1px);}
+    .gkn-cp-strip-pill.is-selected{border-color:var(--primary);background:#fdf3ec;box-shadow:0 0 0 2px rgba(200,101,27,.14);}
+    .gkn-cp-mini-mono{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.66rem;font-weight:800;flex-shrink:0;}
+    .gkn-cp-strip-count{font-size:.7rem;color:var(--text-muted);font-weight:700;background:var(--surface);padding:1px 7px;border-radius:999px;border:1px solid var(--border);}
+    .gkn-cp-strip-all-link{font-size:.79rem;font-weight:700;color:var(--primary);text-decoration:none;white-space:nowrap;cursor:pointer;background:none;border:0;padding:4px 6px;}
+    .gkn-cp-strip-all-link:hover{color:var(--primary-dark);text-decoration:underline;}
+
+    /* Filters & Search Row */
+    .gkn-cp-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px;}
+    .gkn-cp-filters{display:flex;gap:7px;flex-wrap:wrap;}
+    .gkn-cp-filter{border:1.5px solid var(--border);background:#fff;color:var(--dark);padding:6px 14px;border-radius:999px;font-size:.79rem;font-weight:600;cursor:pointer;transition:all .18s;white-space:nowrap;}
+    .gkn-cp-filter:hover{border-color:var(--primary);color:var(--primary);}
+    .gkn-cp-filter.is-active{background:var(--primary);border-color:var(--primary);color:#fff;}
+    .gkn-cp-search-wrap{position:relative;flex:0 1 260px;min-width:200px;}
+    .gkn-cp-search{width:100%;padding:7px 32px 7px 14px;border-radius:999px;border:1.5px solid var(--border);background:#fff;color:var(--dark);font-size:.82rem;font-family:inherit;}
+    .gkn-cp-search:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.12);}
+    .gkn-cp-search-clear{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:22px;height:22px;border:none;border-radius:50%;background:var(--surface);color:var(--text-muted);font-size:.82rem;cursor:pointer;display:none;align-items:center;justify-content:center;padding:0;line-height:1;}
+    .gkn-cp-search-clear.is-visible{display:inline-flex;}
+
+    /* Grids */
+    .gkn-cp-grid-dev{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px;}
+    .gkn-cp-grid-proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;}
+    .gkn-cp-grid-single{display:grid;grid-template-columns:1fr;}
+
+    /* Developer Card */
+    .gkn-cp-dev-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 8px 24px rgba(24,20,16,.05);transition:transform .2s,box-shadow .2s,border-color .2s;scroll-margin-top:96px;}
+    .gkn-cp-dev-card:hover{transform:translateY(-3px);border-color:#d7b69a;box-shadow:0 14px 32px rgba(24,20,16,.09);}
+    .gkn-cp-dev-card.is-highlighted{border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.22),0 14px 32px rgba(24,20,16,.1);}
+    /* Balanced editorial horizontal split when only 1 developer is displayed */
+    .gkn-cp-dev-card.is-featured{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:0;padding:0;overflow:hidden;}
+    .gkn-cp-dev-media{position:relative;min-height:260px;background:#1d1915;overflow:hidden;}
+    .gkn-cp-dev-media img{width:100%;height:100%;object-fit:cover;display:block;}
+    .gkn-cp-dev-media-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(24,20,16,.78) 0%,rgba(24,20,16,.12) 55%,transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;}
+    .gkn-cp-dev-media-kicker{font-size:.69rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);}
+    .gkn-cp-dev-media-title{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;line-height:1.2;margin-top:3px;}
+    .gkn-cp-dev-content{padding:24px;display:flex;flex-direction:column;gap:14px;}
+
+    .gkn-cp-dev-head{display:flex;gap:14px;align-items:center;}
+    .gkn-cp-logo-box{width:56px;height:56px;border-radius:14px;overflow:hidden;border:1px solid var(--border);flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;}
+    .gkn-cp-logo-box img{width:100%;height:100%;object-fit:contain;padding:4px;}
+    .gkn-cp-mono{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;}
+    .gkn-cp-badge-mandate{display:inline-flex;align-items:center;gap:5px;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.09em;background:#fdf3ec;color:var(--primary-dark);border:1px solid #f0cfb3;padding:3px 9px;border-radius:999px;margin-bottom:5px;}
+    .gkn-cp-dev-name{font-family:'Playfair Display',serif;font-size:1.18rem;font-weight:700;color:var(--dark);margin:0 0 2px;line-height:1.22;}
+    .gkn-cp-dev-meta{font-size:.78rem;color:var(--text-muted);}
+    .gkn-cp-dev-desc{font-size:.87rem;color:#544b43;margin:0;line-height:1.55;}
+
+    /* 1-Click Project Row inside Developer Card */
+    .gkn-cp-proj-list{display:flex;flex-direction:column;gap:8px;}
+    .gkn-cp-proj-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;background:#fff;border:1.5px solid var(--border);text-decoration:none!important;color:var(--dark)!important;cursor:pointer;transition:background .16s,border-color .16s,transform .16s;width:100%;text-align:left;}
+    .gkn-cp-proj-row:hover,.gkn-cp-proj-row:focus-visible{background:#fdf3ec;border-color:var(--primary);transform:translateX(2px);outline:none;}
+    .gkn-cp-proj-name{display:block;font-weight:700;font-size:.92rem;color:var(--dark);}
+    .gkn-cp-proj-sub{display:block;font-size:.76rem;color:var(--text-muted);margin-top:2px;line-height:1.35;}
+    .gkn-cp-proj-cta-chip{display:inline-flex;align-items:center;gap:5px;font-size:.76rem;font-weight:700;color:#fff;background:var(--primary);padding:6px 12px;border-radius:8px;white-space:nowrap;flex-shrink:0;}
+    .gkn-cp-proj-row:hover .gkn-cp-proj-cta-chip{background:var(--primary-dark);}
+
+    .gkn-cp-dev-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+    .gkn-cp-rera{font-size:.73rem;color:var(--text-muted);}
+    .gkn-cp-rera a{color:var(--primary-dark);font-weight:600;text-decoration:none;}
+    .gkn-cp-rera a:hover{text-decoration:underline;}
+    .gkn-cp-foot-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+    .gkn-cp-call-chip{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:8px;background:var(--dark);color:#fff!important;font-size:.76rem;font-weight:700;text-decoration:none!important;}
+    .gkn-cp-call-chip:hover{background:#2d261f;}
+    .gkn-cp-wa-chip{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:8px;background:#25d366;color:#fff!important;font-size:.76rem;font-weight:700;text-decoration:none!important;}
+    .gkn-cp-wa-chip:hover{background:#1ebe5b;}
+
+    /* Flat All-Projects Card */
+    .gkn-cp-proj-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(24,20,16,.05);transition:transform .2s,box-shadow .2s,border-color .2s;}
+    .gkn-cp-proj-card:hover{transform:translateY(-3px);border-color:#d7b69a;box-shadow:0 12px 28px rgba(24,20,16,.09);}
+    .gkn-cp-proj-card.is-featured{display:grid;grid-template-columns:minmax(260px,420px) 1fr;}
+    .gkn-cp-proj-media{position:relative;height:185px;background:#1d1915;overflow:hidden;}
+    .gkn-cp-proj-card.is-featured .gkn-cp-proj-media{height:100%;min-height:250px;}
+    .gkn-cp-proj-media img{width:100%;height:100%;object-fit:cover;display:block;}
+    .gkn-cp-stage-pill{position:absolute;top:11px;left:11px;padding:4px 10px;border-radius:999px;font-size:.67rem;font-weight:800;letter-spacing:.03em;background:rgba(24,20,16,.88);color:var(--accent);}
+    .gkn-cp-stage-pill.is-preview{background:#fff4d6;color:#7a5200;border:1px solid #f0d07b;}
+    .gkn-cp-stage-pill.is-ready{background:#e8f7ee;color:#136b36;border:1px solid #a8dec0;}
+    .gkn-cp-cat-pill{position:absolute;bottom:11px;left:11px;padding:3px 9px;border-radius:6px;font-size:.67rem;font-weight:700;backdrop-filter:blur(5px);}
+    .gkn-cp-cat-pill.is-res{background:rgba(42,138,74,.88);color:#fff;}
+    .gkn-cp-cat-pill.is-comm{background:rgba(107,79,160,.88);color:#fff;}
+    .gkn-cp-proj-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+    .gkn-cp-proj-devtag{font-size:.7rem;font-weight:800;color:var(--primary-dark);text-transform:uppercase;letter-spacing:.07em;}
+    .gkn-cp-proj-actions{display:flex;gap:8px;margin-top:auto;padding-top:10px;flex-wrap:wrap;}
+    .gkn-cp-btn-primary{flex:1;min-width:140px;text-align:center;padding:9px 14px;border-radius:9px;background:var(--primary);color:#fff!important;font-size:.82rem;font-weight:700;text-decoration:none!important;border:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:background .16s;}
+    .gkn-cp-btn-primary:hover{background:var(--primary-dark);}
+    .gkn-cp-btn-wa{padding:9px 14px;border-radius:9px;background:#25d366;color:#fff!important;font-size:.82rem;font-weight:700;text-decoration:none!important;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;}
+    .gkn-cp-btn-wa:hover{background:#1ebe5b;}
+
+    .gkn-cp-empty{grid-column:1/-1;text-align:center;padding:34px 18px;background:var(--surface);border:1.5px dashed var(--border);border-radius:14px;color:var(--text-muted);font-size:.9rem;}
+
+    /* Footer Transparency Note & Builder Tie-Up Bar */
+    .gkn-cp-footer-note{margin-top:22px;padding:15px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+    .gkn-cp-footer-note p{font-size:.76rem;color:var(--text-muted);margin:0;max-width:780px;line-height:1.5;}
+    .gkn-cp-partner-btn{padding:9px 18px;border-radius:999px;background:var(--dark);color:var(--accent)!important;font-size:.8rem;font-weight:700;text-decoration:none!important;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;}
+    .gkn-cp-partner-btn:hover{background:#2d261f;}
+
+    /* 1-Click Project Detail Modal */
+    .gkn-cp-modal-ov{display:none;position:fixed;inset:0;background:rgba(12,10,8,.76);backdrop-filter:blur(4px);z-index:100300;overflow-y:auto;padding:18px;align-items:center;justify-content:center;}
+    .gkn-cp-modal-ov.is-open{display:flex;}
+    .gkn-cp-modal-card{background:#fff;border-radius:18px;width:100%;max-width:820px;margin:auto;overflow:hidden;box-shadow:0 28px 80px rgba(0,0,0,.45);position:relative;}
+    .gkn-cp-modal-top{position:relative;height:240px;background:#1a1612;}
+    .gkn-cp-modal-top img{width:100%;height:100%;object-fit:cover;display:block;}
+    .gkn-cp-modal-top-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(18,14,10,.88) 0%,rgba(18,14,10,.25) 60%,transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:20px 24px;color:#fff;}
+    .gkn-cp-modal-close{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(24,20,16,.72);color:#fff;font-size:1rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;z-index:2;}
+    .gkn-cp-modal-close:hover{background:var(--primary);}
+    .gkn-cp-modal-body{padding:22px 24px 24px;}
+    .gkn-cp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0 18px;}
+    .gkn-cp-fact{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:10px 12px;}
+    .gkn-cp-fact-lbl{font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted);}
+    .gkn-cp-fact-val{font-size:.84rem;font-weight:700;color:var(--dark);margin-top:2px;line-height:1.3;}
+    .gkn-cp-highlights{list-style:none;padding:0;margin:8px 0 16px;display:grid;gap:6px;}
+    .gkn-cp-highlights li{font-size:.85rem;color:#3f3831;display:flex;gap:8px;align-items:flex-start;}
+    .gkn-cp-highlights li i{color:var(--primary);margin-top:3px;flex-shrink:0;}
+    .gkn-cp-rera-box{background:#fff9eb;border:1px solid #f0d799;border-radius:10px;padding:10px 13px;font-size:.77rem;color:#664909;line-height:1.45;margin-bottom:18px;}
+    .gkn-cp-modal-actions{display:flex;gap:10px;flex-wrap:wrap;}
+    .gkn-cp-modal-actions .gkn-cp-btn-wa{flex:1;min-width:170px;padding:11px 16px;}
+    .gkn-cp-modal-actions .gkn-cp-call-chip{padding:11px 18px;font-size:.84rem;border-radius:9px;}
+    .gkn-cp-modal-actions .gkn-cp-btn-outline{padding:11px 16px;border-radius:9px;border:1.5px solid var(--border);background:#fff;color:var(--dark)!important;font-size:.82rem;font-weight:700;text-decoration:none!important;display:inline-flex;align-items:center;gap:6px;}
+    .gkn-cp-modal-actions .gkn-cp-btn-outline:hover{border-color:var(--primary);color:var(--primary)!important;}
+
+    @media(max-width:767.98px){
+      .gkn-cp-section{padding:36px 0;}
+      .gkn-cp-dev-card.is-featured,.gkn-cp-proj-card.is-featured{grid-template-columns:1fr;}
+      .gkn-cp-dev-media,.gkn-cp-proj-card.is-featured .gkn-cp-proj-media{min-height:190px;height:190px;}
+      .gkn-cp-dev-content{padding:16px;}
+      .gkn-cp-filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%;padding-bottom:2px;}
+      .gkn-cp-filters::-webkit-scrollbar{display:none;}
+      .gkn-cp-filter{flex:0 0 auto;font-size:.74rem;padding:5px 12px;}
+      .gkn-cp-search-wrap{flex:1 1 100%;}
+      .gkn-cp-view-toggle{width:100%;}
+      .gkn-cp-toggle-btn{flex:1;text-align:center;padding:8px 10px;font-size:.76rem;}
+      .gkn-cp-modal-top{height:190px;}
+      .gkn-cp-modal-body{padding:16px;}
+    }
+    
+    .gkn-cp-tagline{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px;}
+    .gkn-cp-units-wrap{overflow-x:auto;margin:6px 0 16px;border:1px solid var(--border);border-radius:11px;}
+    .gkn-cp-units-tbl{width:100%;border-collapse:collapse;font-size:.79rem;min-width:520px;}
+    .gkn-cp-units-tbl th{background:var(--surface);color:var(--text-muted);font-size:.67rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;padding:9px 10px;text-align:left;border-bottom:1px solid var(--border);}
+    .gkn-cp-units-tbl td{padding:9px 10px;border-bottom:1px solid #f0e8df;vertical-align:top;color:var(--dark);line-height:1.38;}
+    .gkn-cp-units-tbl tr:last-child td{border-bottom:none;}
+    .gkn-cp-chip-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px;}
+    .gkn-cp-amenity-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:.74rem;font-weight:600;color:#4a4139;}
+    .gkn-cp-adv-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#eef3f9;border:1px solid #c9d8eb;font-size:.72rem;font-weight:700;color:#1e3a5f;}
+    .gkn-cp-modal-subhd{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:var(--dark);margin-top:12px;margin-bottom:4px;}
+    .gkn-cp-card-chips{display:flex;flex-wrap:wrap;gap:5px;}
+    .gkn-cp-card-chip{font-size:.69rem;font-weight:600;padding:2px 8px;border-radius:6px;background:#fff;border:1px solid var(--border);color:#5c5248;}
+    
+    /* ── Partner Banner Carousel Slider (Editorial Zero-Overlap Dock) ── */
+    .gkn-cp-slider{position:relative;border-radius:16px;overflow:hidden;background:#0b111d;border:1px solid rgba(201,164,76,.35);box-shadow:0 20px 52px rgba(10,16,30,.18);margin-bottom:24px;}
+    .gkn-cp-slider.is-hidden{display:none!important;}
+    .gkn-cp-viewport{overflow:hidden;width:100%;background:#0b111d;}
+    .gkn-cp-track{display:flex;transition:transform .58s cubic-bezier(.22,.61,.36,1);will-change:transform;}
+    .gkn-cp-slide{min-width:100%;flex-shrink:0;position:relative;background:#0b111d;}
+    .gkn-cp-slide.is-disabled{display:none!important;}
+    .gkn-cp-slide-media{position:relative;width:100%;aspect-ratio:16/9;background:#0b111d;overflow:hidden;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+    .gkn-cp-slide-media img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .45s ease;}
+    .gkn-cp-slide-media:hover img{transform:scale(1.012);}
+    .gkn-cp-slide-media:focus-visible{outline:2px solid var(--luxe-gold-light);outline-offset:-3px;}
+    /* Slim Progress Rail */
+    .gkn-cp-progress{width:100%;height:2px;background:rgba(255,255,255,.08);overflow:hidden;position:relative;}
+    .gkn-cp-progress-bar{height:100%;width:0%;background:linear-gradient(90deg,var(--luxe-gold-deep),var(--luxe-gold-light));transform-origin:left center;}
+    .gkn-cp-progress-bar.is-running{animation:gknSlideProgress 5.5s linear forwards;}
+    .gkn-cp-slider.is-paused .gkn-cp-progress-bar.is-running{animation-play-state:paused;}
+    @keyframes gknSlideProgress{from{width:0%;}to{width:100%;}}
+    /* Docked Unified Control & Action Strip (Zero Overlap Over Banner Art!) */
+    .gkn-cp-dock{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 16px;background:linear-gradient(90deg,#0b111d 0%,#141a28 55%,#0e1320 100%);border-top:1px solid rgba(201,164,76,.18);}
+    .gkn-cp-dock-nav{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+    .gkn-cp-arrow{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(201,164,76,.36);color:#f3efe6;font-size:.82rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .16s,border-color .16s,color .16s;padding:0;}
+    .gkn-cp-arrow:hover{background:rgba(201,164,76,.22);border-color:var(--luxe-gold-light);color:#fff;}
+    .gkn-cp-arrow:focus-visible{outline:2px solid var(--luxe-gold-light);outline-offset:2px;}
+    .gkn-cp-counter{font-size:.73rem;font-weight:700;letter-spacing:.08em;color:rgba(227,199,119,.92);font-variant-numeric:tabular-nums;min-width:44px;text-align:center;}
+    .gkn-cp-dots{display:inline-flex;align-items:center;gap:6px;padding:0 2px;}
+    .gkn-cp-dot{width:7px;height:7px;border-radius:999px;border:none;background:rgba(255,255,255,.28);cursor:pointer;padding:0;transition:width .24s ease,background .24s ease;}
+    .gkn-cp-dot.is-active{width:22px;background:linear-gradient(90deg,var(--luxe-gold),var(--luxe-gold-light));}
+    /* Quick Project Tabs inside Dock */
+    .gkn-cp-tabs{display:flex;align-items:center;gap:6px;min-width:0;overflow-x:auto;scrollbar-width:none;}
+    .gkn-cp-tabs::-webkit-scrollbar{display:none;}
+    .gkn-cp-tab{border:1px solid transparent;background:transparent;color:rgba(255,255,255,.62);font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:color .18s,background .18s,border-color .18s;}
+    .gkn-cp-tab:hover{color:#fff;background:rgba(255,255,255,.06);}
+    .gkn-cp-tab.is-active{color:var(--luxe-gold-light);background:rgba(201,164,76,.12);border-color:rgba(201,164,76,.38);}
+    .gkn-cp-tab.is-disabled{display:none!important;}
+    /* Live Interactive CTA Cluster */
+    .gkn-cp-cta-group{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+    .gkn-cp-sl-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 15px;border-radius:999px;font-size:.79rem;font-weight:700;text-decoration:none!important;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s,filter .15s,background .15s;}
+    .gkn-cp-sl-btn:hover{transform:translateY(-1px);filter:brightness(1.06);}
+    .gkn-cp-sl-det{background:rgba(255,255,255,.09);color:#f7f5f0!important;border:1px solid rgba(255,255,255,.22);}
+    .gkn-cp-sl-det:hover{background:rgba(255,255,255,.16);}
+    .gkn-cp-sl-call{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));color:#0b111d!important;}
+    .gkn-cp-sl-wa{background:linear-gradient(135deg,#25d366,#1ba950);color:#fff!important;}
+    .gkn-cp-single .gkn-cp-dock-nav,.gkn-cp-single .gkn-cp-tabs,.gkn-cp-single .gkn-cp-progress{display:none!important;}
+    .gkn-cp-single .gkn-cp-dock{justify-content:flex-end;}
+    /* Popup Dock Controls */
+    .gk-popup-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+    .gk-popup-title-chip{color:rgba(255,255,255,.9);font-size:.8rem;font-weight:600;padding-left:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:240px;}
+    .gk-popup-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+    .gk-popup-det-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.24);color:#fff!important;text-decoration:none!important;font-weight:600;font-size:.82rem;padding:8px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;}
+    .gk-popup-det-btn:hover{background:rgba(255,255,255,.16);}
+    /* Admin Panel Banner Toggle Switches */
+    .gk-sw{position:relative;display:inline-block;width:46px;height:26px;flex-shrink:0;}
+    .gk-sw input{opacity:0;width:0;height:0;position:absolute;}
+    .gk-sw-track{position:absolute;cursor:pointer;inset:0;background:#d8d0c6;border-radius:999px;transition:background .2s;}
+    .gk-sw-track::before{content:'';position:absolute;height:20px;width:20px;left:3px;bottom:3px;background:#fff;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.22);transition:transform .2s;}
+    .gk-sw input:checked + .gk-sw-track{background:#2a8a4a;}
+    .gk-sw input:checked + .gk-sw-track::before{transform:translateX(20px);}
+    .gk-sw input:focus-visible + .gk-sw-track{box-shadow:0 0 0 3px rgba(200,101,27,.28);}
+    .gk-bnr-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);}
+    .gk-bnr-row.is-off{opacity:.68;background:#f7f5f2;}
+    @media(max-width:991.98px){
+      .gkn-cp-dock{flex-wrap:wrap;gap:10px;padding:10px 12px;}
+      .gkn-cp-tabs{order:3;width:100%;padding-top:2px;}
+    }
+    @media(max-width:767.98px){
+      .gkn-cp-slider{border-radius:13px;}
+      .gkn-cp-dock{padding:9px 10px;gap:8px;}
+      .gkn-cp-dock-nav{width:100%;justify-content:space-between;}
+      .gkn-cp-tabs{display:none;}
+      .gkn-cp-cta-group{width:100%;gap:6px;}
+      .gkn-cp-sl-btn{flex:1;padding:9px 8px;font-size:.74rem;gap:5px;}
+      .gk-banner-popup-close{top:8px;right:8px;width:32px;height:32px;background:rgba(11,17,29,.88);}
+      .gk-banner-popup-footer{padding:10px 12px;gap:9px;}
+      .gk-popup-left{width:100%;justify-content:space-between;}
+      .gk-popup-title-chip{max-width:165px;font-size:.75rem;}
+      .gk-popup-actions{width:100%;}
+      .gk-popup-det-btn,.gk-popup-call-btn,.gk-popup-wa-btn{flex:1;padding:8px 8px;font-size:.75rem;gap:4px;}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .gkn-cp-track,.gkn-cp-dot,.gkn-cp-slide-media img,.gk-sw-track,.gk-sw-track::before{transition:none;}
+      .gkn-cp-progress-bar.is-running{animation:none;width:100%;}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .gkn-cp-strip-pill,.gkn-cp-dev-card,.gkn-cp-proj-card,.gkn-cp-proj-row{transition:none;}
+    }
   </style>
 </head>
 <body>
@@ -438,10 +692,11 @@
         <li class="nav-item"><a class="nav-link" href="#listings">Rent</a></li>
         <li class="nav-item"><a class="nav-link" href="#commercial">Commercial</a></li>
         <li class="nav-item"><a class="nav-link nav-link-luxe" href="#luxe"><i class="bi bi-gem me-1"></i>Luxe</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-cp" href="#channel-partners"><i class="bi bi-patch-check-fill me-1"></i>Partners</a></li>
         <li class="nav-item"><a class="nav-link" href="#localities">Societies</a></li>
         <li class="nav-item"><a class="nav-link" href="/about-us/">About Us</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        <li class="nav-item ms-2"><a class="nav-link btn-post" href="#contact">+ Post Free Property</a></li>
+        <li class="nav-item ms-1"><a class="nav-link btn-post" href="#contact">+ Post Free Property</a></li>
       </ul>
     </div>
   </div>
@@ -458,9 +713,10 @@
     <button onclick="closeDrawer()" style="background:rgba(255,255,255,.18);border:none;color:#fff;width:34px;height:34px;border-radius:6px;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;"><i class="bi bi-x-lg"></i></button>
   </div>
   <nav style="flex:1;overflow-y:auto;padding:12px 0;">
+    <a href="#channel-partners" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#fdf3ec;color:var(--primary-dark);text-decoration:none;font-weight:700;font-size:.95rem;border-bottom:1px solid #f0cfb3;"><i class="bi bi-patch-check-fill" style="color:var(--primary);font-size:1.1rem;width:20px;text-align:center;"></i> Channel Partners &amp; Projects</a>
     <a href="#listings" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-house-fill" style="color:var(--primary);font-size:1.1rem;width:20px;text-align:center;"></i> Buy &amp; Rent Homes</a>
     <a href="#commercial" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-building" style="color:var(--primary);font-size:1.1rem;width:20px;text-align:center;"></i> Commercial</a>
-    <a href="/luxe/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#12100d;color:#f5c842;text-decoration:none;font-weight:700;font-size:.95rem;border-bottom:1px solid rgba(245,200,66,.3);"><i class="bi bi-gem" style="color:#f5c842;font-size:1.1rem;width:20px;text-align:center;"></i> ✦ Luxe Villas &amp; Floors</a>
+    <a href="/luxe/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#12100d;color:#e3c777;text-decoration:none;font-weight:700;font-size:.95rem;border-bottom:1px solid rgba(201,164,76,.3);"><i class="bi bi-gem" style="color:#e3c777;font-size:1.1rem;width:20px;text-align:center;"></i> ✦ Luxe Villas &amp; Floors</a>
     <a href="#localities" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-map-fill" style="color:var(--primary);font-size:1.1rem;width:20px;text-align:center;"></i> Societies</a>
     <a href="/about-us/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-patch-check-fill" style="color:var(--primary);font-size:1.1rem;width:20px;text-align:center;"></i> About &amp; Verification</a>
     <a href="#calculator" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-calculator-fill" style="color:var(--primary);font-size:1.1rem;width:20px;text-align:center;"></i> EMI &amp; Stamp Duty</a>
@@ -559,7 +815,7 @@
                   <option>Gaurs Cascades</option>
                   <option>Mittal Rajnagar Residency</option>
                   <option>Meghna Atulyam Residency</option>
-                  <option>T&T Atlas</option>
+                  <option>T&amp;T Atlas</option>
                   <option>SG Orchard</option>
                   <option>SG Vista</option>
                   <option>SCC Blossom</option>
@@ -630,7 +886,7 @@
               </div>
             </div>
           </div>
-          <div class="hero-post-row"><span>Own a property?</span> <a href="#contact" class="hero-post-link"><i class="bi bi-plus-circle-fill"></i> Post it FREE</a> · <a href="/luxe/" style="color:#12100d;font-weight:800;text-decoration:none;"><i class="bi bi-gem" style="color:#c8651b;"></i> Explore Luxe Villas &amp; Floors</a></div>
+          <div class="hero-post-row"><span>Own a property?</span> <a href="#contact" class="hero-post-link"><i class="bi bi-plus-circle-fill"></i> Post it FREE</a> · <a href="#channel-partners" style="color:var(--primary-dark);font-weight:800;text-decoration:none;"><i class="bi bi-patch-check-fill" style="color:var(--primary);"></i> Channel Partners</a> · <a href="/luxe/" style="color:#12100d;font-weight:800;text-decoration:none;"><i class="bi bi-gem" style="color:#c8651b;"></i> Explore Luxe Villas &amp; Floors</a></div>
         </div>
       </div>
     </div>
@@ -648,6 +904,212 @@
     </div>
   </div>
 </div>
+
+<!-- ── CHANNEL PARTNERS & 1-CLICK PROJECT DIRECTORY ── -->
+<section id="channel-partners" class="gkn-cp-section" aria-labelledby="gknCpHeading">
+  <div class="container">
+    <div class="gkn-cp-head-row">
+      <div>
+        <p class="section-eyebrow mb-1"><i class="bi bi-patch-check-fill me-1"></i>Official Developer Mandates</p>
+        <h2 id="gknCpHeading" class="section-title mb-0">Channel Partners &amp; Featured Projects</h2>
+        <div class="section-divider"></div>
+        <p class="gkn-cp-sub">Direct inventory from developer partnerships in Ghaziabad &amp; NCR. Click any project below to inspect unit-wise RERA carpet vs. super/sellable areas, amenities, UP-RERA details, and connect instantly on WhatsApp.</p>
+      </div>
+      <div class="gkn-cp-view-toggle" role="tablist" aria-label="Channel partner view mode">
+        <button type="button" class="gkn-cp-toggle-btn is-active" data-cp-view="developers" role="tab" aria-selected="true">By Developer (<span id="cpDevCount">3</span>)</button>
+        <button type="button" class="gkn-cp-toggle-btn" data-cp-view="projects" role="tab" aria-selected="false">All Projects (<span id="cpProjCount">3</span>)</button>
+      </div>
+    </div>
+
+    <!-- ── PARTNER BANNER CAROUSEL SLIDER (Zero-Overlap Editorial Dock) ── -->
+    <div class="gkn-cp-slider" id="cpBannerSlider" role="region" aria-roledescription="carousel" aria-label="Featured channel partner banners">
+      <div class="gkn-cp-viewport">
+        <div class="gkn-cp-track" id="cpBannerTrack">
+          <div class="gkn-cp-slide" data-slide-slug="meghna-atulyam-residency" data-society="Atulyam Residency (Tulip &amp; Lotus)">
+            <div class="gkn-cp-slide-media" role="button" tabindex="0" aria-label="View Atulyam Residency details and floor plans" onclick="openCpModal('meghna-atulyam-residency')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCpModal('meghna-atulyam-residency');}">
+              <img src="assets/atulyam-banner.png" alt="Atulyam Residency (Tulip &amp; Lotus) – Meghna Infra Developer" loading="eager" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='assets/atulyam-banner.webp';}else if(!this.dataset.fb2){this.dataset.fb2='1';this.src='assets/atulyam-hero.jpg';}else{this.onerror=null;this.src='assets/Rajnagar_extension.jpeg';}">
+            </div>
+          </div>
+          <div class="gkn-cp-slide" data-slide-slug="kingdom-homes" data-society="Kingdom Homes (Tower C)">
+            <div class="gkn-cp-slide-media" role="button" tabindex="0" aria-label="View Kingdom Homes details and floor plans" onclick="openCpModal('kingdom-homes')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCpModal('kingdom-homes');}">
+              <img src="assets/kingdom-homes-banner.png" alt="Kingdom Homes (Tower C) – Anthem Yash Kirti Infracity Pvt. Ltd." loading="lazy" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='assets/kingdom-homes-banner.webp';}else{this.onerror=null;this.src='assets/Rajnagar_extension.jpeg';}">
+            </div>
+          </div>
+          <div class="gkn-cp-slide" data-slide-slug="entillia-one" data-society="Entillia One (Chitect / Antillia Rigel)">
+            <div class="gkn-cp-slide-media" role="button" tabindex="0" aria-label="View Entillia One details and floor plans" onclick="openCpModal('entillia-one')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openCpModal('entillia-one');}">
+              <img src="assets/entillia-one-banner.png" alt="Entillia One (Chitect / Antillia Rigel) – M/S Arcforce Infrastructure Pvt. Ltd." loading="lazy" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='assets/entillia-one-banner.webp';}else{this.onerror=null;this.src='assets/Rajnagar_extension.jpeg';}">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="gkn-cp-progress" aria-hidden="true"><div class="gkn-cp-progress-bar is-running" id="cpProgressBar"></div></div>
+      <div class="gkn-cp-dock" id="cpBannerDock" data-society="Atulyam Residency (Tulip &amp; Lotus)">
+        <div class="gkn-cp-dock-nav">
+          <button type="button" class="gkn-cp-arrow" id="cpSlidePrev" aria-label="Previous partner banner"><i class="bi bi-chevron-left"></i></button>
+          <span class="gkn-cp-counter" id="cpSlideCounter">01 / 03</span>
+          <div class="gkn-cp-dots" id="cpSlideDots">
+            <button type="button" class="gkn-cp-dot is-active" data-cp-dot-slug="meghna-atulyam-residency" aria-label="Show Atulyam Residency" aria-current="true"></button>
+            <button type="button" class="gkn-cp-dot" data-cp-dot-slug="kingdom-homes" aria-label="Show Kingdom Homes" aria-current="false"></button>
+            <button type="button" class="gkn-cp-dot" data-cp-dot-slug="entillia-one" aria-label="Show Entillia One" aria-current="false"></button>
+          </div>
+          <button type="button" class="gkn-cp-arrow" id="cpSlideNext" aria-label="Next partner banner"><i class="bi bi-chevron-right"></i></button>
+        </div>
+        <div class="gkn-cp-tabs" id="cpSlideTabs" role="tablist" aria-label="Select partner banner">
+          <button type="button" class="gkn-cp-tab is-active" data-cp-tab-slug="meghna-atulyam-residency" role="tab" aria-selected="true">Atulyam Residency</button>
+          <button type="button" class="gkn-cp-tab" data-cp-tab-slug="kingdom-homes" role="tab" aria-selected="false">Kingdom Homes</button>
+          <button type="button" class="gkn-cp-tab" data-cp-tab-slug="entillia-one" role="tab" aria-selected="false">Entillia One</button>
+        </div>
+        <div class="gkn-cp-cta-group">
+          <button type="button" class="gkn-cp-sl-btn gkn-cp-sl-det" id="cpDockDetBtn" onclick="openCpModal('meghna-atulyam-residency')"><i class="bi bi-info-circle"></i> Details</button>
+          <a href="tel:+919625027172" class="gkn-cp-sl-btn gkn-cp-sl-call"><i class="bi bi-telephone-fill"></i> Call Now</a>
+          <a id="cpDockWaBtn" href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20please%20share%20details%2C%20pricing%20%26%20floor%20plans%20for%20Atulyam%20Residency%20%28Tulip%20%26%20Lotus%29%20in%20Raj%20Nagar%20Extension." target="_blank" rel="noopener" class="gkn-cp-sl-btn gkn-cp-sl-wa"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Partner Quick-Jump Strip -->
+    <div class="gkn-cp-strip" aria-label="Authorized channel partner list">
+      <span class="gkn-cp-strip-label">Partnered Developers</span>
+      <div class="gkn-cp-strip-pills" id="cpTrustStrip">
+        <a href="#partner-meghna-infra-developer" class="gkn-cp-strip-pill" data-cp-jump="meghna-infra-developer">
+          <span class="gkn-cp-mini-mono" style="background:#8B3A1E">MI</span>
+          <span>Meghna Infra</span>
+          <span class="gkn-cp-strip-count">1</span>
+        </a>
+        <a href="#partner-anthem-yash-kirti" class="gkn-cp-strip-pill" data-cp-jump="anthem-yash-kirti">
+          <span class="gkn-cp-mini-mono" style="background:#1E3A5F">AY</span>
+          <span>Anthem Yash Kirti</span>
+          <span class="gkn-cp-strip-count">1</span>
+        </a>
+        <a href="#partner-arcforce-infrastructure" class="gkn-cp-strip-pill" data-cp-jump="arcforce-infrastructure">
+          <span class="gkn-cp-mini-mono" style="background:#4A3768">AI</span>
+          <span>Arcforce Infra</span>
+          <span class="gkn-cp-strip-count">1</span>
+        </a>
+      </div>
+      <button type="button" class="gkn-cp-strip-all-link" id="cpBrowseAllLink">1-Click All Projects →</button>
+    </div>
+
+    <!-- Filter Pills + Instant Search -->
+    <div class="gkn-cp-controls">
+      <div class="gkn-cp-filters" role="group" aria-label="Filter partner projects">
+        <button type="button" class="gkn-cp-filter is-active" data-cp-filter="all">All</button>
+        <button type="button" class="gkn-cp-filter" data-cp-filter="residential">Residential</button>
+        <button type="button" class="gkn-cp-filter" data-cp-filter="commercial">Commercial</button>
+        <button type="button" class="gkn-cp-filter" data-cp-filter="preview">Preview / New Launch</button>
+        <button type="button" class="gkn-cp-filter" data-cp-filter="under-construction">Under Construction</button>
+        <button type="button" class="gkn-cp-filter" data-cp-filter="ready">Ready to Move</button>
+      </div>
+      <div class="gkn-cp-search-wrap">
+        <input type="search" id="cpSearchInput" class="gkn-cp-search" placeholder="Search developer, project or area…" aria-label="Search channel partner projects" autocomplete="off">
+        <button type="button" id="cpSearchClear" class="gkn-cp-search-clear" aria-label="Clear search">&times;</button>
+      </div>
+    </div>
+
+    <!-- Pre-rendered SEO Markup (auto-hydrated by JS below) -->
+    <div id="cpMount" class="gkn-cp-grid-dev">
+      <article class="gkn-cp-dev-card" id="partner-meghna-infra-developer" data-society="Atulyam Residency (Tulip &amp; Lotus)">
+        <div class="gkn-cp-dev-head">
+          <div class="gkn-cp-logo-box">
+            <img src="assets/partners/meghna-infra.webp" alt="Meghna Infra Developer" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <span class="gkn-cp-mono" style="display:none;background:#8B3A1E">MI</span>
+          </div>
+          <div>
+            <span class="gkn-cp-badge-mandate"><i class="bi bi-patch-check-fill"></i> Authorized Channel Partner</span>
+            <h3 class="gkn-cp-dev-name">Meghna Infra Developer</h3>
+            <div class="gkn-cp-dev-meta">Raj Nagar Extension · 1 Project</div>
+          </div>
+        </div>
+        <p class="gkn-cp-dev-desc">Residential high-rise developer behind Atulyam Residency (Towers Tulip &amp; Lotus) in Raj Nagar Extension, featuring spacious 3 &amp; 4 BHK layouts with modern club amenities.</p>
+        <div class="gkn-cp-card-chips"><span class="gkn-cp-card-chip">Modern Clubhouse</span><span class="gkn-cp-card-chip">Swimming Pool &amp; Pool Deck</span><span class="gkn-cp-card-chip">Gymnasium</span><span class="gkn-cp-card-chip">Mini Theatre</span></div>
+        <div class="gkn-cp-proj-list">
+          <a href="/societies/meghna-atulyam-residency/" class="gkn-cp-proj-row" data-cp-open="meghna-atulyam-residency" data-society="Atulyam Residency (Tulip &amp; Lotus)">
+            <div>
+              <span class="gkn-cp-proj-name">Atulyam Residency (Tulip &amp; Lotus)</span>
+              <span class="gkn-cp-proj-sub">3 BHK (1,800 sq.ft.) · 3 BHK+Study (2,050 sq.ft.) · 4 BHK+Dress (2,480 sq.ft.) · New Launch</span>
+            </div>
+            <span class="gkn-cp-proj-cta-chip">View Details <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="gkn-cp-dev-foot">
+          <span class="gkn-cp-rera">UP-RERA: UPRERAPRJ777307/11/2026 (<a href="https://www.up-rera.in" target="_blank" rel="noopener">verify on up-rera.in</a>)</span>
+          <div class="gkn-cp-foot-actions">
+            <a href="tel:+919625027172" class="gkn-cp-call-chip"><i class="bi bi-telephone-fill"></i> Call</a>
+            <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20please%20share%20verified%20details%20for%20Meghna%20Infra%20Developer%20-%20Atulyam%20Residency%20%28Tulip%20%26%20Lotus%29." target="_blank" rel="noopener" class="gkn-cp-wa-chip"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="gkn-cp-dev-card" id="partner-anthem-yash-kirti" data-society="Kingdom Homes (Tower C)">
+        <div class="gkn-cp-dev-head">
+          <div class="gkn-cp-logo-box">
+            <img src="assets/partners/anthem.webp" alt="Anthem Yash Kirti Infracity Pvt. Ltd." loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <span class="gkn-cp-mono" style="display:none;background:#1E3A5F">AY</span>
+          </div>
+          <div>
+            <span class="gkn-cp-badge-mandate"><i class="bi bi-patch-check-fill"></i> Authorized Channel Partner</span>
+            <h3 class="gkn-cp-dev-name">Anthem Yash Kirti Infracity Pvt. Ltd.</h3>
+            <div class="gkn-cp-dev-meta">Raj Nagar Extension · 1 Project</div>
+          </div>
+        </div>
+        <p class="gkn-cp-dev-desc">Low-density residential community in Raj Nagar Extension offering 6 flats per floor, 70% open green space, and GDA-approved high-rise living.</p>
+        <div class="gkn-cp-card-chips"><span class="gkn-cp-card-chip">Clubhouse</span><span class="gkn-cp-card-chip">Gymnasium</span><span class="gkn-cp-card-chip">Green Lawn</span><span class="gkn-cp-card-chip">Cricket Pitch</span></div>
+        <div class="gkn-cp-proj-list">
+          <a href="/societies/kingdom-homes/" class="gkn-cp-proj-row" data-cp-open="kingdom-homes" data-society="Kingdom Homes (Tower C)">
+            <div>
+              <span class="gkn-cp-proj-name">Kingdom Homes (Tower C)</span>
+              <span class="gkn-cp-proj-sub">2 BHK (1,020 sq.ft.) · 3 BHK (1,505–1,560 sq.ft.) · Under Process · Preview</span>
+            </div>
+            <span class="gkn-cp-proj-cta-chip">View Details <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="gkn-cp-dev-foot">
+          <span class="gkn-cp-rera">UP-RERA: UPRERAPRJ663959 (Verify Tower C status) (<a href="https://www.up-rera.in" target="_blank" rel="noopener">verify on up-rera.in</a>)</span>
+          <div class="gkn-cp-foot-actions">
+            <a href="tel:+919625027172" class="gkn-cp-call-chip"><i class="bi bi-telephone-fill"></i> Call</a>
+            <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20please%20share%20verified%20details%20for%20Anthem%20Yash%20Kirti%20Infracity%20Pvt.%20Ltd.%20-%20Kingdom%20Homes%20%28Tower%20C%29." target="_blank" rel="noopener" class="gkn-cp-wa-chip"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="gkn-cp-dev-card" id="partner-arcforce-infrastructure" data-society="Entillia One (Chitect / Antillia Rigel)">
+        <div class="gkn-cp-dev-head">
+          <div class="gkn-cp-logo-box">
+            <img src="assets/partners/arcforce.webp" alt="M/S Arcforce Infrastructure Pvt. Ltd." loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <span class="gkn-cp-mono" style="display:none;background:#4A3768">AI</span>
+          </div>
+          <div>
+            <span class="gkn-cp-badge-mandate"><i class="bi bi-patch-check-fill"></i> Channel Partner (Confirm Mandate)</span>
+            <h3 class="gkn-cp-dev-name">M/S Arcforce Infrastructure Pvt. Ltd.</h3>
+            <div class="gkn-cp-dev-meta">Location pending confirmation · 1 Project</div>
+          </div>
+        </div>
+        <p class="gkn-cp-dev-desc">Mixed-use commercial &amp; studio development featuring retail shops, anchor stores, banquet/hotel lift cores, and studio suites on 6th–14th floors.</p>
+        <div class="gkn-cp-card-chips"><span class="gkn-cp-card-chip">Corner Two-Side 30m Road Frontage</span><span class="gkn-cp-card-chip">Dual Anchor Stores</span><span class="gkn-cp-card-chip">Dedicated Banquet &amp; Hotel Lifts</span><span class="gkn-cp-card-chip">Central Escalator Atrium</span></div>
+        <div class="gkn-cp-proj-list">
+          <a href="/commercial/entillia-one/" class="gkn-cp-proj-row" data-cp-open="entillia-one" data-society="Entillia One (Chitect / Antillia Rigel)">
+            <div>
+              <span class="gkn-cp-proj-name">Entillia One (Chitect / Antillia Rigel)</span>
+              <span class="gkn-cp-proj-sub">Retail Shops (262–1,107 sq.ft. sellable) · Anchors &amp; Hall · Studio Suites (655 sq.ft. super) · Preview · Verify Name &amp; RERA</span>
+            </div>
+            <span class="gkn-cp-proj-cta-chip">View Details <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="gkn-cp-dev-foot">
+          <span class="gkn-cp-rera">UP-RERA pending confirmation (<a href="https://www.up-rera.in" target="_blank" rel="noopener">up-rera.in</a>)</span>
+          <div class="gkn-cp-foot-actions">
+            <a href="tel:+919625027172" class="gkn-cp-call-chip"><i class="bi bi-telephone-fill"></i> Call</a>
+            <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20please%20share%20verified%20details%20for%20M/S%20Arcforce%20Infrastructure%20Pvt.%20Ltd.%20-%20Entillia%20One%20%28Chitect%20/%20Antillia%20Rigel%29." target="_blank" rel="noopener" class="gkn-cp-wa-chip"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Non-Exclusive Transparency & Developer Tie-Up Bar -->
+    <div class="gkn-cp-footer-note">
+      <p><strong>Transparency Note:</strong> Channel partner mandates are non-exclusive. Availability, carpet vs. super/sellable areas, pricing, and UP-RERA status are subject to developer confirmation. Always verify active registration on <a href="https://www.up-rera.in" target="_blank" rel="noopener" style="color:var(--primary-dark);font-weight:600;">up-rera.in</a> prior to booking.</p>
+      <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20we%20are%20a%20developer%20interested%20in%20a%20Channel%20Partner%20tie-up." target="_blank" rel="noopener" class="gkn-cp-partner-btn"><i class="bi bi-building-add"></i> Partner With Us</a>
+    </div>
+  </div>
+</section>
 
 <!-- ── RESIDENTIAL LISTINGS ─────────────────────────── -->
 <section id="listings" class="py-5 mt-2">
@@ -698,18 +1160,18 @@
   </div>
 </section>
 
-<!-- ── BLACK & GOLD LUXE SECTION (VILLAS & LUXURY FLOORS) ── -->
+<!-- ── PRIVATE LUXE COLLECTION (VILLAS & LUXURY FLOORS) ── -->
 <section id="luxe" class="luxe-section py-5">
   <div class="container">
     <div class="row align-items-end mb-3 g-3">
       <div class="col-md-8">
-        <p class="section-eyebrow"><i class="bi bi-gem me-1"></i>GharKhojoNa Luxe · Rare Beyond Compare</p>
+        <p class="section-eyebrow"><i class="bi bi-gem me-1"></i>GharKhojoNa Luxe · Private Collection</p>
         <h2 class="section-title">Independent Villas &amp; Luxury Floors</h2>
         <div class="section-divider"></div>
         <p class="mt-3 mb-0" style="color:rgba(255,255,255,.76);max-width:640px;">Bespoke 4 BHK+ stilt luxury builder floors with private lifts, plunge-pool decks, and gated villas across Raj Nagar Extension, Indirapuram, Siddharth Vihar &amp; Wave City.</p>
       </div>
       <div class="col-md-4 text-md-end">
-        <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-gem"></i> Open Full Luxe Showcase <i class="bi bi-arrow-right"></i></a>
+        <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-gem"></i> Explore Luxe Collection <i class="bi bi-arrow-right"></i></a>
       </div>
     </div>
     <div class="filter-bar" id="luxeFilterBar">
@@ -717,10 +1179,10 @@
       <button class="fbtn f-luxe" data-filter="buy">🏛️ Ready Villas &amp; Floors</button>
       <button class="fbtn f-luxe" data-filter="new">✨ New Luxe Launches</button>
     </div>
-    <div id="no-results-luxe" style="display:none;"><p class="py-4 text-center" style="color:rgba(255,255,255,.7);">Private off-market Villas &amp; Luxury Floors are available on request. <a href="/luxe/" style="color:#f5c842;font-weight:700;">Explore our Luxe Showcase</a> or WhatsApp us.</p></div>
+    <div id="no-results-luxe" style="display:none;"><p class="py-4 text-center" style="color:rgba(255,255,255,.72);">Private off-market Villas &amp; Luxury Floors are available on request. <a href="/luxe/" style="color:#e3c777;font-weight:700;">Explore the Luxe Collection</a> or WhatsApp us.</p></div>
     <div class="row g-4" id="luxeGrid"></div>
     <div class="text-center mt-4">
-      <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-stars"></i> View Dedicated Black &amp; Gold Luxe Page <i class="bi bi-arrow-right"></i></a>
+      <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-stars"></i> View Private Luxe Collection <i class="bi bi-arrow-right"></i></a>
     </div>
   </div>
 </section>
@@ -1011,7 +1473,7 @@
                   <option>Gaurs Cascades</option>
                   <option>Mittal Rajnagar Residency</option>
                   <option>Meghna Atulyam Residency</option>
-                  <option>T&T Atlas</option>
+                  <option>T&amp;T Atlas</option>
                   <option>SG Orchard</option>
                   <option>SG Vista</option>
                   <option>SCC Blossom</option>
@@ -1107,7 +1569,7 @@
       <div class="col-lg-2 col-md-6">
         <div class="footer-heading">Commercial &amp; Luxe</div>
         <ul class="footer-links">
-          <li><a href="/luxe/" style="color:#f5c842!important;font-weight:700;">✦ Luxe Villas &amp; Floors</a></li>
+          <li><a href="/luxe/" style="color:#e3c777!important;font-weight:700;">✦ Luxe Villas &amp; Floors</a></li>
           <li><a href="/commercial/kw-delhi-6-mall/">KW Delhi 6 Mall</a></li>
           <li><a href="/commercial/vvip-style-mall/">VVIP Style Mall</a></li>
           <li><a href="/commercial/the-great-northern-bazaar-gnb-mall/">GNB Mall</a></li>
@@ -1117,6 +1579,7 @@
       <div class="col-lg-2 col-md-6">
         <div class="footer-heading">Company</div>
         <ul class="footer-links">
+          <li><a href="#channel-partners">Channel Partners</a></li>
           <li><a href="/about-us/">About GharKhojoNa</a></li>
           <li><a href="/verification-process/">Verification Process</a></li>
           <li><a href="/contact-us/">Contact Us</a></li>
@@ -1565,6 +2028,67 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     <span id="sheetStatus" style="font-size:.75rem;font-weight:600;color:var(--text-muted);">🟡 Checking connection...</span>
   </div>
 
+  <!-- Banner & Popup One-Touch Controls -->
+  <div style="padding:16px 20px 0;max-width:1200px;margin:0 auto;" id="bannerAdminCard">
+    <div style="background:#fff;border:1px solid var(--border);border-radius:13px;overflow:hidden;">
+      <div style="padding:13px 18px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <i class="bi bi-sliders" style="color:var(--primary);font-size:1.05rem;"></i>
+        <div style="font-weight:700;font-size:.95rem;">Banner &amp; Popup Controls</div>
+        <span id="bnrSyncBadge" class="gk-pill" style="background:#fff4d6;color:#7a5200;">Checking sync…</span>
+        <div style="margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" onclick="openBannerPopup(0)" class="gk-btn gk-btn-o" style="padding:6px 12px;font-size:.76rem;"><i class="bi bi-eye me-1"></i>Preview Popup</button>
+          <button type="button" onclick="toggleGsSnippetBox()" class="gk-btn gk-btn-o" style="padding:6px 12px;font-size:.76rem;"><i class="bi bi-cloud-check me-1"></i>Sync Setup</button>
+        </div>
+      </div>
+      <div style="padding:15px 18px;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-bottom:12px;">
+          <div class="gk-bnr-row" id="bnrRowSlider">
+            <div>
+              <div style="font-weight:700;font-size:.84rem;">Homepage Banner Slider</div>
+              <div style="font-size:.72rem;color:var(--text-muted);">Top carousel inside Partners</div>
+            </div>
+            <label class="gk-sw" aria-label="Toggle homepage banner slider">
+              <input type="checkbox" id="chkMasterSlider" checked onchange="onBannerToggleChange()">
+              <span class="gk-sw-track"></span>
+            </label>
+          </div>
+          <div class="gk-bnr-row" id="bnrRowPopup">
+            <div>
+              <div style="font-weight:700;font-size:.84rem;">12s Rotating Popup</div>
+              <div style="font-size:.72rem;color:var(--text-muted);">Switches banner each new visit</div>
+            </div>
+            <label class="gk-sw" aria-label="Toggle rotating popup banner">
+              <input type="checkbox" id="chkMasterPopup" checked onchange="onBannerToggleChange()">
+              <span class="gk-sw-track"></span>
+            </label>
+          </div>
+        </div>
+        <div style="font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted);margin-bottom:7px;">Individual Partner Banners</div>
+        <div id="bnrPerSlugGrid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:9px;"></div>
+        <div id="bnrGsSetupBox" style="display:none;margin-top:14px;padding:12px 14px;border-radius:10px;background:#faf8f5;border:1px solid var(--border);">
+          <div style="font-size:.78rem;font-weight:700;margin-bottom:5px;">One-time Google Apps Script Setup (so switches apply to ALL visitors live)</div>
+          <p style="font-size:.74rem;color:var(--text-muted);margin-bottom:8px;line-height:1.45;">Open your Sheet → <strong>Extensions → Apps Script</strong>, paste these two handlers into <code>doGet</code> / <code>doPost</code> (using your existing owner-auth check for <code>saveSettings</code>), then click <strong>Deploy → Manage deployments → Edit → New version</strong>. Until then, toggles preview immediately in this browser.</p>
+          <pre id="bnrGsCode" style="margin:0;background:#111726;color:#e9eef7;padding:10px 12px;border-radius:8px;font-size:.71rem;overflow-x:auto;line-height:1.45;">// Inside doGet(e):
+if (e.parameter.action === 'getSettings') {
+  var raw = PropertiesService.getScriptProperties().getProperty('GKN_BANNER_SETTINGS');
+  var cfg = raw ? JSON.parse(raw) : { slider: true, popup: true, disabled: [] };
+  return ContentService.createTextOutput(JSON.stringify({ ok: true, settings: cfg }))
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+// Inside doPost(e), after verifying owner auth:
+if (body.action === 'saveSettings') {
+  if (!isOwnerAuth(body.auth)) return jsonOut({ ok: false, error: 'Unauthorized' });
+  PropertiesService.getScriptProperties().setProperty('GKN_BANNER_SETTINGS', JSON.stringify(body.settings || {}));
+  return ContentService.createTextOutput(JSON.stringify({ ok: true }))
+    .setMimeType(ContentService.MimeType.JSON);
+}</pre>
+          <button type="button" onclick="copyGsSettingsSnippet()" class="gk-btn gk-btn-o" style="margin-top:8px;padding:6px 12px;font-size:.75rem;"><i class="bi bi-copy me-1"></i>Copy Apps Script Snippet</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Team Member Accounts -->
   <div style="padding:16px 20px 0;max-width:1200px;margin:0 auto;">
     <div style="background:#fff;border:1px solid var(--border);border-radius:13px;overflow:hidden;">
@@ -1624,7 +2148,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
     </div>
     <div style="background:#14120f;border-radius:12px;padding:16px;border:1px solid rgba(245,200,66,.5);display:flex;align-items:center;gap:12px;color:#fff;">
       <div style="width:42px;height:42px;border-radius:10px;background:rgba(245,200,66,.16);display:flex;align-items:center;justify-content:center;color:#f5c842;"><i class="bi bi-gem"></i></div>
-      <div><div id="statLuxe" style="font-family:'Playfair Display',serif;font-size:1.5rem;line-height:1;color:#f5c842;">0</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);margin-top:2px;">✦ Luxe</div></div>
+      <div><div id="statLuxe" style="font-family:'Playfair Display',serif;font-size:1.5rem;line-height:1;color:#e3c777;">0</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);margin-top:2px;">✦ Luxe</div></div>
     </div>
     <div style="background:#fff;border-radius:12px;padding:16px;border:1px solid var(--border);display:flex;align-items:center;gap:12px;">
       <div style="width:42px;height:42px;border-radius:10px;background:rgba(200,101,27,.1);display:flex;align-items:center;justify-content:center;color:var(--primary);"><i class="bi bi-tag-fill"></i></div>
@@ -1725,7 +2249,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
             <option value="Gaurs Cascades"></option>
             <option value="Mittal Rajnagar Residency"></option>
             <option value="Meghna Atulyam Residency"></option>
-            <option value="T&T Atlas"></option>
+            <option value="T&amp;T Atlas"></option>
             <option value="SG Orchard"></option>
             <option value="SG Vista"></option>
             <option value="SCC Blossom"></option>
@@ -1796,7 +2320,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
       <div style="margin-bottom:14px;"><label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;margin-bottom:5px;">Extra Images — one link per line</label><textarea id="fImgExtra" rows="3" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;"></textarea></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
         <div><label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;margin-bottom:5px;">YouTube Video (optional)</label><input type="url" id="fYt" placeholder="Paste any YouTube link" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;"></div>
-        <div><label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;margin-bottom:5px;">Badge Label</label><select id="fBadge" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;background:#fff;"><option value="buy">For Sale (green)</option><option value="rent">For Rent (blue)</option><option value="new">New Launch (orange)</option><option value="hot">Hot (yellow)</option><option value="comm">Commercial (purple)</option><option value="luxe">✦ Luxe Exclusive (black &amp; gold)</option></select></div>
+        <div><label style="display:block;font-size:.73rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;margin-bottom:5px;">Badge Label</label><select id="fBadge" style="width:100%;border:1.5px solid var(--border);border-radius:8px;padding:9px 12px;font-size:.86rem;background:#fff;"><option value="buy">For Sale (green)</option><option value="rent">For Rent (blue)</option><option value="new">New Launch (orange)</option><option value="hot">Hot (yellow)</option><option value="comm">Commercial (purple)</option><option value="luxe">✦ Luxe Exclusive (Private Collection)</option></select></div>
       </div>
     </div>
     <div style="padding:14px 22px;border-top:1px solid var(--border);display:flex;gap:8px;justify-content:flex-end;">
@@ -2014,7 +2538,7 @@ function buildCardHTML(p) {
   const sid = /^[A-Za-z0-9_-]{3,80}$/.test(String(p.id||'')) ? p.id : '';
   const shareBtn = sid ? `<button type="button" class="prop-share" title="Share this property" aria-label="Share this property" onclick="event.stopPropagation();shareProp('${sid}')"><i class="bi bi-share-fill"></i><span class="sh-long">Share</span><span class="sh-short">Share</span></button>` : '';
   const societyAttr = (p.society||'').replace(/"/g,'&quot;');
-  const societyTag = p.society ? `<span style="display:inline-block;background:${isLuxe?'rgba(245,200,66,.16);color:#f5c842':'rgba(200,101,27,.1);color:var(--primary)'};font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:20px;">${p.society}</span>` : '';
+  const societyTag = p.society ? `<span style="display:inline-block;background:${isLuxe?'rgba(201,164,76,.16);color:#e3c777':'rgba(200,101,27,.1);color:var(--primary)'};font-size:.67rem;font-weight:700;padding:2px 8px;border-radius:20px;">${p.society}</span>` : '';
   const postedByAttr = escHtml(String(p.postedBy||'').trim());
   const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in this property:\n' + p.title + (p.society ? ' (' + p.society + ')' : '') + '\nPrice: ' + p.price + '\nLocation: ' + p.loc + '\nProperty ID: ' + p.id + '\nPlease share more details.');
   const waBtnHtml = window.GK_ACTIVE_CATALOGUE_AGENT ? '' : `<a class="prop-wa" href="https://wa.me/919625027172?text=${waText}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><i class="bi bi-whatsapp"></i> <span class="wa-long">${isLuxe?'WhatsApp Luxe Desk':'WhatsApp about this property'}</span><span class="wa-short">WhatsApp</span></a>`;
@@ -2080,11 +2604,13 @@ function renderWebsiteCards() {
   const resGrid      = document.getElementById('resGrid');
   const commGrid     = document.getElementById('commGrid');
   const luxeGrid     = document.getElementById('luxeGrid');
+  const cpSec        = document.getElementById('channel-partners');
   if(!resGrid||!commGrid) return;
 
-  const luxeFallbackCard = `<div class="col-12"><div class="p-4 rounded-4 text-center" style="background:rgba(255,255,255,.04);border:1px dashed rgba(245,200,66,.4);"><div class="small text-uppercase fw-bold mb-1" style="color:#f5c842;letter-spacing:.16em;">Private Collection</div><h3 class="h5 text-white mb-2">Independent Villas &amp; 4 BHK Luxury Floors Available on Request</h3><p class="small mb-3 mx-auto" style="max-width:540px;color:rgba(255,255,255,.72);">Explore our dedicated Black &amp; Gold Luxe Showcase for flagship floor plans, elevation previews, and private site visits.</p><a href="/luxe/" class="btn-luxe-explore py-2 px-4">Open /luxe/ Showcase →</a></div></div>`;
+  const luxeFallbackCard = `<div class="col-12"><div class="p-4 p-md-5 rounded-4 text-center" style="background:rgba(255,255,255,.03);border:1px solid rgba(201,164,76,.32);"><div class="small text-uppercase fw-bold mb-2" style="color:#e3c777;letter-spacing:.18em;">Private Collection</div><h3 class="h5 text-white mb-2" style="font-family:'Playfair Display',serif;">Independent Villas &amp; 4 BHK Luxury Floors Available on Request</h3><p class="small mb-4 mx-auto" style="max-width:540px;color:rgba(255,255,255,.72);">Explore our Private Luxe Collection for flagship floor plans, elevation previews, and private site visits across Ghaziabad.</p><a href="/luxe/" class="btn-luxe-explore py-2 px-4">View Luxe Collection →</a></div></div>`;
 
   if (targetAgent) {
+    if (cpSec) cpSec.style.display = 'none';
     const partnerProps = allLiveProps.filter(p => gkPropertyMatchesAgent(p, targetAgent));
     const partnerName  = (partnerProps[0] && partnerProps[0].postedBy) ? partnerProps[0].postedBy : targetAgent.toUpperCase();
     window.GK_ACTIVE_CATALOGUE_AGENT = targetAgent;
@@ -2106,6 +2632,7 @@ function renderWebsiteCards() {
     document.getElementById('commercial').style.display = comm.length ? '' : 'none';
     document.getElementById('luxe').style.display = luxe.length ? '' : 'none';
   } else {
+    if (cpSec) cpSec.style.display = '';
     window.GK_ACTIVE_CATALOGUE_AGENT = '';
     window.GK_ACTIVE_CATALOGUE_NAME  = '';
     const bannerSlot = document.getElementById('partnerShowcaseBannerSlot');
@@ -2185,7 +2712,7 @@ async function doAdminLogin(){
 async function doLogout(){ _adminAuth=null; closeAdminPanel(); showToast('Logged out','#555'); await loadProps(); renderWebsiteCards(); }
 function openAdminPanel(){
   document.getElementById('adminPanel').style.display='block'; document.body.style.overflow='hidden';
-  renderAdminTable(); updateStats(); renderPendingSection(); renderRemovedSection();
+  renderAdminTable(); updateStats(); renderPendingSection(); renderRemovedSection(); if(typeof renderBannerAdminControls==='function') renderBannerAdminControls();
   const badge = document.getElementById('sheetStatus');
   if(badge){ badge.textContent = '🟢 Google Sheet Connected'; badge.style.background = '#d4edda'; badge.style.color = '#155724'; }
 }
@@ -2217,7 +2744,7 @@ function renderAdminTable(){
       <td style="padding:11px 14px;"><img src="${p.img||FALLBACK_IMG}" style="width:48px;height:38px;border-radius:6px;object-fit:cover;border:1px solid var(--border);" onerror="this.src='${FALLBACK_IMG}'" alt="${p.title}"></td>
       <td style="padding:11px 14px;font-size:.85rem;max-width:220px;"><div style="font-weight:600">${p.title}</div><div style="font-size:.76rem;color:var(--text-muted);margin-top:2px;">${p.loc}</div></td>
       <td style="padding:11px 14px;font-weight:700;color:var(--primary);font-size:.85rem;white-space:nowrap;">${p.price}</td>
-      <td style="padding:11px 14px;"><span style="padding:3px 9px;border-radius:20px;font-size:.7rem;font-weight:700;background:${p.type==='luxe'?'#14120f':(p.type==='residential'?'rgba(42,138,74,.12)':'rgba(107,79,160,.12)')};color:${p.type==='luxe'?'#f5c842':(p.type==='residential'?'#2a8a4a':'#6b4fa0')}">${p.type==='luxe'?'✦ Luxe':(p.type==='residential'?'Residential':'Commercial')}</span></td>
+      <td style="padding:11px 14px;"><span style="padding:3px 9px;border-radius:20px;font-size:.7rem;font-weight:700;background:${p.type==='luxe'?'#14120f':(p.type==='residential'?'rgba(42,138,74,.12)':'rgba(107,79,160,.12)')};color:${p.type==='luxe'?'#e3c777':(p.type==='residential'?'#2a8a4a':'#6b4fa0')}">${p.type==='luxe'?'✦ Luxe':(p.type==='residential'?'Residential':'Commercial')}</span></td>
       <td style="padding:11px 14px;"><span style="padding:3px 9px;border-radius:20px;font-size:.7rem;font-weight:700;background:#f5f5f5;color:#555;">${catMap[p.cat]||p.cat}</span></td>
       <td style="padding:11px 14px;font-size:.78rem;color:var(--text-muted);">${p.bhk?`<div>${p.bhk}</div>`:''} ${p.area?`<div>${p.area} sq.ft</div>`:''}</td>
       <td style="padding:11px 14px;font-size:.78rem;color:var(--text-muted);">${p.postedBy||'Owner'}</td>
@@ -2358,33 +2885,1257 @@ document.addEventListener('DOMContentLoaded', async function(){
   openSharedFromUrl();
 });
 
-function openBannerPopup() {
+var GKN_BANNER_CFG_KEY = 'gkn_banner_cfg_v1';
+var _gknBannerCfg = { slider: true, popup: true, disabled: [] };
+var _gknBannerRemoteSynced = false;
+
+function readLocalBannerCfg() {
+  try {
+    var raw = localStorage.getItem(GKN_BANNER_CFG_KEY);
+    if (!raw) return null;
+    var p = JSON.parse(raw);
+    if (p && typeof p === 'object') {
+      return {
+        slider: p.slider !== false,
+        popup: p.popup !== false,
+        disabled: Array.isArray(p.disabled) ? p.disabled.map(String) : []
+      };
+    }
+  } catch(e) {}
+  return null;
+}
+function writeLocalBannerCfg(cfg) {
+  try { localStorage.setItem(GKN_BANNER_CFG_KEY, JSON.stringify(cfg)); } catch(e) {}
+}
+(function initLocalBannerCfg() {
+  var saved = readLocalBannerCfg();
+  if (saved) _gknBannerCfg = saved;
+})();
+
+function gknAllPartnerBanners() {
+  var el = document.getElementById('gkn-cp-data');
+  var list = [];
+  if (el) {
+    try {
+      var parsed = JSON.parse(el.textContent || '[]');
+      parsed.forEach(function(d){
+        (d.projects || []).forEach(function(p){
+          list.push({
+            slug: p.slug || '',
+            name: p.name || '',
+            shortTitle: p.shortTitle || p.name || '',
+            dev: d.name || '',
+            img: p.image || 'assets/Rajnagar_extension.jpeg',
+            altPath: p.bannerAltPath || '',
+            fallback: p.bannerFallback || 'assets/Rajnagar_extension.jpeg',
+            waText: p.waText || ('Hello GharKhojoNa, I would like details about ' + (p.name || 'this project') + '.')
+          });
+        });
+      });
+    } catch(e) {}
+  }
+  if (!list.length) {
+    list.push({
+      slug: 'meghna-atulyam-residency',
+      name: 'Atulyam Residency (Tulip & Lotus)',
+      shortTitle: 'Atulyam Residency',
+      dev: 'Meghna Infra Developer',
+      img: 'assets/atulyam-banner.png',
+      altPath: 'assets/atulyam-banner.webp',
+      fallback: 'assets/atulyam-hero.jpg',
+      waText: 'Hello GharKhojoNa, I would like details about Atulyam Residency in Raj Nagar Extension.'
+    });
+  }
+  return list;
+}
+function gknPopupBanners() {
+  var disabled = _gknBannerCfg.disabled || [];
+  return gknAllPartnerBanners().filter(function(b){ return disabled.indexOf(b.slug) === -1; });
+}
+
+var _gkPopupIdx = 0;
+function renderPopupBanner(idx) {
+  var list = gknPopupBanners();
+  if (!list.length) { closeBannerPopup(); return; }
+  _gkPopupIdx = ((idx % list.length) + list.length) % list.length;
+  var b = list[_gkPopupIdx];
+  var card = document.getElementById('gkBannerPopupCard');
+  var img = document.getElementById('gkBannerPopupImg');
+  var cap = document.getElementById('gkPopupCaption');
+  var wa = document.getElementById('gkPopupWaBtn');
+  var det = document.getElementById('gkPopupDetBtn');
+  var dots = document.getElementById('gkPopupDots');
+  var cnt = document.getElementById('gkPopupCounter');
+  var prev = document.getElementById('gkPopupPrev');
+  var next = document.getElementById('gkPopupNext');
+  if (card) card.setAttribute('data-society', b.name);
+  if (img) {
+    img.dataset.fb1 = '';
+    img.dataset.fb2 = '';
+    img.title = 'Click to view full details & floor plans';
+    img.onclick = function() {
+      closeBannerPopup();
+      if (b.slug && typeof window.openCpModal === 'function') window.openCpModal(b.slug);
+    };
+    img.onerror = function() {
+      if (b.altPath && !this.dataset.fb1) { this.dataset.fb1 = '1'; this.src = b.altPath; }
+      else if (b.fallback && !this.dataset.fb2) { this.dataset.fb2 = '1'; this.src = b.fallback; }
+      else { this.onerror = null; this.src = 'assets/Rajnagar_extension.jpeg'; }
+    };
+    img.src = b.img;
+    img.alt = b.name + ' – ' + b.dev;
+  }
+  if (cnt) cnt.textContent = String(_gkPopupIdx + 1).padStart(2, '0') + ' / ' + String(list.length).padStart(2, '0');
+  if (cap) cap.textContent = b.shortTitle;
+  if (wa) wa.href = 'https://wa.me/919625027172?text=' + encodeURIComponent(b.waText);
+  if (det) det.onclick = function() {
+    closeBannerPopup();
+    if (b.slug && typeof window.openCpModal === 'function') window.openCpModal(b.slug);
+  };
+  if (prev) prev.style.display = list.length > 1 ? '' : 'none';
+  if (next) next.style.display = list.length > 1 ? '' : 'none';
+  if (dots) {
+    dots.style.display = list.length > 1 ? '' : 'none';
+    dots.innerHTML = list.map(function(item, i) {
+      return '<button type="button" class="gkn-cp-dot' + (i === _gkPopupIdx ? ' is-active' : '') + '" aria-label="Show popup banner ' + (i + 1) + '" onclick="renderPopupBanner(' + i + ')"></button>';
+    }).join('');
+  }
+}
+function stepPopupBanner(delta) {
+  renderPopupBanner(_gkPopupIdx + delta);
+}
+function openBannerPopup(forcedIdx) {
   var popup = document.getElementById('gkBannerPopup'); if (!popup) return;
+  var list = gknPopupBanners();
+  if (!list.length) {
+    if (typeof showToast === 'function') showToast('All banners are switched OFF', '#c8651b');
+    return;
+  }
+  var idx = 0;
+  if (typeof forcedIdx === 'number') {
+    idx = forcedIdx;
+  } else {
+    try {
+      idx = parseInt(localStorage.getItem('gk_popup_rotation_idx') || '0', 10) || 0;
+      localStorage.setItem('gk_popup_rotation_idx', String((idx + 1) % list.length));
+    } catch(e) { idx = 0; }
+  }
+  renderPopupBanner(idx);
   popup.classList.add('is-open'); document.body.style.overflow = 'hidden';
 }
 function closeBannerPopup() {
   var popup = document.getElementById('gkBannerPopup'); if (!popup) return;
   popup.classList.remove('is-open');
-  if (document.getElementById('adminPanel').style.display !== 'block') document.body.style.overflow = '';
+  if (document.getElementById('adminPanel').style.display !== 'block' &&
+      (!document.getElementById('cpDetailModal') || !document.getElementById('cpDetailModal').classList.contains('is-open'))) {
+    document.body.style.overflow = '';
+  }
 }
+
+function updateBannerSyncBadge() {
+  var badge = document.getElementById('bnrSyncBadge');
+  if (!badge) return;
+  if (_gknBannerRemoteSynced) {
+    badge.textContent = 'Live sync active (all visitors)';
+    badge.style.background = '#e8f7ee';
+    badge.style.color = '#136b36';
+  } else {
+    badge.textContent = 'Local preview (add Apps Script snippet for all visitors)';
+    badge.style.background = '#fff4d6';
+    badge.style.color = '#7a5200';
+  }
+}
+function renderBannerAdminControls() {
+  var sChk = document.getElementById('chkMasterSlider');
+  var pChk = document.getElementById('chkMasterPopup');
+  var sRow = document.getElementById('bnrRowSlider');
+  var pRow = document.getElementById('bnrRowPopup');
+  if (sChk) sChk.checked = _gknBannerCfg.slider !== false;
+  if (pChk) pChk.checked = _gknBannerCfg.popup !== false;
+  if (sRow) sRow.classList.toggle('is-off', _gknBannerCfg.slider === false);
+  if (pRow) pRow.classList.toggle('is-off', _gknBannerCfg.popup === false);
+  var grid = document.getElementById('bnrPerSlugGrid');
+  if (grid) {
+    var dis = _gknBannerCfg.disabled || [];
+    grid.innerHTML = gknAllPartnerBanners().map(function(b) {
+      var on = dis.indexOf(b.slug) === -1;
+      return '<div class="gk-bnr-row' + (on ? '' : ' is-off') + '">' +
+        '<div><div style="font-weight:700;font-size:.82rem;">' + escHtml(b.shortTitle) + '</div>' +
+        '<div style="font-size:.7rem;color:var(--text-muted);">' + (on ? 'Visible' : 'Hidden') + '</div></div>' +
+        '<label class="gk-sw" aria-label="Toggle ' + escHtml(b.shortTitle) + '">' +
+        '<input type="checkbox" data-bnr-slug="' + escHtml(b.slug) + '"' + (on ? ' checked' : '') + ' onchange="onBannerToggleChange()">' +
+        '<span class="gk-sw-track"></span></label></div>';
+    }).join('');
+  }
+  updateBannerSyncBadge();
+}
+function toggleGsSnippetBox() {
+  var b = document.getElementById('bnrGsSetupBox');
+  if (b) b.style.display = b.style.display === 'none' ? 'block' : 'none';
+}
+function copyGsSettingsSnippet() {
+  var code = document.getElementById('bnrGsCode');
+  if (code && navigator.clipboard) {
+    navigator.clipboard.writeText(code.textContent);
+    if (typeof showToast === 'function') showToast('Apps Script snippet copied!');
+  }
+}
+async function fetchRemoteBannerCfg() {
+  if (!SHEET_URL) return;
+  try {
+    var d = await fetchJson(SHEET_URL + '?action=getSettings', { method: 'GET' });
+    if (d && d.ok && d.settings && typeof d.settings === 'object') {
+      _gknBannerCfg = {
+        slider: d.settings.slider !== false,
+        popup: d.settings.popup !== false,
+        disabled: Array.isArray(d.settings.disabled) ? d.settings.disabled.map(String) : []
+      };
+      _gknBannerRemoteSynced = true;
+      writeLocalBannerCfg(_gknBannerCfg);
+      if (typeof window.applyBannerConfig === 'function') window.applyBannerConfig();
+      renderBannerAdminControls();
+    }
+  } catch(e) {}
+}
+async function onBannerToggleChange() {
+  var sChk = document.getElementById('chkMasterSlider');
+  var pChk = document.getElementById('chkMasterPopup');
+  var disabled = [];
+  document.querySelectorAll('#bnrPerSlugGrid [data-bnr-slug]').forEach(function(inp){
+    if (!inp.checked) disabled.push(inp.getAttribute('data-bnr-slug'));
+  });
+  _gknBannerCfg = {
+    slider: sChk ? !!sChk.checked : true,
+    popup: pChk ? !!pChk.checked : true,
+    disabled: disabled
+  };
+  writeLocalBannerCfg(_gknBannerCfg);
+  if (typeof window.applyBannerConfig === 'function') window.applyBannerConfig();
+  renderBannerAdminControls();
+
+  if (SHEET_URL && _adminAuth) {
+    try {
+      var res = await scriptPost({ action: 'saveSettings', auth: _adminAuth, settings: _gknBannerCfg }, 15000);
+      if (res && res.ok) {
+        _gknBannerRemoteSynced = true;
+        updateBannerSyncBadge();
+        showToast('Banners updated live for all visitors!', '#2a8a4a');
+        return;
+      }
+    } catch(e) {}
+  }
+  _gknBannerRemoteSynced = false;
+  updateBannerSyncBadge();
+  showToast('Updated in this browser — add Apps Script snippet to sync globally', '#c8651b', 4200);
+}
+
 (function() {
-  try { if (sessionStorage.getItem('gk_banner_popup_shown')) return; } catch(e) {}
+  fetchRemoteBannerCfg();
+  // Shows once per browser tab/session (SEO-safe). Skipped on ?agent= links and when popup/banners are switched OFF.
+  try {
+    if (typeof gkGetTargetAgent === 'function' && gkGetTargetAgent()) return;
+    if (sessionStorage.getItem('gk_banner_popup_shown')) return;
+  } catch(e) {}
   setTimeout(function() {
+    if (_gknBannerCfg.popup === false) return;
+    if (!gknPopupBanners().length) return;
+    if (document.getElementById('adminPanel') && document.getElementById('adminPanel').style.display === 'block') return;
     openBannerPopup();
     try { sessionStorage.setItem('gk_banner_popup_shown', '1'); } catch(e) {}
   }, 12000);
 })();
 </script>
 
-<div class="gk-banner-popup-overlay" id="gkBannerPopup" role="dialog" aria-modal="true" aria-label="Featured Property Banner" onclick="if(event.target===this)closeBannerPopup()">
-  <div class="gk-banner-popup-card">
-    <button type="button" class="gk-banner-popup-close" id="gkBannerPopupClose" onclick="closeBannerPopup()" aria-label="Close popup"><i class="bi bi-x-lg"></i></button>
-    <div class="gk-banner-popup-media"><img src="assets/atulyam-hero.jpg" alt="Atulyam Residency Rajnagar Extension" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='assets/Rajnagar_extension.jpeg';}"></div>
-    <div class="gk-banner-popup-footer">
-      <a href="tel:+919625027172" class="gk-popup-call-btn"><i class="bi bi-telephone-fill"></i> Call Now</a>
-      <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20would%20like%20details%20about%20the%20featured%20property%20banner." target="_blank" rel="noopener" class="gk-popup-wa-btn"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+<!-- ── CHANNEL PARTNER 1-CLICK PROJECT DETAIL MODAL ── -->
+<div class="gkn-cp-modal-ov" id="cpDetailModal" role="dialog" aria-modal="true" aria-labelledby="cpModalTitle" onclick="if(event.target===this)closeCpModal()">
+  <div class="gkn-cp-modal-card" id="cpDetailCard">
+    <div class="gkn-cp-modal-top">
+      <img id="cpModalImg" src="assets/Rajnagar_extension.jpeg" alt="Project preview" onerror="this.onerror=null;this.src='assets/Rajnagar_extension.jpeg';">
+      <button type="button" class="gkn-cp-modal-close" onclick="closeCpModal()" aria-label="Close project details"><i class="bi bi-x-lg"></i></button>
+      <div class="gkn-cp-modal-top-grad">
+        <div id="cpModalBadges" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;"></div>
+        <div id="cpModalTagline" class="gkn-cp-tagline"></div>
+        <h3 id="cpModalTitle" style="font-family:'Playfair Display',serif;font-size:clamp(1.35rem,3vw,1.8rem);font-weight:700;margin:0;line-height:1.18;"></h3>
+        <div id="cpModalDevLine" style="font-size:.82rem;color:rgba(255,255,255,.86);margin-top:4px;"></div>
+      </div>
+    </div>
+    <div class="gkn-cp-modal-body">
+      <p id="cpModalNote" style="font-size:.9rem;color:#4a4139;line-height:1.58;margin:0;"></p>
+      <div id="cpModalAdvisory" class="gkn-cp-chip-row" style="display:none;"></div>
+      <div class="gkn-cp-facts" id="cpModalFacts"></div>
+
+      <div id="cpModalUnitsBlock" style="display:none;">
+        <div class="gkn-cp-modal-subhd">Unit Configurations &amp; Area Breakdown</div>
+        <div class="gkn-cp-units-wrap">
+          <table class="gkn-cp-units-tbl">
+            <thead>
+              <tr>
+                <th>Unit / Floor</th>
+                <th>RERA Carpet</th>
+                <th>Super / Sellable</th>
+                <th>Key Layout &amp; Dimensions</th>
+              </tr>
+            </thead>
+            <tbody id="cpModalUnitsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="gkn-cp-modal-subhd">Key Highlights</div>
+      <ul class="gkn-cp-highlights" id="cpModalHighlights"></ul>
+
+      <div id="cpModalAmenitiesBlock" style="display:none;">
+        <div class="gkn-cp-modal-subhd">Amenities &amp; Features</div>
+        <div id="cpModalAmenities" class="gkn-cp-chip-row"></div>
+      </div>
+
+      <div id="cpModalConnectivity" style="font-size:.83rem;color:var(--text-muted);line-height:1.5;margin-bottom:14px;"></div>
+      <div class="gkn-cp-rera-box" id="cpModalReraBox"></div>
+      <div class="gkn-cp-modal-actions">
+        <a id="cpModalWa" href="https://wa.me/919625027172" target="_blank" rel="noopener" class="gkn-cp-btn-wa"><i class="bi bi-whatsapp"></i> Get Updates &amp; Floor Plan</a>
+        <a id="cpModalCall" href="tel:+919625027172" class="gkn-cp-call-chip"><i class="bi bi-telephone-fill"></i> +91 96250 27172</a>
+        <a id="cpModalPage" href="#" class="gkn-cp-btn-outline" style="display:none;">Full Project Page <i class="bi bi-arrow-right"></i></a>
+      </div>
     </div>
   </div>
 </div>
+
+<!-- GKN_CP_DATA_START -->
+<script id="gkn-cp-data" type="application/json">
+[
+  {
+    "id": "meghna-infra-developer",
+    "name": "Meghna Infra Developer",
+    "shortName": "Meghna Infra",
+    "initials": "MI",
+    "accentColor": "#8B3A1E",
+    "logo": "assets/partners/meghna-infra.webp",
+    "mandateLabel": "Authorized Channel Partner",
+    "reraNote": "UPRERAPRJ777307/11/2026",
+    "localities": [
+      "Raj Nagar Extension"
+    ],
+    "summary": "Residential high-rise developer behind Atulyam Residency (Towers Tulip & Lotus) in Raj Nagar Extension, featuring spacious 3 & 4 BHK layouts with modern club amenities.",
+    "projects": [
+      {
+        "name": "Atulyam Residency (Tulip & Lotus)",
+        "slug": "meghna-atulyam-residency",
+        "url": "/societies/meghna-atulyam-residency/",
+        "hasStaticPage": true,
+        "category": "residential",
+        "stage": "preview",
+        "stageLabel": "New Launch",
+        "tagline": "Rare Beyond Compare",
+        "locality": "Raj Nagar Extension, Ghaziabad",
+        "configs": "3 BHK (1,800 sq.ft.) · 3 BHK+Study (2,050 sq.ft.) · 4 BHK+Dress (2,480 sq.ft.)",
+        "towers": "Tulip & Lotus",
+        "openArea": "",
+        "rera": "UPRERAPRJ777307/11/2026",
+        "reraStatusNote": "Official UP-RERA lists ATULYAM RESIDENCY under UPRERAPRJ777307/11/2026 (registered 17-11-2026, proposed completion 08-07-2031; co-promoter LR Infrahomes). Confirm RERA carpet area for Types 2 & 3 on up-rera.in before booking; Type-1 CAD confirms 118.00 sq.mt. carpet.",
+        "note": "Luxury 3 & 4 BHK residences across Tulip & Lotus towers featuring wide wrap-around balconies, dedicated foyers, utility balconies, and 12 lifestyle amenities including a mini theatre, spa, and pickleball court.",
+        "unitPlans": [
+          {
+            "type": "Type-3",
+            "config": "3 BHK + 3 Toilets",
+            "carpetSqm": null,
+            "carpetSqft": null,
+            "builtUpSqm": null,
+            "superSqm": null,
+            "superSqft": 1800,
+            "balconyHighlight": "10'-0\" wide main + 5'-7\" utility + 7'-9\" + 7'-6\" balconies",
+            "keyDims": "Drawing/Dining 11'-0\"/10'-0\" × 27'-8\"; Master Bed 11'-0\" × 14'-0\"; Bed 2 & 3: 11'-0\" × 12'-0\"; Kitchen 7'-6\" × 10'-0\""
+          },
+          {
+            "type": "Type-2",
+            "config": "3 BHK + 3 Toilets + Study",
+            "carpetSqm": null,
+            "carpetSqft": null,
+            "builtUpSqm": null,
+            "superSqm": null,
+            "superSqft": 2050,
+            "balconyHighlight": "7'-0\" main + 7'-6\" + 7'-0\" balconies",
+            "keyDims": "Drawing 12'-0\" × 16'-1\"; Dining 10'-0\" × 9'-0\" (verify mm printed as 3350); Master Bed 11'-0\" × 13'-6\"; Study 10'-0\" × 8'-0\"; Foyer 4'-8\" × 8'-3\""
+          },
+          {
+            "type": "Type-1",
+            "config": "4 BHK + 3 Toilets + Dress",
+            "carpetSqm": 118.0,
+            "carpetSqft": 1270.14,
+            "builtUpSqm": 191.35,
+            "builtUpBreakdown": "Built-up 166.25 sq.mt. + Circulation 25.10 sq.mt.",
+            "superSqm": 230.39,
+            "superSqft": 2480,
+            "balconyHighlight": "6'-0\" + 7'-0\" + 7'-10½\" drawing + 7'-10½\" utility balconies",
+            "keyDims": "Foyer 6'-0\" × 7'-2\"; Drawing 12'-0\" × 15'-0\"; Dining 14'-6\" × 11'-0\"; Master Bed 11'-0\" × 15'-8\" + Dress 5'-0\" × 5'-0\"; Kitchen 8'-0\" × 11'-3\""
+          }
+        ],
+        "amenities": [
+          "Modern Clubhouse",
+          "Swimming Pool & Pool Deck",
+          "Gymnasium",
+          "Mini Theatre",
+          "Yoga Room",
+          "Spa",
+          "Terrace Garden",
+          "Pickleball Court",
+          "Indoor Games",
+          "Kids Play Area",
+          "24×7 Security"
+        ],
+        "highlights": [
+          "3 BHK (Type-3): 1,800 sq.ft. super area with 10'-0\" wide balcony",
+          "3 BHK + Study (Type-2): 2,050 sq.ft. super area with entrance foyer",
+          "4 BHK + Dress (Type-1): 2,480 sq.ft. super area (118.00 sq.mt. / ~1,270 sq.ft. carpet, 191.35 sq.mt. total built-up)",
+          "Towers Tulip & Lotus with clubhouse, pool deck, mini theatre & pickleball court",
+          "UP-RERA listed: UPRERAPRJ777307/11/2026"
+        ],
+        "connectivity": "Raj Nagar Extension, Ghaziabad corridor with access to NH-58, Hindon Elevated Road, Delhi-Meerut Expressway & Namo Bharat RRTS stations (exact distances to be confirmed on site visit).",
+        "advisoryTags": [],
+        "image": "assets/atulyam-banner.png",
+        "ctaText": "View Project Details",
+        "bannerFallback": "assets/atulyam-hero.jpg",
+        "waText": "Hello GharKhojoNa, please share details, pricing & floor plans for Atulyam Residency (Tulip & Lotus) in Raj Nagar Extension.",
+        "bannerAltPath": "assets/atulyam-banner.webp",
+        "shortTitle": "Atulyam Residency"
+      }
+    ]
+  },
+  {
+    "id": "anthem-yash-kirti",
+    "name": "Anthem Yash Kirti Infracity Pvt. Ltd.",
+    "shortName": "Anthem Yash Kirti",
+    "initials": "AY",
+    "accentColor": "#1E3A5F",
+    "logo": "assets/partners/anthem.webp",
+    "mandateLabel": "Authorized Channel Partner",
+    "reraNote": "UPRERAPRJ663959 (Verify Tower C status)",
+    "localities": [
+      "Raj Nagar Extension"
+    ],
+    "summary": "Low-density residential community in Raj Nagar Extension offering 6 flats per floor, 70% open green space, and GDA-approved high-rise living.",
+    "projects": [
+      {
+        "name": "Kingdom Homes (Tower C)",
+        "slug": "kingdom-homes",
+        "url": "/societies/kingdom-homes/",
+        "hasStaticPage": false,
+        "category": "residential",
+        "stage": "preview",
+        "stageLabel": "Under Process · Preview",
+        "tagline": "Live Life King Size",
+        "locality": "Main Road, NH-58 Bypass, Raj Nagar Extension, Ghaziabad",
+        "configs": "2 BHK (1,020 sq.ft.) · 3 BHK (1,505–1,560 sq.ft.)",
+        "towers": "Tower C (6 units/floor; Block D 1 BHK noted in layout)",
+        "openArea": "70% Open & Green Area",
+        "rera": "UPRERAPRJ663959",
+        "reraStatusNote": "UP-RERA lists UPRERAPRJ663959 under project name 'OZONE CLASSIK' (Anthem Yash Kirti Infracity Pvt. Ltd., Noor Nagar & Sadeek Nagar, Ghaziabad 201001, extended up to 29-05-2027), including Block-D (Kingdom Homes). Confirm Tower C active status on up-rera.in before booking.",
+        "note": "GDA-approved low-density project with 6 apartments per floor, 70% open green area, earthquake-resistant RCC framed structure, and 45m/24m approach roads. Tower C is currently under process—preview & alerts only.",
+        "unitPlans": [
+          {
+            "type": "Type-7",
+            "config": "2 BHK + 2 Toilets",
+            "carpetSqm": 49.19,
+            "carpetSqft": 529.48,
+            "balconySqm": 9.52,
+            "extWallSqm": 5.72,
+            "commonSqm": 29.4,
+            "cupboardSqm": 0.94,
+            "superSqm": 94.77,
+            "superSqft": 1020,
+            "balconyHighlight": "5'-0\" wide balconies",
+            "keyDims": "Drawing 15'-6\" × 10'-0\"; Bed 1: 12'-0\" × 10'-0\"; Bed 2: 10'-0\" × 10'-0\"; Kitchen 6'-9\" × 8'-0\"; Toilets 7'-8\" × 5'-0\" & 7'-0\" × 5'-0\""
+          },
+          {
+            "type": "Type-6A",
+            "config": "3 BHK + 2 Toilets",
+            "carpetSqm": 67.89,
+            "carpetSqft": 730.77,
+            "balconySqm": 18.7,
+            "extWallSqm": 6.66,
+            "commonSqm": 43.3,
+            "cupboardSqm": 3.35,
+            "superSqm": 139.9,
+            "superSqft": 1505,
+            "balconyHighlight": "5'-0\" wide balconies",
+            "keyDims": "Drawing 10'-0\" × 15'-0\"; Dining 10'-0\" × 9'-0\"; Kitchen 6'-0\" × 9'-0\"; Beds 13'-0\" × 10'-0\", 11'-0\" × 10'-6\", 10'-0\" × 10'-0\""
+          },
+          {
+            "type": "Type-6",
+            "config": "3 BHK + 2 Toilets",
+            "carpetSqm": 67.89,
+            "carpetSqft": 730.77,
+            "balconySqm": 23.35,
+            "extWallSqm": 6.66,
+            "commonSqm": 43.68,
+            "cupboardSqm": 3.35,
+            "superSqm": 144.93,
+            "superSqft": 1560,
+            "balconyHighlight": "5'-0\" wide wrap balconies (larger than Type-6A)",
+            "keyDims": "Drawing 10'-0\" × 15'-0\"; Dining 10'-0\" × 9'-0\"; Kitchen 6'-0\" × 9'-0\"; Beds 13'-0\" × 10'-0\", 11'-0\" × 10'-6\", 10'-0\" × 10'-0\""
+          }
+        ],
+        "amenities": [
+          "Clubhouse",
+          "Gymnasium",
+          "Green Lawn",
+          "Cricket Pitch",
+          "Badminton Court",
+          "Kids Play Area",
+          "Water Fountain",
+          "Commercial High Street",
+          "Car Parking"
+        ],
+        "highlights": [
+          "GDA Approved · Low density: only 6 residences per floor (3× T-6, 1× T-6A, 2× T-7)",
+          "70% open & green space · Earthquake-resistant RCC framed structure",
+          "2 BHK (Type-7): 1,020 sq.ft. (49.19 sq.mt. RERA carpet)",
+          "3 BHK (Type-6A): 1,505 sq.ft. & (Type-6): 1,560 sq.ft. (67.89 sq.mt. RERA carpet each)",
+          "45m wide Master Plan Road & 24m proposed road · Nationalized bank loans available"
+        ],
+        "connectivity": "Per developer brochure (verify live travel times): City Forest 2 km (5 min), Metro 3 km (2 min), Elevated Road 3 km (7 min), Cricket Stadium 3.5 km (7 min), Rapid Rail/RRTS 4 km (9 min), NH 5 km (2 min), Columbia Asia Hospital 6 km (10 min), Peripheral Hwy 6 km (10 min), Hindon Airport 15 km (20 min).",
+        "advisoryTags": [
+          "Managed by Cushman & Wakefield",
+          "Monitored by SWAMIH Investment Fund I (SBICAP Ventures)",
+          "Strategic Partner: ANAROCK"
+        ],
+        "image": "assets/kingdom-homes-banner.png",
+        "ctaText": "View Project Details",
+        "bannerAltPath": "assets/kingdom-homes-banner.webp",
+        "bannerFallback": "assets/Rajnagar_extension.jpeg",
+        "waText": "Hello GharKhojoNa, please share verified details & Tower C updates for Kingdom Homes by Anthem Yash Kirti.",
+        "shortTitle": "Kingdom Homes"
+      }
+    ]
+  },
+  {
+    "id": "arcforce-infrastructure",
+    "name": "M/S Arcforce Infrastructure Pvt. Ltd.",
+    "shortName": "Arcforce Infra",
+    "initials": "AI",
+    "accentColor": "#4A3768",
+    "logo": "assets/partners/arcforce.webp",
+    "mandateLabel": "Channel Partner (Confirm Mandate)",
+    "reraNote": "UP-RERA pending confirmation",
+    "localities": [
+      "Location pending confirmation"
+    ],
+    "summary": "Mixed-use commercial & studio development featuring retail shops, anchor stores, banquet/hotel lift cores, and studio suites on 6th–14th floors.",
+    "projects": [
+      {
+        "name": "Entillia One (Chitect / Antillia Rigel)",
+        "slug": "entillia-one",
+        "url": "/commercial/entillia-one/",
+        "hasStaticPage": false,
+        "category": "commercial",
+        "stage": "preview",
+        "stageLabel": "Preview · Verify Name & RERA",
+        "tagline": "Corner 30m × 30m Mixed-Use Retail, Anchor & Studio Suites",
+        "locality": "Exact address pending confirmation (30m + 30m corner road plot)",
+        "configs": "Retail Shops (262–1,107 sq.ft. sellable) · Anchors & Hall · Studio Suites (655 sq.ft. super)",
+        "towers": "LGF, UGF, 1st Floor Retail + 6th–14th Floor Studio Block (50 units label)",
+        "openArea": "",
+        "rera": "Pending UP-RERA verification",
+        "reraStatusNote": "PDF omits UP-RERA registration number, street address/city, and consistent project name (shows 'Entillia One' on plans, 'Chitect' on facade, 'Antillia Rigel' on signage, 'East Side' on storefront). Verify official name, site address, and active UP-RERA on up-rera.in before booking or paid ads.",
+        "note": "Mixed-use corner-plot commercial hub with 3 retail floors (Lower Ground, Upper Ground, First Floor), dual anchor stores, banquet/hotel elevator core, and studio apartments on floors 6–14.",
+        "unitPlans": [
+          {
+            "type": "LGF Retail",
+            "config": "29 Shops + Anchor 1 & 2 + Hall-1",
+            "carpetSqm": 1750.24,
+            "carpetSqft": 18839.5,
+            "coveredSqm": 1819.6,
+            "superSqft": 37060,
+            "balconyHighlight": "Shops range 120–331 sq.ft. carpet (262–688 sq.ft. sellable)",
+            "keyDims": "Anchor 1: 726.59 sq.mt. carpet / 14,507 sq.ft. sellable; Anchor 2: 144.06 sq.mt. / 2,878 sq.ft.; Hall-1: 185.5 sq.mt. / 3,740 sq.ft. (note PDF LGF carpet subtotal omits Hall-1!)"
+          },
+          {
+            "type": "UGF Retail",
+            "config": "29 Shops + Anchor 1 & 2 + Hall-1",
+            "carpetSqm": 1759.57,
+            "carpetSqft": 18940.0,
+            "coveredSqm": 1829.08,
+            "superSqft": 37264,
+            "balconyHighlight": "Shops range 175–331 sq.ft. carpet (383–688 sq.ft. sellable)",
+            "keyDims": "Corner frontage on two 30m wide roads; 29 shop units numbered 1–28 incl. 9A & 12A (excl. 13)"
+          },
+          {
+            "type": "First Floor",
+            "config": "29 Shops + Anchor 1 & 2 (no Hall-1)",
+            "carpetSqm": 1781.71,
+            "carpetSqft": 19178.32,
+            "coveredSqm": 1853.22,
+            "superSqft": 38158,
+            "balconyHighlight": "Flagship Shops 1–5 & 8–9A: 1,012–1,107 sq.ft. sellable",
+            "keyDims": "Total covered incl. anchor 741.10 sq.mt. (7,977.20 sq.ft.) with Banquet, Hotel & Service lifts"
+          },
+          {
+            "type": "Studio Suites",
+            "config": "Studio Unit (6th–14th Floor Plan)",
+            "carpetSqm": 27.25,
+            "carpetSqft": 293.31,
+            "coveredSqm": 36.58,
+            "coveredSqft": 393.75,
+            "superSqm": 60.98,
+            "superSqft": 655,
+            "balconyHighlight": "6'-7\" wide balcony",
+            "keyDims": "Lobby 5'-5\" × 8'-3\"; Living 10'-10\" × 9'-0\"; Bedroom ~10'-4\" depth (width cropped); attached Toilet (label reads TOTAL - 50 UNITS — confirm per-floor vs total)"
+          }
+        ],
+        "amenities": [
+          "Corner Two-Side 30m Road Frontage",
+          "Dual Anchor Stores",
+          "Dedicated Banquet & Hotel Lifts",
+          "Central Escalator Atrium",
+          "Studio Suites (6th–14th Floor)",
+          "Ramp Access & Service Lifts",
+          "2.1m–2.36m Wide Corridors"
+        ],
+        "highlights": [
+          "Developer: M/S Arcforce Infrastructure Pvt. Ltd. (corner plot on two 30m wide roads)",
+          "Total 3-floor commercial sellable area: 1,12,482 sq.ft. (LGF 37,060 · UGF 37,264 · FF 38,158 sq.ft.)",
+          "Retail shops from 262 sq.ft. (LGF Shop 10) up to 1,107 sq.ft. sellable (FF Shops 3 & 4)",
+          "Studio suites: 655 sq.ft. super built-up (393.75 sq.ft. covered / 293.31 sq.ft. / 27.25 sq.mt. carpet)",
+          "Confirm official project name, exact locality & UP-RERA number before booking/ads"
+        ],
+        "connectivity": "Corner plot abutting two 30m wide roads (exact locality, city & landmarks pending confirmation from developer).",
+        "advisoryTags": [],
+        "image": "assets/entillia-one-banner.png",
+        "ctaText": "View Project Details",
+        "bannerAltPath": "assets/entillia-one-banner.webp",
+        "bannerFallback": "assets/Rajnagar_extension.jpeg",
+        "waText": "Hello GharKhojoNa, please share details & verified status for Entillia One (Retail Shops & Studio Suites).",
+        "shortTitle": "Entillia One"
+      }
+    ]
+  }
+]
+</script>
+<!-- GKN_CP_DATA_END -->
+
+<script>
+(function () {
+  const WA_NUMBER = '919625027172';
+  const FALLBACK_IMG = 'assets/Rajnagar_extension.jpeg';
+
+  const dataEl = document.getElementById('gkn-cp-data');
+  const mount = document.getElementById('cpMount');
+  const strip = document.getElementById('cpTrustStrip');
+  const devCountEl = document.getElementById('cpDevCount');
+  const projCountEl = document.getElementById('cpProjCount');
+  const searchInput = document.getElementById('cpSearchInput');
+  const searchClear = document.getElementById('cpSearchClear');
+  const browseAllLink = document.getElementById('cpBrowseAllLink');
+  const modalOv = document.getElementById('cpDetailModal');
+
+  if (!dataEl || !mount) return;
+
+  let partners = [];
+  try { partners = JSON.parse(dataEl.textContent || '[]'); } catch (_) { return; }
+  if (!Array.isArray(partners) || !partners.length) return;
+
+  const projectIndex = new Map();
+  partners.forEach(d => {
+    (d.projects || []).forEach(p => {
+      const key = p.slug || p.name;
+      projectIndex.set(key, { d, p });
+    });
+  });
+
+  let activeView = 'developers';
+  let activeFilter = 'all';
+  let searchTerm = '';
+  let selectedDevId = '';
+
+  function esc(v) {
+    return String(v == null ? '' : v)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function safeLocalOrHttps(u) {
+    const s = String(u || '').trim();
+    if (/^(https:\/\/|\/(?!\/)|assets\/)/i.test(s)) return s;
+    return FALLBACK_IMG;
+  }
+
+  function safePageHref(u) {
+    const s = String(u || '').trim();
+    if (/^(https:\/\/|\/(?!\/))/i.test(s)) return s;
+    return '#channel-partners';
+  }
+
+  function trackCustom(eventName, devName, projName) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', eventName, {
+        developer_name: devName || '',
+        society_name: projName || '',
+        page_path: window.location.pathname
+      });
+    }
+  }
+
+  function stagePillClass(stage) {
+    if (stage === 'preview') return 'is-preview';
+    if (stage === 'ready') return 'is-ready';
+    return '';
+  }
+
+  function matches(dev, proj) {
+    if (selectedDevId && dev.id !== selectedDevId) return false;
+    if (activeFilter === 'residential' || activeFilter === 'commercial') {
+      if (proj.category !== activeFilter) return false;
+    } else if (activeFilter !== 'all') {
+      if (proj.stage !== activeFilter) return false;
+    }
+    if (searchTerm) {
+      const q = searchTerm.toLowerCase();
+      const hay = [
+        dev.name, dev.shortName, proj.name, proj.locality, proj.configs,
+        proj.stageLabel, proj.note, (proj.amenities || []).join(' '),
+        proj.rera || ''
+      ].join(' ').toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+
+  function updateCounts() {
+    const totalProjs = partners.reduce((sum, d) => sum + ((d.projects && d.projects.length) || 0), 0);
+    if (devCountEl) devCountEl.textContent = String(partners.length);
+    if (projCountEl) projCountEl.textContent = String(totalProjs);
+  }
+
+  function renderStrip() {
+    if (!strip) return;
+    strip.innerHTML = partners.map(d => {
+      const cnt = (d.projects && d.projects.length) || 0;
+      const sel = selectedDevId === d.id ? ' is-selected' : '';
+      return `
+        <a href="#partner-${esc(d.id)}" class="gkn-cp-strip-pill${sel}" data-cp-jump="${esc(d.id)}">
+          <span class="gkn-cp-mini-mono" style="background:${esc(d.accentColor || '#c8651b')}">${esc(d.initials || 'CP')}</span>
+          <span>${esc(d.shortName || d.name)}</span>
+          <span class="gkn-cp-strip-count">${cnt}</span>
+        </a>`;
+    }).join('');
+  }
+
+  function setView(view) {
+    activeView = view;
+    document.querySelectorAll('[data-cp-view]').forEach(btn => {
+      const on = btn.dataset.cpView === view;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    render();
+  }
+
+  function renderDevelopers() {
+    const matchedDevs = partners
+      .map(d => ({ d, projs: (d.projects || []).filter(p => matches(d, p)) }))
+      .filter(item => item.projs.length > 0);
+
+    if (!matchedDevs.length) {
+      mount.className = 'gkn-cp-grid-single';
+      mount.innerHTML = '<div class="gkn-cp-empty">No partnered projects match your filter or search. Click <strong>All</strong> or clear the search box to see every developer mandate.</div>';
+      return;
+    }
+
+    const isSingle = matchedDevs.length === 1;
+    mount.className = isSingle ? 'gkn-cp-grid-single' : 'gkn-cp-grid-dev';
+
+    mount.innerHTML = matchedDevs.map(({ d, projs }) => {
+      const leadProj = projs[0];
+      const waMsg = encodeURIComponent(`Hello GharKhojoNa, please share verified details for ${d.name} projects.`);
+      const firstSoc = esc(leadProj.name);
+      const reraPart = d.reraNote && !/pending/i.test(d.reraNote)
+        ? `UP-RERA: ${esc(d.reraNote)} (<a href="https://www.up-rera.in" target="_blank" rel="noopener">verify on up-rera.in</a>)`
+        : `${esc(d.reraNote || 'UP-RERA pending')} (<a href="https://www.up-rera.in" target="_blank" rel="noopener">up-rera.in</a>)`;
+      const logoMarkup = d.logo
+        ? `<img src="${esc(safeLocalOrHttps(d.logo))}" alt="${esc(d.name)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"><span class="gkn-cp-mono" style="display:none;background:${esc(d.accentColor || '#c8651b')}">${esc(d.initials || 'CP')}</span>`
+        : `<span class="gkn-cp-mono" style="background:${esc(d.accentColor || '#c8651b')}">${esc(d.initials || 'CP')}</span>`;
+      const chipsHtml = (leadProj.amenities || []).slice(0, 4).map(a => `<span class="gkn-cp-card-chip">${esc(a)}</span>`).join('');
+
+      const projRows = projs.map(p => {
+        const key = esc(p.slug || p.name);
+        return `
+          <a href="${esc(safePageHref(p.url))}" class="gkn-cp-proj-row" data-cp-open="${key}" data-society="${esc(p.name)}">
+            <div>
+              <span class="gkn-cp-proj-name">${esc(p.name)}</span>
+              <span class="gkn-cp-proj-sub">${esc(p.configs)} · ${esc(p.stageLabel)}</span>
+            </div>
+            <span class="gkn-cp-proj-cta-chip">View Details <i class="bi bi-arrow-right"></i></span>
+          </a>`;
+      }).join('');
+
+      if (isSingle) {
+        return `
+          <article class="gkn-cp-dev-card is-featured" id="partner-${esc(d.id)}" data-society="${firstSoc}">
+            <div class="gkn-cp-dev-media">
+              <img src="${esc(safeLocalOrHttps(leadProj.image))}" alt="${esc(leadProj.name)} – ${esc(leadProj.locality)}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+              <div class="gkn-cp-dev-media-grad">
+                <span class="gkn-cp-dev-media-kicker">${esc(leadProj.stageLabel)}</span>
+                <div class="gkn-cp-dev-media-title">${esc(leadProj.name)}</div>
+              </div>
+            </div>
+            <div class="gkn-cp-dev-content">
+              <div class="gkn-cp-dev-head">
+                <div class="gkn-cp-logo-box">${logoMarkup}</div>
+                <div>
+                  <span class="gkn-cp-badge-mandate"><i class="bi bi-patch-check-fill"></i> ${esc(d.mandateLabel || 'Authorized Channel Partner')}</span>
+                  <h3 class="gkn-cp-dev-name">${esc(d.name)}</h3>
+                  <div class="gkn-cp-dev-meta">${esc((d.localities || []).join(', '))} · ${projs.length} Project${projs.length > 1 ? 's' : ''}</div>
+                </div>
+              </div>
+              <p class="gkn-cp-dev-desc">${esc(d.summary || '')}</p>
+              ${chipsHtml ? `<div class="gkn-cp-card-chips">${chipsHtml}</div>` : ''}
+              <div class="gkn-cp-proj-list">${projRows}</div>
+              <div class="gkn-cp-dev-foot">
+                <span class="gkn-cp-rera">${reraPart}</span>
+                <div class="gkn-cp-foot-actions">
+                  <a href="tel:+${WA_NUMBER}" class="gkn-cp-call-chip"><i class="bi bi-telephone-fill"></i> Call</a>
+                  <a href="https://wa.me/${WA_NUMBER}?text=${waMsg}" target="_blank" rel="noopener" class="gkn-cp-wa-chip"><i class="bi bi-whatsapp"></i> WhatsApp Desk</a>
+                </div>
+              </div>
+            </div>
+          </article>`;
+      }
+
+      return `
+        <article class="gkn-cp-dev-card" id="partner-${esc(d.id)}" data-society="${firstSoc}">
+          <div class="gkn-cp-dev-head">
+            <div class="gkn-cp-logo-box">${logoMarkup}</div>
+            <div>
+              <span class="gkn-cp-badge-mandate"><i class="bi bi-patch-check-fill"></i> ${esc(d.mandateLabel || 'Authorized Channel Partner')}</span>
+              <h3 class="gkn-cp-dev-name">${esc(d.name)}</h3>
+              <div class="gkn-cp-dev-meta">${esc((d.localities || []).join(', '))} · ${projs.length} Project${projs.length > 1 ? 's' : ''}</div>
+            </div>
+          </div>
+          <p class="gkn-cp-dev-desc">${esc(d.summary || '')}</p>
+          ${chipsHtml ? `<div class="gkn-cp-card-chips">${chipsHtml}</div>` : ''}
+          <div class="gkn-cp-proj-list">${projRows}</div>
+          <div class="gkn-cp-dev-foot">
+            <span class="gkn-cp-rera">${reraPart}</span>
+            <div class="gkn-cp-foot-actions">
+              <a href="tel:+${WA_NUMBER}" class="gkn-cp-call-chip"><i class="bi bi-telephone-fill"></i> Call</a>
+              <a href="https://wa.me/${WA_NUMBER}?text=${waMsg}" target="_blank" rel="noopener" class="gkn-cp-wa-chip"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  function renderProjects() {
+    const flat = [];
+    partners.forEach(d => {
+      (d.projects || []).forEach(p => { if (matches(d, p)) flat.push({ d, p }); });
+    });
+
+    if (!flat.length) {
+      mount.className = 'gkn-cp-grid-single';
+      mount.innerHTML = '<div class="gkn-cp-empty">No partnered projects match your filter or search. Click <strong>All</strong> or clear the search box to view all projects.</div>';
+      return;
+    }
+
+    const isSingle = flat.length === 1;
+    mount.className = isSingle ? 'gkn-cp-grid-single' : 'gkn-cp-grid-proj';
+
+    mount.innerHTML = flat.map(({ d, p }) => {
+      const key = esc(p.slug || p.name);
+      const waMsg = encodeURIComponent(`Hello GharKhojoNa, please share verified details & updates for ${p.name} (${d.name}).`);
+      const catCls = p.category === 'commercial' ? 'is-comm' : 'is-res';
+      const catLbl = p.category === 'commercial' ? 'Commercial' : 'Residential';
+      return `
+        <article class="gkn-cp-proj-card${isSingle ? ' is-featured' : ''}" data-society="${esc(p.name)}">
+          <div class="gkn-cp-proj-media">
+            <img src="${esc(safeLocalOrHttps(p.image))}" alt="${esc(p.name)} – ${esc(p.locality)}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+            <span class="gkn-cp-stage-pill ${stagePillClass(p.stage)}">${esc(p.stageLabel)}</span>
+            <span class="gkn-cp-cat-pill ${catCls}">${catLbl}</span>
+          </div>
+          <div class="gkn-cp-proj-body">
+            <div class="gkn-cp-proj-devtag">${esc(d.shortName || d.name)} · ${esc(p.locality)}</div>
+            <h3 class="gkn-cp-dev-name">${esc(p.name)}</h3>
+            <div class="gkn-cp-dev-meta">${esc(p.configs)}</div>
+            <p class="gkn-cp-dev-desc">${esc(p.note || '')}</p>
+            <div class="gkn-cp-proj-actions">
+              <a href="${esc(safePageHref(p.url))}" class="gkn-cp-btn-primary" data-cp-open="${key}" data-society="${esc(p.name)}">${esc(p.ctaText || 'View Project Details')} <i class="bi bi-arrow-right"></i></a>
+              <a href="https://wa.me/${WA_NUMBER}?text=${waMsg}" target="_blank" rel="noopener" class="gkn-cp-btn-wa"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  function render() {
+    renderStrip();
+    if (activeView === 'developers') renderDevelopers();
+    else renderProjects();
+  }
+
+  window.openCpModal = function (key) {
+    const entry = projectIndex.get(key);
+    if (!entry || !modalOv) return;
+    const { d, p } = entry;
+
+    document.getElementById('cpDetailCard').setAttribute('data-society', p.name || '');
+    document.getElementById('cpModalImg').src = safeLocalOrHttps(p.image);
+    document.getElementById('cpModalImg').alt = p.name + ' – ' + p.locality;
+    document.getElementById('cpModalTagline').textContent = p.tagline || '';
+    document.getElementById('cpModalTagline').style.display = p.tagline ? 'block' : 'none';
+    document.getElementById('cpModalTitle').textContent = p.name;
+    document.getElementById('cpModalDevLine').textContent = (d.mandateLabel || 'Authorized Channel Partner') + ' · ' + d.name;
+    document.getElementById('cpModalNote').textContent = p.note || d.summary || '';
+
+    const badges = [
+      `<span class="gkn-cp-stage-pill ${stagePillClass(p.stage)}" style="position:static;">${esc(p.stageLabel)}</span>`,
+      `<span class="gkn-cp-cat-pill ${p.category === 'commercial' ? 'is-comm' : 'is-res'}" style="position:static;">${p.category === 'commercial' ? 'Commercial / Mixed-Use' : 'Residential'}</span>`
+    ];
+    document.getElementById('cpModalBadges').innerHTML = badges.join('');
+
+    const advEl = document.getElementById('cpModalAdvisory');
+    if (Array.isArray(p.advisoryTags) && p.advisoryTags.length) {
+      advEl.style.display = 'flex';
+      advEl.innerHTML = p.advisoryTags.map(t => `<span class="gkn-cp-adv-chip"><i class="bi bi-shield-fill-check"></i>${esc(t)}</span>`).join('');
+    } else {
+      advEl.style.display = 'none';
+      advEl.innerHTML = '';
+    }
+
+    const facts = [
+      ['Locality', p.locality],
+      p.towers ? ['Towers / Blocks', p.towers] : null,
+      p.openArea ? ['Open Area', p.openArea] : null,
+      ['UP-RERA Ref', p.rera || d.reraNote || 'Verify on up-rera.in']
+    ].filter(Boolean);
+    document.getElementById('cpModalFacts').innerHTML = facts.map(f =>
+      `<div class="gkn-cp-fact"><div class="gkn-cp-fact-lbl">${esc(f[0])}</div><div class="gkn-cp-fact-val">${esc(f[1])}</div></div>`
+    ).join('');
+
+    const unitsBlock = document.getElementById('cpModalUnitsBlock');
+    const unitsBody = document.getElementById('cpModalUnitsBody');
+    if (Array.isArray(p.unitPlans) && p.unitPlans.length) {
+      unitsBlock.style.display = 'block';
+      unitsBody.innerHTML = p.unitPlans.map(u => {
+        const carpet = u.carpetSqm != null
+          ? `${esc(u.carpetSqm)} sq.mt.${u.carpetSqft ? `<br><span style="color:var(--text-muted);font-size:.73rem;">(~${esc(Math.round(u.carpetSqft).toLocaleString('en-IN'))} sq.ft.)</span>` : ''}`
+          : '<span style="color:var(--text-muted);">Confirm on UP-RERA</span>';
+        const sup = u.superSqft != null
+          ? `<strong>${esc(Number(u.superSqft).toLocaleString('en-IN'))} sq.ft.</strong>${u.superSqm ? `<br><span style="color:var(--text-muted);font-size:.73rem;">(${esc(u.superSqm)} sq.mt.)</span>` : ''}`
+          : '—';
+        const extra = [u.balconyHighlight, u.keyDims].filter(Boolean).map(esc).join('<br>');
+        return `<tr><td><strong>${esc(u.type)}</strong><br><span style="color:var(--text-muted);font-size:.74rem;">${esc(u.config)}</span></td><td>${carpet}</td><td>${sup}</td><td style="font-size:.74rem;color:#4a4139;">${extra}</td></tr>`;
+      }).join('');
+    } else {
+      unitsBlock.style.display = 'none';
+      unitsBody.innerHTML = '';
+    }
+
+    const hls = Array.isArray(p.highlights) && p.highlights.length ? p.highlights : [p.configs, p.stageLabel];
+    document.getElementById('cpModalHighlights').innerHTML = hls.map(h =>
+      `<li><i class="bi bi-check-circle-fill"></i><span>${esc(h)}</span></li>`
+    ).join('');
+
+    const amBlock = document.getElementById('cpModalAmenitiesBlock');
+    const amEl = document.getElementById('cpModalAmenities');
+    if (Array.isArray(p.amenities) && p.amenities.length) {
+      amBlock.style.display = 'block';
+      amEl.innerHTML = p.amenities.map(a => `<span class="gkn-cp-amenity-chip"><i class="bi bi-check2" style="color:var(--primary);"></i>${esc(a)}</span>`).join('');
+    } else {
+      amBlock.style.display = 'none';
+      amEl.innerHTML = '';
+    }
+
+    const connEl = document.getElementById('cpModalConnectivity');
+    connEl.innerHTML = p.connectivity ? `<strong>Connectivity:</strong> ${esc(p.connectivity)}` : '';
+
+    const reraNote = p.reraStatusNote || 'Verify active project registration, approved plans, and carpet vs. saleable area on the official UP-RERA portal prior to booking.';
+    document.getElementById('cpModalReraBox').innerHTML = `<strong><i class="bi bi-shield-check me-1"></i>Verification Note:</strong> ${esc(reraNote)} <a href="https://www.up-rera.in" target="_blank" rel="noopener" style="color:#664909;font-weight:700;text-decoration:underline;">Check up-rera.in</a>`;
+
+    const waMsg = encodeURIComponent(`Hello GharKhojoNa, please share verified details, current status & floor plans for ${p.name} by ${d.name}.`);
+    document.getElementById('cpModalWa').href = `https://wa.me/${WA_NUMBER}?text=${waMsg}`;
+    document.getElementById('cpModalCall').href = `tel:+${WA_NUMBER}`;
+
+    const pageBtn = document.getElementById('cpModalPage');
+    if (p.hasStaticPage && p.url) {
+      pageBtn.href = safePageHref(p.url);
+      pageBtn.style.display = 'inline-flex';
+      pageBtn.onclick = () => trackCustom('partner_project_page_click', d.name, p.name);
+    } else {
+      pageBtn.style.display = 'none';
+    }
+
+    modalOv.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    trackCustom('partner_project_open', d.name, p.name);
+  };
+
+  window.closeCpModal = function () {
+    if (!modalOv) return;
+    modalOv.classList.remove('is-open');
+    if (document.getElementById('adminPanel').style.display !== 'block' &&
+        !document.getElementById('gkBannerPopup').classList.contains('is-open')) {
+      document.body.style.overflow = '';
+    }
+  };
+
+  document.querySelectorAll('[data-cp-view]').forEach(btn => {
+    btn.addEventListener('click', () => setView(btn.dataset.cpView));
+  });
+
+  document.querySelectorAll('[data-cp-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.cpFilter;
+      document.querySelectorAll('[data-cp-filter]').forEach(b => b.classList.toggle('is-active', b === btn));
+      render();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      searchTerm = searchInput.value.trim();
+      if (searchClear) searchClear.classList.toggle('is-visible', searchTerm.length > 0);
+      render();
+    });
+  }
+  if (searchClear && searchInput) {
+    searchClear.addEventListener('click', () => {
+      searchInput.value = ''; searchTerm = '';
+      searchClear.classList.remove('is-visible');
+      searchInput.focus();
+      render();
+    });
+  }
+
+  if (strip) {
+    strip.addEventListener('click', e => {
+      const pill = e.target.closest('[data-cp-jump]');
+      if (!pill) return;
+      e.preventDefault();
+      const id = pill.dataset.cpJump;
+      selectedDevId = (selectedDevId === id && partners.length > 1) ? '' : id;
+      activeFilter = 'all';
+      searchTerm = '';
+      if (searchInput) searchInput.value = '';
+      if (searchClear) searchClear.classList.remove('is-visible');
+      document.querySelectorAll('[data-cp-filter]').forEach(b => b.classList.toggle('is-active', b.dataset.cpFilter === 'all'));
+      setView('developers');
+      const card = document.getElementById('partner-' + id);
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.remove('is-highlighted');
+        void card.offsetWidth;
+        card.classList.add('is-highlighted');
+        setTimeout(() => card.classList.remove('is-highlighted'), 2000);
+      }
+    });
+  }
+
+  if (browseAllLink) {
+    browseAllLink.addEventListener('click', () => {
+      selectedDevId = '';
+      activeFilter = 'all';
+      searchTerm = '';
+      if (searchInput) searchInput.value = '';
+      if (searchClear) searchClear.classList.remove('is-visible');
+      document.querySelectorAll('[data-cp-filter]').forEach(b => b.classList.toggle('is-active', b.dataset.cpFilter === 'all'));
+      setView('projects');
+    });
+  }
+
+  mount.addEventListener('click', e => {
+    const trigger = e.target.closest('[data-cp-open]');
+    if (!trigger) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const key = trigger.dataset.cpOpen;
+    if (projectIndex.has(key)) {
+      e.preventDefault();
+      window.openCpModal(key);
+    }
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && modalOv && modalOv.classList.contains('is-open')) {
+      window.closeCpModal();
+    }
+  });
+
+  updateCounts();
+  render();
+})();
+</script>
+<div class="gk-banner-popup-overlay" id="gkBannerPopup" role="dialog" aria-modal="true" aria-label="Featured Partner Project Banner" onclick="if(event.target===this)closeBannerPopup()">
+  <div class="gk-banner-popup-card" id="gkBannerPopupCard" data-society="Atulyam Residency (Tulip &amp; Lotus)">
+    <button type="button" class="gk-banner-popup-close" id="gkBannerPopupClose" onclick="closeBannerPopup()" aria-label="Close popup"><i class="bi bi-x-lg"></i></button>
+    <div class="gk-banner-popup-media"><img id="gkBannerPopupImg" src="assets/atulyam-banner.png" alt="Atulyam Residency – Meghna Infra Developer" onerror="if(!this.dataset.fb1){this.dataset.fb1='1';this.src='assets/atulyam-banner.webp';}else if(!this.dataset.fb2){this.dataset.fb2='1';this.src='assets/atulyam-hero.jpg';}else{this.onerror=null;this.src='assets/Rajnagar_extension.jpeg';}"></div>
+    <div class="gk-banner-popup-footer">
+      <div class="gk-popup-left">
+        <button type="button" class="gkn-cp-arrow" id="gkPopupPrev" onclick="stepPopupBanner(-1)" aria-label="Previous partner banner"><i class="bi bi-chevron-left"></i></button>
+        <span class="gkn-cp-counter" id="gkPopupCounter">01 / 03</span>
+        <div class="gkn-cp-dots" id="gkPopupDots"></div>
+        <button type="button" class="gkn-cp-arrow" id="gkPopupNext" onclick="stepPopupBanner(1)" aria-label="Next partner banner"><i class="bi bi-chevron-right"></i></button>
+        <span class="gk-popup-title-chip" id="gkPopupCaption">Atulyam Residency</span>
+      </div>
+      <div class="gk-popup-actions">
+        <button type="button" class="gk-popup-det-btn" id="gkPopupDetBtn"><i class="bi bi-info-circle"></i> Details</button>
+        <a href="tel:+919625027172" class="gk-popup-call-btn"><i class="bi bi-telephone-fill"></i> Call Now</a>
+        <a id="gkPopupWaBtn" href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20would%20like%20details%20about%20Atulyam%20Residency%20in%20Raj%20Nagar%20Extension." target="_blank" rel="noopener" class="gk-popup-wa-btn"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  const slider = document.getElementById('cpBannerSlider');
+  const track = document.getElementById('cpBannerTrack');
+  const dock = document.getElementById('cpBannerDock');
+  const prevBtn = document.getElementById('cpSlidePrev');
+  const nextBtn = document.getElementById('cpSlideNext');
+  const counterEl = document.getElementById('cpSlideCounter');
+  const progressBar = document.getElementById('cpProgressBar');
+  const dockDetBtn = document.getElementById('cpDockDetBtn');
+  const dockWaBtn = document.getElementById('cpDockWaBtn');
+  if (!slider || !track) return;
+
+  const allSlideEls = Array.from(track.querySelectorAll('.gkn-cp-slide'));
+  const allDotEls = Array.from(document.querySelectorAll('#cpSlideDots .gkn-cp-dot'));
+  const allTabEls = Array.from(document.querySelectorAll('#cpSlideTabs .gkn-cp-tab'));
+  const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const DELAY_MS = 5500;
+
+  let activeSlugs = [];
+  let idx = 0;
+  let timer = null;
+  let touchStartX = 0;
+
+  function bannerMeta(slug) {
+    const all = (typeof gknAllPartnerBanners === 'function') ? gknAllPartnerBanners() : [];
+    return all.find(b => b.slug === slug) || null;
+  }
+
+  function restartProgress() {
+    if (!progressBar || reducedMotion) return;
+    progressBar.classList.remove('is-running');
+    void progressBar.offsetWidth;
+    if (activeSlugs.length > 1) progressBar.classList.add('is-running');
+  }
+
+  function syncDock(slug) {
+    const m = bannerMeta(slug);
+    if (!m) return;
+    if (dock) dock.setAttribute('data-society', m.name);
+    if (dockDetBtn) {
+      dockDetBtn.onclick = function() {
+        if (typeof window.openCpModal === 'function') window.openCpModal(m.slug);
+      };
+    }
+    if (dockWaBtn) {
+      dockWaBtn.href = 'https://wa.me/919625027172?text=' + encodeURIComponent(m.waText);
+    }
+  }
+
+  function goTo(target) {
+    if (!activeSlugs.length) return;
+    idx = ((target % activeSlugs.length) + activeSlugs.length) % activeSlugs.length;
+    const activeSlug = activeSlugs[idx];
+    track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+    if (counterEl) {
+      counterEl.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(activeSlugs.length).padStart(2, '0');
+    }
+    allDotEls.forEach(d => {
+      const on = d.getAttribute('data-cp-dot-slug') === activeSlug;
+      d.classList.toggle('is-active', on);
+      d.setAttribute('aria-current', on ? 'true' : 'false');
+    });
+    allTabEls.forEach(t => {
+      const on = t.getAttribute('data-cp-tab-slug') === activeSlug;
+      t.classList.toggle('is-active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    syncDock(activeSlug);
+    restartProgress();
+  }
+
+  function stopAuto() {
+    if (timer) { clearInterval(timer); timer = null; }
+  }
+  function startAuto() {
+    stopAuto();
+    if (reducedMotion || activeSlugs.length <= 1) return;
+    slider.classList.remove('is-paused');
+    restartProgress();
+    timer = setInterval(() => {
+      if (!document.hidden && !slider.classList.contains('is-paused')) {
+        goTo(idx + 1);
+      }
+    }, DELAY_MS);
+  }
+
+  window.applyBannerConfig = function () {
+    const cfg = (typeof _gknBannerCfg !== 'undefined') ? _gknBannerCfg : { slider: true, popup: true, disabled: [] };
+    const dis = Array.isArray(cfg.disabled) ? cfg.disabled : [];
+    activeSlugs = [];
+    allSlideEls.forEach(el => {
+      const slug = el.getAttribute('data-slide-slug') || '';
+      const off = dis.indexOf(slug) !== -1;
+      el.classList.toggle('is-disabled', off);
+      if (!off) activeSlugs.push(slug);
+    });
+    allDotEls.forEach(d => {
+      const slug = d.getAttribute('data-cp-dot-slug') || '';
+      d.style.display = dis.indexOf(slug) !== -1 ? 'none' : '';
+    });
+    allTabEls.forEach(t => {
+      const slug = t.getAttribute('data-cp-tab-slug') || '';
+      t.classList.toggle('is-disabled', dis.indexOf(slug) !== -1);
+    });
+    const show = cfg.slider !== false && activeSlugs.length > 0;
+    slider.classList.toggle('is-hidden', !show);
+    slider.classList.toggle('gkn-cp-single', activeSlugs.length === 1);
+    if (!show) { stopAuto(); return; }
+    if (idx >= activeSlugs.length) idx = 0;
+    goTo(idx);
+    startAuto();
+  };
+
+  if (prevBtn) prevBtn.addEventListener('click', () => { goTo(idx - 1); startAuto(); });
+  if (nextBtn) nextBtn.addEventListener('click', () => { goTo(idx + 1); startAuto(); });
+  allDotEls.forEach(d => d.addEventListener('click', () => {
+    const slug = d.getAttribute('data-cp-dot-slug');
+    const pos = activeSlugs.indexOf(slug);
+    if (pos >= 0) { goTo(pos); startAuto(); }
+  }));
+  allTabEls.forEach(t => t.addEventListener('click', () => {
+    const slug = t.getAttribute('data-cp-tab-slug');
+    const pos = activeSlugs.indexOf(slug);
+    if (pos >= 0) { goTo(pos); startAuto(); }
+  }));
+
+  slider.addEventListener('mouseenter', () => { slider.classList.add('is-paused'); });
+  slider.addEventListener('mouseleave', () => { slider.classList.remove('is-paused'); });
+  slider.addEventListener('focusin', () => { slider.classList.add('is-paused'); });
+  slider.addEventListener('focusout', () => { slider.classList.remove('is-paused'); });
+
+  slider.addEventListener('touchstart', e => {
+    touchStartX = e.changedTouches[0].screenX;
+    slider.classList.add('is-paused');
+  }, { passive: true });
+  slider.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].screenX - touchStartX;
+    slider.classList.remove('is-paused');
+    if (Math.abs(dx) > 42 && activeSlugs.length > 1) {
+      goTo(dx < 0 ? idx + 1 : idx - 1);
+      startAuto();
+    }
+  }, { passive: true });
+
+  slider.setAttribute('tabindex', '0');
+  slider.addEventListener('keydown', e => {
+    if (activeSlugs.length <= 1) return;
+    if (e.key === 'ArrowRight') { goTo(idx + 1); startAuto(); }
+    if (e.key === 'ArrowLeft') { goTo(idx - 1); startAuto(); }
+  });
+
+  window.applyBannerConfig();
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "meghna-infra-developer",
+    "name": "Meghna Infra Developer",
+    "shortName": "Meghna Infra",
+    "initials": "MI",
+    "accentColor": "#8B3A1E",
+    "logo": "assets/partners/meghna-infra.webp",
+    "mandateLabel": "Authorized Channel Partner",
+    "reraNote": "UPRERAPRJ777307/11/2026",
+    "localities": [
+      "Raj Nagar Extension"
+    ],
+    "summary": "Residential high-rise developer behind Atulyam Residency (Towers Tulip & Lotus) in Raj Nagar Extension, featuring spacious 3 & 4 BHK layouts with modern club amenities.",
+    "projects": [
+      {
+        "name": "Atulyam Residency (Tulip & Lotus)",
+        "slug": "meghna-atulyam-residency",
+        "url": "/societies/meghna-atulyam-residency/",
+        "hasStaticPage": true,
+        "category": "residential",
+        "stage": "preview",
+        "stageLabel": "New Launch",
+        "tagline": "Rare Beyond Compare",
+        "locality": "Raj Nagar Extension, Ghaziabad",
+        "configs": "3 BHK (1,800 sq.ft.) · 3 BHK+Study (2,050 sq.ft.) · 4 BHK+Dress (2,480 sq.ft.)",
+        "towers": "Tulip & Lotus",
+        "openArea": "",
+        "rera": "UPRERAPRJ777307/11/2026",
+        "reraStatusNote": "Official UP-RERA lists ATULYAM RESIDENCY under UPRERAPRJ777307/11/2026 (registered 17-11-2026, proposed completion 08-07-2031; co-promoter LR Infrahomes). Confirm RERA carpet area for Types 2 & 3 on up-rera.in before booking; Type-1 CAD confirms 118.00 sq.mt. carpet.",
+        "note": "Luxury 3 & 4 BHK residences across Tulip & Lotus towers featuring wide wrap-around balconies, dedicated foyers, utility balconies, and 12 lifestyle amenities including a mini theatre, spa, and pickleball court.",
+        "unitPlans": [
+          {
+            "type": "Type-3",
+            "config": "3 BHK + 3 Toilets",
+            "carpetSqm": null,
+            "carpetSqft": null,
+            "builtUpSqm": null,
+            "superSqm": null,
+            "superSqft": 1800,
+            "balconyHighlight": "10'-0\" wide main + 5'-7\" utility + 7'-9\" + 7'-6\" balconies",
+            "keyDims": "Drawing/Dining 11'-0\"/10'-0\" × 27'-8\"; Master Bed 11'-0\" × 14'-0\"; Bed 2 & 3: 11'-0\" × 12'-0\"; Kitchen 7'-6\" × 10'-0\""
+          },
+          {
+            "type": "Type-2",
+            "config": "3 BHK + 3 Toilets + Study",
+            "carpetSqm": null,
+            "carpetSqft": null,
+            "builtUpSqm": null,
+            "superSqm": null,
+            "superSqft": 2050,
+            "balconyHighlight": "7'-0\" main + 7'-6\" + 7'-0\" balconies",
+            "keyDims": "Drawing 12'-0\" × 16'-1\"; Dining 10'-0\" × 9'-0\" (verify mm printed as 3350); Master Bed 11'-0\" × 13'-6\"; Study 10'-0\" × 8'-0\"; Foyer 4'-8\" × 8'-3\""
+          },
+          {
+            "type": "Type-1",
+            "config": "4 BHK + 3 Toilets + Dress",
+            "carpetSqm": 118.0,
+            "carpetSqft": 1270.14,
+            "builtUpSqm": 191.35,
+            "builtUpBreakdown": "Built-up 166.25 sq.mt. + Circulation 25.10 sq.mt.",
+            "superSqm": 230.39,
+            "superSqft": 2480,
+            "balconyHighlight": "6'-0\" + 7'-0\" + 7'-10½\" drawing + 7'-10½\" utility balconies",
+            "keyDims": "Foyer 6'-0\" × 7'-2\"; Drawing 12'-0\" × 15'-0\"; Dining 14'-6\" × 11'-0\"; Master Bed 11'-0\" × 15'-8\" + Dress 5'-0\" × 5'-0\"; Kitchen 8'-0\" × 11'-3\""
+          }
+        ],
+        "amenities": [
+          "Modern Clubhouse",
+          "Swimming Pool & Pool Deck",
+          "Gymnasium",
+          "Mini Theatre",
+          "Yoga Room",
+          "Spa",
+          "Terrace Garden",
+          "Pickleball Court",
+          "Indoor Games",
+          "Kids Play Area",
+          "24×7 Security"
+        ],
+        "highlights": [
+          "3 BHK (Type-3): 1,800 sq.ft. super area with 10'-0\" wide balcony",
+          "3 BHK + Study (Type-2): 2,050 sq.ft. super area with entrance foyer",
+          "4 BHK + Dress (Type-1): 2,480 sq.ft. super area (118.00 sq.mt. / ~1,270 sq.ft. carpet, 191.35 sq.mt. total built-up)",
+          "Towers Tulip & Lotus with clubhouse, pool deck, mini theatre & pickleball court",
+          "UP-RERA listed: UPRERAPRJ777307/11/2026"
+        ],
+        "connectivity": "Raj Nagar Extension, Ghaziabad corridor with access to NH-58, Hindon Elevated Road, Delhi-Meerut Expressway & Namo Bharat RRTS stations (exact distances to be confirmed on site visit).",
+        "advisoryTags": [],
+        "image": "assets/atulyam-banner.png",
+        "ctaText": "View Project Details",
+        "bannerFallback": "assets/atulyam-hero.jpg",
+        "waText": "Hello GharKhojoNa, please share details, pricing & floor plans for Atulyam Residency (Tulip & Lotus) in Raj Nagar Extension.",
+        "bannerAltPath": "assets/atulyam-banner.webp",
+        "shortTitle": "Atulyam Residency"
+      }
+    ]
+  },
+  {
+    "id": "anthem-yash-kirti",
+    "name": "Anthem Yash Kirti Infracity Pvt. Ltd.",
+    "shortName": "Anthem Yash Kirti",
+    "initials": "AY",
+    "accentColor": "#1E3A5F",
+    "logo": "assets/partners/anthem.webp",
+    "mandateLabel": "Authorized Channel Partner",
+    "reraNote": "UPRERAPRJ663959 (Verify Tower C status)",
+    "localities": [
+      "Raj Nagar Extension"
+    ],
+    "summary": "Low-density residential community in Raj Nagar Extension offering 6 flats per floor, 70% open green space, and GDA-approved high-rise living.",
+    "projects": [
+      {
+        "name": "Kingdom Homes (Tower C)",
+        "slug": "kingdom-homes",
+        "url": "/societies/kingdom-homes/",
+        "hasStaticPage": false,
+        "category": "residential",
+        "stage": "preview",
+        "stageLabel": "Under Process · Preview",
+        "tagline": "Live Life King Size",
+        "locality": "Main Road, NH-58 Bypass, Raj Nagar Extension, Ghaziabad",
+        "configs": "2 BHK (1,020 sq.ft.) · 3 BHK (1,505–1,560 sq.ft.)",
+        "towers": "Tower C (6 units/floor; Block D 1 BHK noted in layout)",
+        "openArea": "70% Open & Green Area",
+        "rera": "UPRERAPRJ663959",
+        "reraStatusNote": "UP-RERA lists UPRERAPRJ663959 under project name 'OZONE CLASSIK' (Anthem Yash Kirti Infracity Pvt. Ltd., Noor Nagar & Sadeek Nagar, Ghaziabad 201001, extended up to 29-05-2027), including Block-D (Kingdom Homes). Confirm Tower C active status on up-rera.in before booking.",
+        "note": "GDA-approved low-density project with 6 apartments per floor, 70% open green area, earthquake-resistant RCC framed structure, and 45m/24m approach roads. Tower C is currently under process—preview & alerts only.",
+        "unitPlans": [
+          {
+            "type": "Type-7",
+            "config": "2 BHK + 2 Toilets",
+            "carpetSqm": 49.19,
+            "carpetSqft": 529.48,
+            "balconySqm": 9.52,
+            "extWallSqm": 5.72,
+            "commonSqm": 29.4,
+            "cupboardSqm": 0.94,
+            "superSqm": 94.77,
+            "superSqft": 1020,
+            "balconyHighlight": "5'-0\" wide balconies",
+            "keyDims": "Drawing 15'-6\" × 10'-0\"; Bed 1: 12'-0\" × 10'-0\"; Bed 2: 10'-0\" × 10'-0\"; Kitchen 6'-9\" × 8'-0\"; Toilets 7'-8\" × 5'-0\" & 7'-0\" × 5'-0\""
+          },
+          {
+            "type": "Type-6A",
+            "config": "3 BHK + 2 Toilets",
+            "carpetSqm": 67.89,
+            "carpetSqft": 730.77,
+            "balconySqm": 18.7,
+            "extWallSqm": 6.66,
+            "commonSqm": 43.3,
+            "cupboardSqm": 3.35,
+            "superSqm": 139.9,
+            "superSqft": 1505,
+            "balconyHighlight": "5'-0\" wide balconies",
+            "keyDims": "Drawing 10'-0\" × 15'-0\"; Dining 10'-0\" × 9'-0\"; Kitchen 6'-0\" × 9'-0\"; Beds 13'-0\" × 10'-0\", 11'-0\" × 10'-6\", 10'-0\" × 10'-0\""
+          },
+          {
+            "type": "Type-6",
+            "config": "3 BHK + 2 Toilets",
+            "carpetSqm": 67.89,
+            "carpetSqft": 730.77,
+            "balconySqm": 23.35,
+            "extWallSqm": 6.66,
+            "commonSqm": 43.68,
+            "cupboardSqm": 3.35,
+            "superSqm": 144.93,
+            "superSqft": 1560,
+            "balconyHighlight": "5'-0\" wide wrap balconies (larger than Type-6A)",
+            "keyDims": "Drawing 10'-0\" × 15'-0\"; Dining 10'-0\" × 9'-0\"; Kitchen 6'-0\" × 9'-0\"; Beds 13'-0\" × 10'-0\", 11'-0\" × 10'-6\", 10'-0\" × 10'-0\""
+          }
+        ],
+        "amenities": [
+          "Clubhouse",
+          "Gymnasium",
+          "Green Lawn",
+          "Cricket Pitch",
+          "Badminton Court",
+          "Kids Play Area",
+          "Water Fountain",
+          "Commercial High Street",
+          "Car Parking"
+        ],
+        "highlights": [
+          "GDA Approved · Low density: only 6 residences per floor (3× T-6, 1× T-6A, 2× T-7)",
+          "70% open & green space · Earthquake-resistant RCC framed structure",
+          "2 BHK (Type-7): 1,020 sq.ft. (49.19 sq.mt. RERA carpet)",
+          "3 BHK (Type-6A): 1,505 sq.ft. & (Type-6): 1,560 sq.ft. (67.89 sq.mt. RERA carpet each)",
+          "45m wide Master Plan Road & 24m proposed road · Nationalized bank loans available"
+        ],
+        "connectivity": "Per developer brochure (verify live travel times): City Forest 2 km (5 min), Metro 3 km (2 min), Elevated Road 3 km (7 min), Cricket Stadium 3.5 km (7 min), Rapid Rail/RRTS 4 km (9 min), NH 5 km (2 min), Columbia Asia Hospital 6 km (10 min), Peripheral Hwy 6 km (10 min), Hindon Airport 15 km (20 min).",
+        "advisoryTags": [
+          "Managed by Cushman & Wakefield",
+          "Monitored by SWAMIH Investment Fund I (SBICAP Ventures)",
+          "Strategic Partner: ANAROCK"
+        ],
+        "image": "assets/kingdom-homes-banner.png",
+        "ctaText": "View Project Details",
+        "bannerAltPath": "assets/kingdom-homes-banner.webp",
+        "bannerFallback": "assets/Rajnagar_extension.jpeg",
+        "waText": "Hello GharKhojoNa, please share verified details & Tower C updates for Kingdom Homes by Anthem Yash Kirti.",
+        "shortTitle": "Kingdom Homes"
+      }
+    ]
+  },
+  {
+    "id": "arcforce-infrastructure",
+    "name": "M/S Arcforce Infrastructure Pvt. Ltd.",
+    "shortName": "Arcforce Infra",
+    "initials": "AI",
+    "accentColor": "#4A3768",
+    "logo": "assets/partners/arcforce.webp",
+    "mandateLabel": "Channel Partner (Confirm Mandate)",
+    "reraNote": "UP-RERA pending confirmation",
+    "localities": [
+      "Location pending confirmation"
+    ],
+    "summary": "Mixed-use commercial & studio development featuring retail shops, anchor stores, banquet/hotel lift cores, and studio suites on 6th–14th floors.",
+    "projects": [
+      {
+        "name": "Entillia One (Chitect / Antillia Rigel)",
+        "slug": "entillia-one",
+        "url": "/commercial/entillia-one/",
+        "hasStaticPage": false,
+        "category": "commercial",
+        "stage": "preview",
+        "stageLabel": "Preview · Verify Name & RERA",
+        "tagline": "Corner 30m × 30m Mixed-Use Retail, Anchor & Studio Suites",
+        "locality": "Exact address pending confirmation (30m + 30m corner road plot)",
+        "configs": "Retail Shops (262–1,107 sq.ft. sellable) · Anchors & Hall · Studio Suites (655 sq.ft. super)",
+        "towers": "LGF, UGF, 1st Floor Retail + 6th–14th Floor Studio Block (50 units label)",
+        "openArea": "",
+        "rera": "Pending UP-RERA verification",
+        "reraStatusNote": "PDF omits UP-RERA registration number, street address/city, and consistent project name (shows 'Entillia One' on plans, 'Chitect' on facade, 'Antillia Rigel' on signage, 'East Side' on storefront). Verify official name, site address, and active UP-RERA on up-rera.in before booking or paid ads.",
+        "note": "Mixed-use corner-plot commercial hub with 3 retail floors (Lower Ground, Upper Ground, First Floor), dual anchor stores, banquet/hotel elevator core, and studio apartments on floors 6–14.",
+        "unitPlans": [
+          {
+            "type": "LGF Retail",
+            "config": "29 Shops + Anchor 1 & 2 + Hall-1",
+            "carpetSqm": 1750.24,
+            "carpetSqft": 18839.5,
+            "coveredSqm": 1819.6,
+            "superSqft": 37060,
+            "balconyHighlight": "Shops range 120–331 sq.ft. carpet (262–688 sq.ft. sellable)",
+            "keyDims": "Anchor 1: 726.59 sq.mt. carpet / 14,507 sq.ft. sellable; Anchor 2: 144.06 sq.mt. / 2,878 sq.ft.; Hall-1: 185.5 sq.mt. / 3,740 sq.ft. (note PDF LGF carpet subtotal omits Hall-1!)"
+          },
+          {
+            "type": "UGF Retail",
+            "config": "29 Shops + Anchor 1 & 2 + Hall-1",
+            "carpetSqm": 1759.57,
+            "carpetSqft": 18940.0,
+            "coveredSqm": 1829.08,
+            "superSqft": 37264,
+            "balconyHighlight": "Shops range 175–331 sq.ft. carpet (383–688 sq.ft. sellable)",
+            "keyDims": "Corner frontage on two 30m wide roads; 29 shop units numbered 1–28 incl. 9A & 12A (excl. 13)"
+          },
+          {
+            "type": "First Floor",
+            "config": "29 Shops + Anchor 1 & 2 (no Hall-1)",
+            "carpetSqm": 1781.71,
+            "carpetSqft": 19178.32,
+            "coveredSqm": 1853.22,
+            "superSqft": 38158,
+            "balconyHighlight": "Flagship Shops 1–5 & 8–9A: 1,012–1,107 sq.ft. sellable",
+            "keyDims": "Total covered incl. anchor 741.10 sq.mt. (7,977.20 sq.ft.) with Banquet, Hotel & Service lifts"
+          },
+          {
+            "type": "Studio Suites",
+            "config": "Studio Unit (6th–14th Floor Plan)",
+            "carpetSqm": 27.25,
+            "carpetSqft": 293.31,
+            "coveredSqm": 36.58,
+            "coveredSqft": 393.75,
+            "superSqm": 60.98,
+            "superSqft": 655,
+            "balconyHighlight": "6'-7\" wide balcony",
+            "keyDims": "Lobby 5'-5\" × 8'-3\"; Living 10'-10\" × 9'-0\"; Bedroom ~10'-4\" depth (width cropped); attached Toilet (label reads TOTAL - 50 UNITS — confirm per-floor vs total)"
+          }
+        ],
+        "amenities": [
+          "Corner Two-Side 30m Road Frontage",
+          "Dual Anchor Stores",
+          "Dedicated Banquet & Hotel Lifts",
+          "Central Escalator Atrium",
+          "Studio Suites (6th–14th Floor)",
+          "Ramp Access & Service Lifts",
+          "2.1m–2.36m Wide Corridors"
+        ],
+        "highlights": [
+          "Developer: M/S Arcforce Infrastructure Pvt. Ltd. (corner plot on two 30m wide roads)",
+          "Total 3-floor commercial sellable area: 1,12,482 sq.ft. (LGF 37,060 · UGF 37,264 · FF 38,158 sq.ft.)",
+          "Retail shops from 262 sq.ft. (LGF Shop 10) up to 1,107 sq.ft. sellable (FF Shops 3 & 4)",
+          "Studio suites: 655 sq.ft. super built-up (393.75 sq.ft. covered / 293.31 sq.ft. / 27.25 sq.mt. carpet)",
+          "Confirm official project name, exact locality & UP-RERA number before booking/ads"
+        ],
+        "connectivity": "Corner plot abutting two 30m wide roads (exact locality, city & landmarks pending confirmation from developer).",
+        "advisoryTags": [],
+        "image": "assets/entillia-one-banner.png",
+        "ctaText": "View Project Details",
+        "bannerAltPath": "assets/entillia-one-banner.webp",
+        "bannerFallback": "assets/Rajnagar_extension.jpeg",
+        "waText": "Hello GharKhojoNa, please share details & verified status for Entillia One (Retail Shops & Studio Suites).",
+        "shortTitle": "Entillia One"
+      }
+    ]
+  }
+]

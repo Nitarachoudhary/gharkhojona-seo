@@ -105,438 +105,125 @@
     .nav-link{color:var(--dark)!important;font-weight:500;font-size:.9rem;padding:6px 12px!important;}
     .nav-link:hover{color:var(--primary)!important;}
     .nav-link-luxe{background:#11100d!important;color:var(--luxe-gold-light)!important;border:1px solid rgba(201,164,76,.5);border-radius:20px;padding:6px 14px!important;font-weight:700!important;margin:0 4px;}
-    .nav-link-luxe:hover{background:#000!important;color:#f0d998!important;border-color:rgba(227,199,119,.75);}
+    .nav-link-cp{background:rgba(200,101,27,.10)!important;color:var(--primary)!important;border:1px solid rgba(200,101,27,.32);border-radius:20px;padding:6px 13px!important;font-weight:700!important;margin:0 3px;white-space:nowrap;}
     .btn-post{background:var(--primary);color:#fff!important;border-radius:6px;padding:8px 18px!important;font-weight:600;}
-    .btn-post:hover{background:var(--primary-dark);}
-    .hero{min-height:90vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:stretch;position:relative;overflow:hidden;padding:40px 0;}
-    .hero-top{display:contents;}
+    .hero{min-height:86vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:40px 0;}
     .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;}
     .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.55));z-index:1;}
     .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:90px;background:linear-gradient(to bottom,transparent,var(--surface));z-index:1;}
-    @media (prefers-reduced-motion:reduce){.hero-video{display:none;}}
-    .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.12;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.4);}
+    .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.12;color:#fff;}
     .hero-title span{color:var(--accent);}
     .hero-sub{color:rgba(255,255,255,.82);font-size:1rem;max-width:520px;margin-top:12px;}
-    .search-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.18);margin-top:36px;}
+    .search-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.18);margin-top:32px;}
     .search-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
-    .search-tabs .stab{background:var(--surface);border:1.5px solid var(--border);border-radius:8px;color:var(--dark);font-weight:600;font-size:.84rem;padding:7px 14px;cursor:pointer;transition:all .2s;}
+    .search-tabs .stab{background:var(--surface);border:1.5px solid var(--border);border-radius:8px;color:var(--dark);font-weight:600;font-size:.84rem;padding:7px 14px;cursor:pointer;}
     .search-tabs .stab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
-    .search-tabs .stab.stab-luxe{background:#11100d;color:var(--luxe-gold-light);border-color:rgba(201,164,76,.55);}
-    .search-tabs .stab.stab-luxe.active,.search-tabs .stab.stab-luxe:hover{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));color:#11100d;border-color:var(--luxe-gold);}
     .search-input{border:1px solid var(--border);border-radius:8px;padding:10px 13px;font-size:.9rem;width:100%;}
-    .search-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.12);outline:none;}
-    select.search-input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0l6 8 6-8z' fill='%237a6f65'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px;}
     .btn-search{background:var(--primary);color:#fff;border:none;border-radius:8px;padding:10px 22px;font-weight:600;font-size:.92rem;width:100%;}
-    .btn-search:hover{background:var(--primary-dark);}
     .budget-row{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px;}
-    .budget-label{font-size:.78rem;font-weight:600;color:var(--text-muted);margin-bottom:6px;}
     .budget-val{font-weight:700;color:var(--primary);font-size:.9rem;}
-    input[type=range]{-webkit-appearance:none;width:100%;height:4px;border-radius:4px;background:var(--border);outline:none;}
-    input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--primary);cursor:pointer;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.2);}
     .stats-bar{background:var(--primary);padding:20px 0;}
     .stat-item{text-align:center;color:#fff;}
     .stat-num{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;}
-    .stat-label{font-size:.78rem;opacity:.85;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;}
+    .stat-label{font-size:.78rem;opacity:.85;letter-spacing:.08em;text-transform:uppercase;}
     .section-eyebrow{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--primary);font-weight:600;}
     .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,4vw,2.5rem);color:var(--dark);line-height:1.2;}
     .section-divider{width:48px;height:3px;background:var(--primary);border-radius:2px;margin:12px 0 0;}
-    .filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;}
-    .fbtn{border-radius:20px!important;font-size:.82rem;font-weight:600;padding:6px 16px;border:1.5px solid var(--border);background:#fff;color:var(--dark);cursor:pointer;transition:all .2s;white-space:nowrap;}
+    .filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;}
+    .fbtn{border-radius:20px!important;font-size:.82rem;font-weight:600;padding:6px 16px;border:1.5px solid var(--border);background:#fff;color:var(--dark);cursor:pointer;}
     .fbtn.active,.fbtn:hover{background:var(--primary);border-color:var(--primary);color:#fff;}
-    .fbtn.f-residential{border-color:#2a8a4a;}
-    .fbtn.f-residential.active,.fbtn.f-residential:hover{background:#2a8a4a;border-color:#2a8a4a;color:#fff;}
-    .fbtn.f-commercial{border-color:#6b4fa0;}
-    .fbtn.f-commercial.active,.fbtn.f-commercial:hover{background:#6b4fa0;border-color:#6b4fa0;color:#fff;}
-    .fbtn.f-luxe{background:#14120e;border-color:rgba(201,164,76,.4);color:rgba(255,255,255,.84);}
-    .fbtn.f-luxe.active,.fbtn.f-luxe:hover{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));border-color:var(--luxe-gold);color:#0d0b08;}
     .luxe-section{background:radial-gradient(circle at 85% 15%,rgba(201,164,76,.14),transparent 45%),linear-gradient(160deg,#0a0c12 0%,#131214 55%,#0b0a09 100%);color:#fff;border-top:1px solid rgba(201,164,76,.35);border-bottom:1px solid rgba(201,164,76,.35);}
     .luxe-section .section-eyebrow{color:var(--luxe-gold-light);}
     .luxe-section .section-title{color:#fff;}
-    .luxe-section .section-divider{background:linear-gradient(90deg,var(--luxe-gold-light),var(--luxe-gold-deep));height:2px;width:56px;}
-    .btn-luxe-explore{background:linear-gradient(135deg,var(--luxe-gold-light) 0%,var(--luxe-gold) 100%);color:#0c0a08!important;font-weight:700;border-radius:999px;padding:10px 26px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(227,199,119,.45);box-shadow:0 8px 24px rgba(201,164,76,.2);transition:transform .18s,box-shadow .18s;}
-    .btn-luxe-explore:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,164,76,.3);}
-    .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);transition:transform .28s,box-shadow .28s;border:1px solid var(--border);height:100%;display:flex;flex-direction:column;}
-    .prop-card:hover{transform:translateY(-6px);box-shadow:0 14px 40px rgba(0,0,0,.13);}
-    .prop-card-luxe{background:#131210;border:1px solid rgba(201,164,76,.32);color:#fff;}
+    .btn-luxe-explore{background:linear-gradient(135deg,var(--luxe-gold-light) 0%,var(--luxe-gold) 100%);color:#0c0a08!important;font-weight:700;border-radius:999px;padding:10px 24px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
+    .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);border:1px solid var(--border);height:100%;display:flex;flex-direction:column;}
+    .prop-card-luxe{background:#131210;border:1px solid rgba(201,164,76,.35);color:#fff;}
     .prop-card-luxe .prop-price{color:var(--luxe-gold-light);}
-    .prop-card-luxe .prop-title{color:#fff;}
-    .prop-card-luxe .prop-location,.prop-card-luxe .prop-desc{color:rgba(255,255,255,.72);}
-    .prop-card-luxe .prop-location i,.prop-card-luxe .prop-footer i{color:var(--luxe-gold);}
-    .prop-card-luxe .prop-footer{background:#0c0b09;border-top-color:rgba(201,164,76,.2);color:rgba(255,255,255,.78);}
-    .prop-card-luxe .prop-wa{background:linear-gradient(135deg,var(--luxe-gold-light),var(--luxe-gold));color:#0d0b08!important;}
-    .prop-img-wrap{position:relative;overflow:hidden;height:200px;}
-    .prop-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
-    .prop-card:hover .prop-img-wrap img{transform:scale(1.06);}
-    .prop-badge{position:absolute;top:10px;left:10px;padding:4px 11px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.04em;}
-    .prop-cat-tag{position:absolute;bottom:10px;left:10px;padding:3px 10px;border-radius:6px;font-size:.7rem;font-weight:700;letter-spacing:.05em;backdrop-filter:blur(6px);}
-    .badge-rent{background:#1d6fa4;color:#fff;}
-    .badge-buy{background:#2a8a4a;color:#fff;}
-    .badge-sell{background:var(--primary);color:#fff;}
-    .badge-new{background:var(--accent);color:var(--dark);}
-    .badge-comm{background:#6b4fa0;color:#fff;}
-    .badge-luxe{background:#0c0a08;color:#e3c777;border:1px solid rgba(201,164,76,.6);}
-    .cat-residential{background:rgba(42,138,74,.85);color:#fff;}
-    .cat-commercial{background:rgba(107,79,160,.85);color:#fff;}
-    .cat-luxe{background:rgba(12,10,8,.9);color:#e3c777;border:1px solid rgba(201,164,76,.45);}
-    .prop-fav{position:absolute;top:10px;right:10px;width:32px;height:32px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12);}
-    .prop-fav i{color:var(--primary);font-size:.9rem;}
-    .prop-body{padding:16px 16px 12px;flex:1 1 auto;display:flex;flex-direction:column;}
-    .prop-price{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--primary);font-weight:700;}
-    .prop-title{font-size:.95rem;font-weight:600;color:var(--dark);margin-top:4px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em;}
-    .prop-location{font-size:.8rem;color:var(--text-muted);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-    .prop-location i{color:var(--primary);}
-    .prop-soc{height:24px;margin-top:5px;overflow:hidden;}
-    .prop-desc{font-size:.8rem;color:var(--text-muted);margin-top:6px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em;}
-    .prop-desc.open{-webkit-line-clamp:unset;display:block;overflow:visible;}
-    .read-more{display:block;height:20px;line-height:20px;visibility:hidden;background:none;border:0;padding:0;margin-top:2px;font-size:.76rem;font-weight:700;color:var(--primary);cursor:pointer;text-align:left;}
-    .read-more.show{visibility:visible;}
-    .gallery-strip{height:58px;flex-wrap:nowrap;flex-shrink:0;}
-    .prop-footer{display:flex;gap:12px;padding:10px 16px;border-top:1px solid var(--border);background:#fdfaf7;font-size:.78rem;color:var(--text-muted);flex-wrap:wrap;margin-top:auto;flex-shrink:0;}
-    .prop-footer span{display:flex;align-items:center;gap:4px;}
-    .prop-footer i{color:var(--primary);}
-    .wa-short{display:none;}
-    .why-card{background:var(--card-bg);border-radius:14px;padding:28px 22px;border:1px solid var(--border);text-align:center;height:100%;transition:box-shadow .25s;}
-    .why-card:hover{box-shadow:0 8px 30px rgba(200,101,27,.1);}
-    .why-icon{width:56px;height:56px;border-radius:14px;background:rgba(200,101,27,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
-    .why-icon i{font-size:1.5rem;color:var(--primary);}
-    .why-title{font-weight:700;font-size:.97rem;margin-bottom:8px;}
-    .why-desc{font-size:.85rem;color:var(--text-muted);line-height:1.6;}
-    .locality-card{border-radius:12px;overflow:hidden;position:relative;cursor:pointer;height:150px;border:1px solid var(--border);transition:transform .25s;}
-    .locality-card:hover{transform:scale(1.04);}
-    .locality-card img{width:100%;height:100%;object-fit:cover;}
-    .locality-card .overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(24,20,16,.78) 0%,transparent 60%);display:flex;flex-direction:column;justify-content:flex-end;padding:12px;}
-    .locality-name{color:#fff;font-weight:700;font-size:.92rem;}
-    .locality-count{color:rgba(255,255,255,.75);font-size:.75rem;}
-    .loc-type-badge{position:absolute;top:8px;left:8px;padding:2px 9px;border-radius:20px;font-size:.65rem;font-weight:700;}
-    .cta-band{background:linear-gradient(rgba(14,12,9,var(--cta-tint)),rgba(14,12,9,var(--cta-tint))),url('assets/Rajnagar_extension.jpeg') center/cover no-repeat;padding:80px 0;position:relative;overflow:hidden;}
-    .cta-band::before{content:'';position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:rgba(255,255,255,.06);border-radius:50%;}
-    .cta-title{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.5rem);color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.55);}
-    .cta-band p{text-shadow:0 1px 8px rgba(0,0,0,.55);}
-    .testi-card{background:var(--card-bg);border-radius:14px;padding:26px 22px;border:1px solid var(--border);height:100%;}
-    .testi-stars{color:var(--accent);font-size:.9rem;}
-    .testi-text{font-size:.88rem;color:var(--text-muted);line-height:1.65;font-style:italic;margin:10px 0 14px;}
-    .testi-name{font-weight:700;font-size:.88rem;}
-    .testi-role{font-size:.76rem;color:var(--text-muted);}
-    .testi-initials{width:44px;height:44px;border-radius:50%;background:rgba(200,101,27,.14);color:var(--primary);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;flex-shrink:0;}
-    .calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px;box-shadow:0 6px 26px rgba(0,0,0,.05);}
+    .prop-img-wrap{position:relative;overflow:hidden;height:190px;}
+    .prop-img-wrap img{width:100%;height:100%;object-fit:cover;}
+    .prop-body{padding:14px;flex:1 1 auto;display:flex;flex-direction:column;}
+    .prop-price{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--primary);font-weight:700;}
+    .prop-title{font-size:.95rem;font-weight:600;margin-top:4px;}
+    .prop-location{font-size:.8rem;color:var(--text-muted);margin-top:4px;}
+    .prop-wa{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 14px 14px;padding:10px;background:#25D366;color:#fff!important;font-weight:700;border-radius:10px;text-decoration:none!important;}
+    .calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;}
     .calc-out{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;}
-    .contact-section{background:var(--dark);padding:70px 0;}
-    .contact-section .section-eyebrow{color:var(--accent);}
+    .contact-section{background:var(--dark);padding:64px 0;color:#fff;}
     .contact-section .section-title{color:#fff;}
-    .contact-section .section-divider{background:var(--accent);}
-    .contact-form .form-control,.contact-form .form-select{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#fff;border-radius:8px;padding:11px 13px;font-size:.88rem;}
-    .contact-form .form-control::placeholder{color:rgba(255,255,255,.4);}
-    .contact-form .form-control:focus,.contact-form .form-select:focus{background:rgba(255,255,255,.1);border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.25);color:#fff;outline:none;}
-    .contact-form .form-select option{background:#2a2218;color:#fff;}
-    .contact-info-item{display:flex;align-items:flex-start;gap:13px;margin-bottom:20px;}
-    .contact-icon{width:42px;height:42px;border-radius:10px;background:rgba(200,101,27,.18);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-    .contact-icon i{color:var(--primary);font-size:1.05rem;}
-    .contact-text-title{color:rgba(255,255,255,.6);font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;}
-    .contact-text-val{color:#fff;font-weight:500;font-size:.92rem;margin-top:2px;}
-    footer{position:relative;padding:48px 0 24px;background:linear-gradient(rgba(10,8,5,var(--footer-tint-top)),rgba(10,8,5,var(--footer-tint-bottom))),url('assets/Rajnagar_Extension_footer.jpeg') center/cover no-repeat;background-attachment:fixed;}
-    footer .footer-desc,footer .footer-links a,footer .footer-bottom p,footer p{text-shadow:0 1px 6px rgba(0,0,0,.6);}
-    footer .footer-heading,footer .footer-brand{text-shadow:0 1px 8px rgba(0,0,0,.6);}
-    footer p,footer .footer-desc,footer .footer-links a,footer .footer-bottom a{color:rgba(255,255,255,.82)!important;}
-    footer .footer-links a:hover,footer .footer-bottom a:hover{color:var(--accent)!important;}
-    footer .footer-bottom p{color:rgba(255,255,255,.7)!important;}
-    @media (max-width:991px),(hover:none),(prefers-reduced-motion:reduce){footer{background-attachment:scroll;}}
-
-    @keyframes gknPulseY{0%{box-shadow:0 0 0 0 rgba(245,200,66,.7)}70%{box-shadow:0 0 0 16px rgba(245,200,66,0)}100%{box-shadow:0 0 0 0 rgba(245,200,66,0)}}
-    @keyframes gknPulseG{0%{box-shadow:0 0 0 0 rgba(37,211,102,.7)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-    .btn-cta-post,.btn-cta-expert{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 30px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none!important;border:0;transition:transform .15s;}
-    .btn-cta-post{background:var(--accent);color:#181410!important;animation:gknPulseY 2s infinite;}
-    .btn-cta-expert{background:#25D366;color:#fff!important;animation:gknPulseG 2s infinite .6s;}
-    .btn-cta-post:hover,.btn-cta-expert:hover{transform:translateY(-2px) scale(1.03);}
-    .btn-cta-post .free{background:#181410;color:var(--accent);font-size:.62rem;letter-spacing:.08em;padding:3px 7px;border-radius:20px;}
-    .btn-post{animation:gknPulseO 2.4s infinite;}
-    @keyframes gknPulseO{0%{box-shadow:0 0 0 0 rgba(200,101,27,.6)}70%{box-shadow:0 0 0 12px rgba(200,101,27,0)}100%{box-shadow:0 0 0 0 rgba(200,101,27,0)}}
-    @media (prefers-reduced-motion:reduce){.btn-cta-post,.btn-cta-expert,.btn-post{animation:none;}}
-    .post-banner{padding:34px 0;background:var(--surface);}
-    .pb-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(120deg,#a04e10,#c8651b 60%,#e07830);border-radius:18px;padding:26px 30px;box-shadow:0 12px 36px rgba(200,101,27,.28);}
-    .pb-title{font-family:'Playfair Display',serif;font-size:clamp(1.25rem,3vw,1.7rem);color:#fff;font-weight:700;}
-    .pb-sub{color:rgba(255,255,255,.88);font-size:.93rem;margin-top:3px;}
-    .hero-post-row{margin-top:12px;text-align:center;font-size:.86rem;color:var(--text-muted);}
-    .hero-post-link{font-weight:800;color:var(--primary);text-decoration:none;}
-    .hero-post-link:hover{text-decoration:underline;}
-    .area-actions{display:flex;gap:10px;flex-wrap:wrap;}
-    .area-actions a{flex:1 1 170px;max-width:240px;height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 18px;border-radius:10px;font-weight:700;font-size:.92rem;text-decoration:none!important;line-height:1;margin:0;}
-    .area-actions .aa-view{background:var(--primary);color:#fff!important;}
-    .area-actions .aa-wa{background:#25D366;color:#fff!important;}
-    .area-actions a:hover{opacity:.9;}
-
-    @media (max-width:767.98px){
-      .hero{display:block;min-height:0;padding:0;background:var(--surface);}
-      .hero::before,.hero::after{display:none;}
-      .hero-top{display:block;position:relative;overflow:hidden;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;padding:22px 0 26px;min-height:290px;}
-      .hero-top::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.5),rgba(12,12,12,.5));z-index:1;}
-      .hero-top .hero-video{z-index:0;}
-      .hero-title{font-size:1.55rem;line-height:1.18;}
-      .hero-sub{font-size:.84rem;margin-top:8px;}
-      .hero-top .section-eyebrow{font-size:.66rem;margin-bottom:4px;}
-      .hero-search{padding:0 10px;}
-      .search-card{margin:12px 0 6px;padding:10px 10px 8px;border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.08);border:1px solid var(--border);}
-      .search-tabs{flex-wrap:nowrap;overflow-x:auto;gap:5px;margin-bottom:9px;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
-      .search-tabs::-webkit-scrollbar{display:none;}
-      .search-tabs .stab{flex:0 0 auto;font-size:.72rem;padding:5px 11px;border-radius:20px;}
-      .search-card .row{--bs-gutter-x:.4rem;--bs-gutter-y:.4rem;}
-      .search-card .row>div:nth-child(1){width:50%;}
-      .search-card .row>div:nth-child(2){width:50%;}
-      .search-card .row>div:nth-child(3){width:62%;}
-      .search-card .row>div:nth-child(4){width:38%;}
-      .search-card .row>div:nth-child(5){width:100%;}
-      .search-input{font-size:.78rem;padding:8px 9px;}
-      select.search-input{background-position:right 8px center;padding-right:22px;}
-      .btn-search{padding:8px 6px;font-size:.8rem;}
-      .budget-row{padding:7px 10px;}
-      #budgetMin,#budgetMax{display:none;}
-      .hero-post-row{margin-top:8px;font-size:.78rem;}
-      section.py-5{padding-top:1.7rem!important;padding-bottom:1.7rem!important;}
-      .section-title{font-size:1.5rem;}
-      .filter-bar{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin-bottom:12px;scrollbar-width:none;}
-      .filter-bar::-webkit-scrollbar{display:none;}
-      .fbtn{font-size:.72rem;padding:5px 12px;flex:0 0 auto;}
-      #resGrid,#commGrid,#luxeGrid{--bs-gutter-x:.55rem;--bs-gutter-y:.55rem;}
-      .prop-card{border-radius:11px;}
-      .prop-card:hover{transform:none;}
-      .prop-img-wrap{height:112px;}
-      .prop-badge{top:6px;left:6px;padding:2px 8px;font-size:.6rem;}
-      .prop-cat-tag,.prop-fav,.gallery-strip,.prop-desc,.read-more,.prop-soc,.prop-footer span:nth-child(3){display:none!important;}
-      .gallery-count{bottom:6px;right:6px;font-size:.6rem;padding:2px 7px;}
-      .prop-body{padding:7px 8px 4px;}
-      .prop-price{font-size:.98rem;line-height:1.2;}
-      .prop-title{font-size:.76rem;margin-top:2px;min-height:2.6em;line-height:1.3;}
-      .prop-location{font-size:.68rem;margin-top:2px;}
-      .prop-footer{padding:5px 8px;gap:8px;font-size:.66rem;}
-      .prop-wa{margin:0 7px 7px;padding:7px 6px;font-size:.7rem;gap:5px;border-radius:8px;}
-      .wa-long{display:none;} .wa-short{display:inline;}
-      .area-actions a{flex:1 1 0;max-width:none;height:44px;font-size:.84rem;padding:0 10px;}
-      .btn-cta-post,.btn-cta-expert{flex:1 1 100%;}
-      .pb-inner{padding:20px 18px;text-align:center;justify-content:center;}
-      .cta-band{padding:50px 0;}
-    }
-
-    .prop-wa{display:flex;align-items:center;justify-content:center;gap:8px;margin:2px 14px 14px;padding:10px 14px;background:#25D366;color:#fff!important;font-weight:700;font-size:.86rem;text-decoration:none!important;border-radius:10px;transition:background .2s,transform .15s;}
-    .prop-wa:hover{background:#1ebe5b;transform:translateY(-1px);}
-    .prop-wa i{font-size:1.05rem;}
-    .area-feature{background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.07);}
-    .area-feature img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;}
-    .area-flag{display:inline-block;background:var(--primary);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
-    .area-chip{display:inline-block;background:rgba(200,101,27,.1);color:var(--primary);font-size:.76rem;font-weight:700;padding:4px 11px;border-radius:20px;margin:0 6px 6px 0;}
-    .area-mini{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px 16px;text-align:center;height:100%;transition:box-shadow .2s,transform .2s;}
-    .area-mini:hover{box-shadow:0 8px 26px rgba(0,0,0,.08);transform:translateY(-2px);}
-    .area-mini i.pin{font-size:1.5rem;color:var(--primary);}
-    .area-mini .nm{font-weight:700;color:var(--dark);margin:6px 0 4px;}
-    .area-mini a{display:block;margin-top:8px;font-size:.78rem;font-weight:700;color:#1a9d4a;text-decoration:none;}
-    .footer-brand{font-family:'Playfair Display',serif;font-size:1.45rem;color:var(--primary);}
-    .footer-desc{font-size:.84rem;color:rgba(255,255,255,.5);line-height:1.7;margin-top:10px;max-width:260px;}
-    .footer-heading{color:rgba(255,255,255,.9);font-weight:700;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;}
-    .footer-links{list-style:none;padding:0;}
-    .footer-links li{margin-bottom:8px;}
-    .footer-links a{color:rgba(255,255,255,.5);text-decoration:none;font-size:.85rem;transition:color .2s;}
-    .footer-links a:hover{color:var(--primary);}
-    .footer-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:38px;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
-    .footer-bottom p{color:rgba(255,255,255,.35);font-size:.78rem;margin:0;}
-    .social-icons a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);display:inline-flex;align-items:center;justify-content:center;color:rgba(255,255,255,.5);font-size:.9rem;text-decoration:none;transition:background .2s,color .2s;margin-right:7px;}
-    .social-icons a:hover{background:var(--primary);color:#fff;}
-    @keyframes fadeUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
-    .fade-up{animation:fadeUp .7s ease both;}
-    .delay-1{animation-delay:.15s;}
-    .delay-2{animation-delay:.3s;}
-    .delay-3{animation-delay:.45s;}
-    .gallery-strip{display:flex;gap:4px;padding:0 12px 10px;overflow-x:auto;scrollbar-width:none;}
-    .gallery-strip::-webkit-scrollbar{display:none;}
-    .gallery-thumb{width:52px;height:40px;border-radius:5px;object-fit:cover;cursor:pointer;border:2px solid transparent;flex-shrink:0;transition:border-color .2s,opacity .2s;opacity:.72;}
-    .gallery-thumb:hover,.gallery-thumb.active{border-color:var(--primary);opacity:1;}
-    .gallery-count{position:absolute;bottom:10px;right:10px;background:rgba(0,0,0,.65);color:#fff;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:20px;backdrop-filter:blur(4px);}
-    .lb-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100000;flex-direction:column;align-items:center;justify-content:center;}
-    .lb-overlay.open{display:flex;}
-    .lb-close{position:absolute;top:18px;right:22px;color:#fff;font-size:1.8rem;cursor:pointer;z-index:2;background:rgba(255,255,255,.1);width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
-    .lb-title{position:absolute;top:18px;left:22px;color:#fff;font-size:.9rem;font-weight:600;max-width:60%;}
-    .lb-main{width:100%;max-width:900px;max-height:75vh;display:flex;align-items:center;justify-content:center;position:relative;}
-    .lb-main img{max-width:100%;max-height:75vh;border-radius:10px;object-fit:contain;}
-    .lb-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.15);color:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:1.2rem;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:3;}
-    .lb-prev{left:-56px;} .lb-next{right:-56px;}
-    @media(max-width:768px){.lb-prev{left:6px;}.lb-next{right:6px;}}
-    .lb-thumbs{display:flex;gap:7px;margin-top:14px;overflow-x:auto;padding:4px 8px;max-width:900px;justify-content:center;}
-    .lb-thumb{width:60px;height:45px;object-fit:cover;border-radius:6px;cursor:pointer;border:2px solid transparent;opacity:.6;flex-shrink:0;}
-    .lb-thumb.active,.lb-thumb:hover{border-color:var(--primary);opacity:1;}
-    .lb-thumb-yt{background:#111;border-radius:6px;width:60px;height:45px;display:flex;align-items:center;justify-content:center;cursor:pointer;border:2px solid transparent;opacity:.6;flex-shrink:0;}
-    .lb-thumb-yt i{color:red;font-size:1.1rem;}
-    .show-more-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--border);color:var(--dark);border-radius:20px;padding:9px 24px;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .2s;margin-top:20px;}
-    .show-more-btn:hover{background:var(--primary);border-color:var(--primary);color:#fff;}
-    .show-more-btn i{transition:transform .3s;}
-    .show-more-btn.expanded i{transform:rotate(180deg);}
-    .sticky-bottom-cta{position:fixed;bottom:0;left:0;right:0;z-index:9998;background:#fff;border-top:3px solid var(--primary);box-shadow:0 -4px 28px rgba(0,0,0,.15);padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:8px;}
-    .sbc-label{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:var(--dark);white-space:nowrap;margin-right:6px;}
-    .sbc-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:none;border-radius:6px;padding:11px 22px;font-weight:700;font-size:.88rem;cursor:pointer;text-decoration:none;white-space:nowrap;flex-shrink:0;}
+    .contact-form .form-control{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#fff;border-radius:8px;padding:11px 13px;}
+    footer{padding:36px 0 24px;background:#12100d;color:#fff;}
+    footer a{color:rgba(255,255,255,.8);text-decoration:none;}
+    .sticky-bottom-cta{position:fixed;bottom:0;left:0;right:0;z-index:9998;background:#fff;border-top:3px solid var(--primary);padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:8px;}
+    .sbc-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;border-radius:6px;padding:10px 16px;font-weight:700;font-size:.85rem;text-decoration:none;}
     .sbc-visit{background:var(--primary);color:#fff!important;}
     .sbc-call{background:#1a1a1a;color:#fff!important;}
     .sbc-wa{background:#25d366;color:#fff!important;}
-    @media(max-width:600px){.sbc-label{display:none;}.sticky-bottom-cta{padding:8px 8px;gap:6px;}.sbc-btn{flex:1;padding:11px 6px;font-size:.75rem;gap:5px;}}
-    .prop-share{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:28px;padding:0 10px;border-radius:20px;border:1.5px solid var(--border);background:#fff;color:var(--primary);cursor:pointer;flex-shrink:0;font-size:.72rem;font-weight:600;}
-    .prop-share:hover{background:var(--primary);color:#fff;border-color:var(--primary)}
-    .prop-share .sh-short{display:none}
-    @media(max-width:575px){.prop-share{height:24px;padding:0 8px;font-size:.64rem;gap:4px}.prop-share .sh-long{display:none}.prop-share .sh-short{display:inline}}
-    .sh-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 12px;border-radius:10px;border:1.5px solid var(--border);background:#fff;color:var(--dark)!important;font-weight:700;font-size:.84rem;cursor:pointer;text-decoration:none!important;white-space:nowrap}
-    .sh-wa{background:#25D366;border-color:#25D366;color:#fff!important;font-size:.92rem;width:100%}
-    #sharedBody .prop-img-wrap{height:210px!important}
-    #sharedBody .prop-cat-tag,#sharedBody .prop-soc{display:block!important}
-    #sharedBody .gallery-strip{display:flex!important}
-    #sharedBody .prop-footer span{display:inline!important}
-    #sharedBody .prop-desc{display:block!important;-webkit-line-clamp:unset!important;min-height:0!important;overflow:visible!important}
-    #sharedBody .read-more{display:none!important}
-    .gk-pill{display:inline-block;padding:2px 9px;border-radius:20px;font-size:.7rem;font-weight:700;white-space:nowrap}
-    .gk-btn{border:none;border-radius:7px;padding:9px 14px;font-size:.83rem;font-weight:700;cursor:pointer;white-space:nowrap}
-    .gk-btn-g{background:#2a8a4a;color:#fff}
-    .gk-btn-o{background:#fff;border:1.5px solid var(--border);color:var(--dark);font-weight:600}
-    .gk-tbl{width:100%;border-collapse:collapse;font-size:.8rem}
-    .gk-tbl td{padding:8px 10px;border-top:1px solid var(--border);vertical-align:top}
-    @media(max-width:700px){#pvBody{grid-template-columns:1fr!important}}
-    .gk-partner-showcase-banner{background:#181410;color:#fff;border-radius:14px;padding:20px 24px;margin-bottom:24px;border-left:5px solid #f5c842;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
-    .gk-partner-showcase-badge{display:inline-block;background:#f5c842;color:#181410;font-size:.72rem;font-weight:800;padding:4px 12px;border-radius:20px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;}
-    .gk-partner-showcase-title{font-family:'Playfair Display',serif;font-size:1.45rem;margin:0;color:#fff;font-weight:700;}
-    .gk-partner-showcase-sub{font-size:.86rem;color:rgba(255,255,255,.85);margin-top:4px;}
-    .gk-partner-showcase-btn{background:#fff;color:#181410;text-decoration:none;font-weight:700;font-size:.84rem;padding:9px 18px;border-radius:8px;white-space:nowrap;}
-    html, body{max-width:100%;overflow-x:clip;touch-action:pan-y;}
-    section,.container,.row{max-width:100%;}
-    .gk-banner-popup-overlay{display:none;position:fixed;inset:0;background:rgba(7,10,16,.84);backdrop-filter:blur(7px);z-index:100400;align-items:center;justify-content:center;padding:22px 16px;overflow-y:auto;}
-    .gk-banner-popup-overlay.is-open{display:flex;}
-    .gk-banner-popup-card{position:relative;background:#0b111d;border:1px solid rgba(201,164,76,.42);border-radius:18px;width:100%;max-width:900px;box-shadow:0 32px 90px rgba(0,0,0,.62);margin:auto;}
-    .gk-banner-popup-close{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;background:#111726;color:#f5f2eb;border:1.5px solid rgba(201,164,76,.75);font-size:.92rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;z-index:12;box-shadow:0 8px 20px rgba(0,0,0,.4);}
-    .gk-banner-popup-media{border-radius:17px 17px 0 0;overflow:hidden;background:#0b111d;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;}
-    .gk-banner-popup-media img{display:block;width:100%;height:100%;object-fit:contain;max-height:70vh;cursor:pointer;}
-    .gk-banner-popup-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:linear-gradient(90deg,#0b111d 0%,#141a28 100%);border-top:1px solid rgba(201,164,76,.28);border-radius:0 0 17px 17px;}
-    .gk-popup-call-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#e3c777,#c9a44c);color:#0b111d!important;text-decoration:none!important;font-weight:700;font-size:.82rem;padding:8px 16px;border-radius:999px;white-space:nowrap;}
-    .gk-popup-wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#25d366,#1ba950);color:#fff!important;text-decoration:none!important;font-weight:700;font-size:.82rem;padding:8px 16px;border-radius:999px;white-space:nowrap;}
 
-    /* ── Navbar & Channel Partners Directory ── */
-    .nav-link-cp{background:rgba(200,101,27,.10)!important;color:var(--primary)!important;border:1px solid rgba(200,101,27,.32);border-radius:20px;padding:6px 13px!important;font-weight:700!important;margin:0 3px;white-space:nowrap;}
-    .nav-link-cp:hover{background:var(--primary)!important;color:#fff!important;border-color:var(--primary);}
-    @media(min-width:992px){.navbar-nav .nav-link{padding:6px 9px!important;white-space:nowrap;font-size:.87rem;}.btn-post{padding:8px 14px!important;white-space:nowrap;}}
-
-    .gkn-cp-section{background:#fff;padding:56px 0;border-bottom:1px solid var(--border);scroll-margin-top:76px;}
-    .gkn-cp-head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:18px;}
+    /* ── Channel Partners Section ── */
+    .gkn-cp-section{background:#fff;padding:52px 0;border-bottom:1px solid var(--border);scroll-margin-top:76px;}
     .gkn-cp-sub{color:var(--text-muted);font-size:.93rem;max-width:650px;margin:10px 0 0;line-height:1.55;}
-    .gkn-cp-view-toggle{display:inline-flex;background:var(--surface);border:1px solid var(--border);padding:4px;border-radius:999px;gap:3px;}
-    .gkn-cp-toggle-btn{border:none;background:transparent;padding:8px 16px;border-radius:999px;font-size:.81rem;font-weight:700;color:#5c5248;cursor:pointer;white-space:nowrap;}
-    .gkn-cp-toggle-btn.is-active{background:var(--dark);color:var(--accent);}
 
-    /* Narrow 3-Tile Infinite Partner Marquee */
-    .gkn-cp-marquee{position:relative;overflow:hidden;border-radius:14px;background:#faf8f5;border:1px solid var(--border);padding:10px;margin-bottom:12px;}
-    .gkn-cp-marquee.is-hidden{display:none!important;}
-    .gkn-cp-marquee-track{display:flex;gap:12px;width:max-content;animation:gknMarqueeScroll 30s linear infinite;will-change:transform;}
+    /* Mobile-Safe Infinite 3-Tile + Coming Soon Marquee */
+    .gkn-cp-marquee{position:relative;overflow:hidden;border-radius:14px;background:#faf8f5;border:1px solid var(--border);padding:10px;margin:18px 0 12px;-webkit-overflow-scrolling:touch;}
+    .gkn-cp-marquee-track{display:flex;gap:12px;width:max-content;animation:gknMarqueeLoop 28s linear infinite;will-change:transform;transform:translate3d(0,0,0);}
     .gkn-cp-marquee:hover .gkn-cp-marquee-track,.gkn-cp-marquee:focus-within .gkn-cp-marquee-track{animation-play-state:paused;}
-    .gkn-cp-tile{flex:0 0 330px;height:185px;border-radius:11px;overflow:hidden;border:1px solid rgba(24,20,16,.12);background:#0b111d;cursor:pointer;display:block;padding:0;text-align:left;}
-    .gkn-cp-tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease;}
-    .gkn-cp-tile:hover img{transform:scale(1.04);}
-    @keyframes gknMarqueeScroll{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+    .gkn-cp-tile{position:relative;flex:0 0 320px;height:185px;border-radius:12px;overflow:hidden;border:1px solid rgba(24,20,16,.14);background:#181410;cursor:pointer;transition:transform .22s ease,box-shadow .22s ease;touch-action:manipulation;}
+    .gkn-cp-tile:hover,.gkn-cp-tile.is-zooming{transform:scale(1.04);box-shadow:0 12px 28px rgba(24,20,16,.22);z-index:2;}
+    .gkn-cp-tile img{width:100%;height:100%;object-fit:cover;display:block;}
+    .gkn-cp-tile-badge{position:absolute;top:10px;left:10px;padding:3px 10px;border-radius:999px;font-size:.68rem;font-weight:800;letter-spacing:.04em;background:rgba(24,20,16,.86);color:var(--accent);border:1px solid rgba(245,200,66,.45);}
+    .gkn-cp-tile-coming{background:linear-gradient(135deg,#181410 0%,#2d2117 60%,#4a2c14 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;}
+    .gkn-cp-tile-coming-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff;margin-top:6px;}
+    .gkn-cp-tile-coming-sub{font-size:.8rem;color:rgba(255,255,255,.82);margin-top:4px;}
+    @keyframes gknMarqueeLoop{0%{transform:translate3d(0,0,0);}100%{transform:translate3d(-50%,0,0);}}
     @media(max-width:767.98px){
-      .gkn-cp-tile{flex:0 0 265px;height:155px;}
+      .gkn-cp-tile{flex:0 0 250px;height:155px;}
+      .gkn-cp-marquee-track{animation-duration:22s;}
     }
     @media(prefers-reduced-motion:reduce){
       .gkn-cp-marquee-track{animation:none;flex-wrap:wrap;width:100%;}
     }
 
-    /* Editorial Ribbon + "See more →" (replaces boxy cards below slider) */
-    .gkn-cp-editorial-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 4px;margin-bottom:18px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);flex-wrap:wrap;}
+    /* Editorial Ribbon + "See more →" */
+    .gkn-cp-editorial-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 4px;margin-bottom:16px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);flex-wrap:wrap;}
     .gkn-cp-ribbon-list{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;}
-    .gkn-cp-ribbon-item{display:inline-flex;align-items:center;gap:7px;color:var(--dark);text-decoration:none;font-size:.86rem;font-weight:600;cursor:pointer;background:none;border:0;padding:2px 0;}
-    .gkn-cp-ribbon-item:hover{color:var(--primary);}
-    .gkn-cp-ribbon-dot{width:8px;height:8px;border-radius:999px;background:var(--primary);flex:0 0 auto;}
-    .gkn-cp-see-more{background:none;border:0;padding:4px 6px;color:var(--primary-dark);font-weight:700;font-size:.86rem;cursor:pointer;white-space:nowrap;}
-    .gkn-cp-see-more:hover{color:var(--dark);text-decoration:underline;}
+    .gkn-cp-ribbon-item{display:inline-flex;align-items:center;gap:7px;color:var(--dark);background:none;border:0;font-size:.86rem;font-weight:600;cursor:pointer;}
+    .gkn-cp-ribbon-dot{width:8px;height:8px;border-radius:999px;background:var(--primary);}
+    .gkn-cp-see-more{background:none;border:0;color:var(--primary-dark);font-weight:700;font-size:.86rem;cursor:pointer;}
 
-    /* Quick-Jump Developer Strip */
+    /* Quick-Jump Developer Strip & Filters */
     .gkn-cp-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:16px;}
-    .gkn-cp-strip-label{font-size:.69rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary-dark);white-space:nowrap;}
-    .gkn-cp-strip-pills{display:flex;gap:8px;flex-wrap:wrap;flex:1;min-width:160px;}
-    .gkn-cp-strip-pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px 5px 6px;border-radius:999px;background:#fff;border:1px solid var(--border);color:var(--dark);font-size:.8rem;font-weight:600;text-decoration:none;cursor:pointer;}
+    .gkn-cp-strip-label{font-size:.69rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary-dark);}
+    .gkn-cp-strip-pills{display:flex;gap:8px;flex-wrap:wrap;flex:1;}
+    .gkn-cp-strip-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 12px 5px 6px;border-radius:999px;background:#fff;border:1px solid var(--border);font-size:.8rem;font-weight:600;cursor:pointer;}
     .gkn-cp-strip-pill.is-selected{border-color:var(--primary);background:#fdf3ec;}
     .gkn-cp-mini-mono{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.66rem;font-weight:800;}
-    .gkn-cp-strip-count{font-size:.7rem;color:var(--text-muted);font-weight:700;background:var(--surface);padding:1px 7px;border-radius:999px;border:1px solid var(--border);}
-    .gkn-cp-strip-all-link{font-size:.79rem;font-weight:700;color:var(--primary);background:none;border:0;cursor:pointer;white-space:nowrap;}
-
-    /* Filters & Grids */
     .gkn-cp-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px;}
     .gkn-cp-filters{display:flex;gap:7px;flex-wrap:wrap;}
-    .gkn-cp-filter{border:1.5px solid var(--border);background:#fff;color:var(--dark);padding:6px 14px;border-radius:999px;font-size:.79rem;font-weight:600;cursor:pointer;white-space:nowrap;}
+    .gkn-cp-filter{border:1.5px solid var(--border);background:#fff;color:var(--dark);padding:6px 14px;border-radius:999px;font-size:.79rem;font-weight:600;cursor:pointer;}
     .gkn-cp-filter.is-active{background:var(--primary);border-color:var(--primary);color:#fff;}
-    .gkn-cp-search-wrap{position:relative;flex:0 1 260px;min-width:200px;}
-    .gkn-cp-search{width:100%;padding:7px 32px 7px 14px;border-radius:999px;border:1.5px solid var(--border);background:#fff;color:var(--dark);font-size:.82rem;}
-    .gkn-cp-search-clear{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:22px;height:22px;border:none;border-radius:50%;background:var(--surface);color:var(--text-muted);cursor:pointer;display:none;align-items:center;justify-content:center;}
-    .gkn-cp-search-clear.is-visible{display:inline-flex;}
-    .gkn-cp-grid-dev{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px;}
-    .gkn-cp-grid-proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;}
-    .gkn-cp-grid-single{display:grid;grid-template-columns:1fr;}
-    .gkn-cp-dev-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px;}
-    .gkn-cp-dev-head{display:flex;gap:14px;align-items:center;}
-    .gkn-cp-logo-box{width:56px;height:56px;border-radius:14px;overflow:hidden;border:1px solid var(--border);flex-shrink:0;background:#fff;display:flex;align-items:center;justify-content:center;}
-    .gkn-cp-logo-box img{width:100%;height:100%;object-fit:contain;padding:4px;}
-    .gkn-cp-mono{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;}
-    .gkn-cp-badge-mandate{display:inline-flex;align-items:center;gap:5px;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.09em;background:#fdf3ec;color:var(--primary-dark);border:1px solid #f0cfb3;padding:3px 9px;border-radius:999px;margin-bottom:5px;}
-    .gkn-cp-dev-name{font-family:'Playfair Display',serif;font-size:1.18rem;font-weight:700;color:var(--dark);margin:0 0 2px;}
-    .gkn-cp-dev-meta{font-size:.78rem;color:var(--text-muted);}
-    .gkn-cp-dev-desc{font-size:.87rem;color:#544b43;margin:0;line-height:1.55;}
-    .gkn-cp-proj-list{display:flex;flex-direction:column;gap:8px;}
-    .gkn-cp-proj-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;background:#fff;border:1.5px solid var(--border);text-decoration:none!important;color:var(--dark)!important;}
-    .gkn-cp-proj-name{display:block;font-weight:700;font-size:.92rem;}
-    .gkn-cp-proj-sub{display:block;font-size:.76rem;color:var(--text-muted);margin-top:2px;}
-    .gkn-cp-proj-cta-chip{display:inline-flex;align-items:center;gap:5px;font-size:.76rem;font-weight:700;color:#fff;background:var(--primary);padding:6px 12px;border-radius:8px;white-space:nowrap;}
-    .gkn-cp-dev-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
-    .gkn-cp-rera{font-size:.73rem;color:var(--text-muted);}
-    .gkn-cp-call-chip{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:8px;background:var(--dark);color:#fff!important;font-size:.76rem;font-weight:700;text-decoration:none!important;}
-    .gkn-cp-wa-chip{display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:8px;background:#25d366;color:#fff!important;font-size:.76rem;font-weight:700;text-decoration:none!important;}
-    .gkn-cp-footer-note{margin-top:22px;padding:15px 18px;border-radius:14px;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;}
-    .gkn-cp-footer-note p{font-size:.76rem;color:var(--text-muted);margin:0;max-width:780px;line-height:1.5;}
-    .gkn-cp-partner-btn{padding:9px 18px;border-radius:999px;background:var(--dark);color:var(--accent)!important;font-size:.8rem;font-weight:700;text-decoration:none!important;white-space:nowrap;}
+    .gkn-cp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;}
+    .gkn-cp-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .2s,box-shadow .2s;}
+    .gkn-cp-card:hover,.gkn-cp-card.is-zooming{transform:scale(1.02);box-shadow:0 14px 32px rgba(24,20,16,.12);}
+    .gkn-cp-card-media{height:175px;background:#181410;position:relative;}
+    .gkn-cp-card-media img{width:100%;height:100%;object-fit:cover;display:block;}
+    .gkn-cp-card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+    .gkn-cp-devtag{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--primary-dark);}
+    .gkn-cp-card-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;margin:0;}
+    .gkn-cp-card-meta{font-size:.8rem;color:var(--text-muted);}
+    .gkn-cp-card-actions{display:flex;gap:8px;margin-top:auto;padding-top:8px;}
+    .gkn-cp-btn-wa{flex:1;text-align:center;padding:8px 12px;border-radius:8px;background:#25d366;color:#fff!important;font-weight:700;font-size:.8rem;text-decoration:none!important;}
+    .gkn-cp-btn-det{padding:8px 12px;border-radius:8px;background:var(--dark);color:#fff!important;border:0;font-weight:700;font-size:.8rem;cursor:pointer;}
 
-    /* Modal & Admin Switches */
-    .gkn-cp-modal-ov{display:none;position:fixed;inset:0;background:rgba(12,10,8,.76);backdrop-filter:blur(4px);z-index:100300;overflow-y:auto;padding:18px;align-items:center;justify-content:center;}
+    /* Zoom-In Project Detail Modal */
+    .gkn-cp-modal-ov{display:none;position:fixed;inset:0;background:rgba(12,10,8,.78);backdrop-filter:blur(5px);z-index:100300;overflow-y:auto;padding:18px;align-items:center;justify-content:center;}
     .gkn-cp-modal-ov.is-open{display:flex;}
-    .gkn-cp-modal-card{background:#fff;border-radius:18px;width:100%;max-width:820px;margin:auto;overflow:hidden;position:relative;}
-    .gkn-cp-modal-top{position:relative;height:240px;background:#1a1612;}
-    .gkn-cp-modal-top img{width:100%;height:100%;object-fit:cover;display:block;}
-    .gkn-cp-modal-top-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(18,14,10,.88) 0%,rgba(18,14,10,.25) 60%,transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:20px 24px;color:#fff;}
-    .gkn-cp-modal-close{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(24,20,16,.72);color:#fff;cursor:pointer;z-index:2;}
-    .gkn-cp-modal-body{padding:22px 24px 24px;}
-    .gkn-cp-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0 18px;}
-    .gkn-cp-fact{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:10px 12px;}
-    .gkn-cp-fact-lbl{font-size:.66rem;font-weight:800;text-transform:uppercase;color:var(--text-muted);}
-    .gkn-cp-fact-val{font-size:.84rem;font-weight:700;color:var(--dark);margin-top:2px;}
-    .gkn-cp-highlights{list-style:none;padding:0;margin:8px 0 16px;display:grid;gap:6px;}
-    .gkn-cp-highlights li{font-size:.85rem;color:#3f3831;display:flex;gap:8px;}
-    .gkn-cp-highlights li i{color:var(--primary);margin-top:3px;}
-    .gkn-cp-rera-box{background:#fff9eb;border:1px solid #f0d799;border-radius:10px;padding:10px 13px;font-size:.77rem;color:#664909;margin-bottom:18px;}
-    .gkn-cp-modal-actions{display:flex;gap:10px;flex-wrap:wrap;}
-    .gkn-cp-btn-wa{padding:10px 16px;border-radius:9px;background:#25d366;color:#fff!important;font-size:.82rem;font-weight:700;text-decoration:none!important;display:inline-flex;align-items:center;gap:6px;}
-    .gkn-cp-btn-outline{padding:10px 16px;border-radius:9px;border:1.5px solid var(--border);background:#fff;color:var(--dark)!important;font-size:.82rem;font-weight:700;text-decoration:none!important;display:inline-flex;align-items:center;gap:6px;}
-    .gkn-cp-tagline{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;}
-    .gkn-cp-units-wrap{overflow-x:auto;margin:6px 0 16px;border:1px solid var(--border);border-radius:11px;}
-    .gkn-cp-units-tbl{width:100%;border-collapse:collapse;font-size:.79rem;min-width:520px;}
-    .gkn-cp-units-tbl th{background:var(--surface);color:var(--text-muted);font-size:.67rem;font-weight:800;text-transform:uppercase;padding:9px 10px;text-align:left;border-bottom:1px solid var(--border);}
-    .gkn-cp-units-tbl td{padding:9px 10px;border-bottom:1px solid #f0e8df;vertical-align:top;}
-    .gkn-cp-chip-row{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px;}
-    .gkn-cp-amenity-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);font-size:.74rem;font-weight:600;}
-    .gkn-cp-adv-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#eef3f9;border:1px solid #c9d8eb;font-size:.72rem;font-weight:700;color:#1e3a5f;}
-    .gkn-cp-modal-subhd{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.09em;margin-top:12px;margin-bottom:4px;}
-    .gkn-cp-card-chips{display:flex;flex-wrap:wrap;gap:5px;}
-    .gkn-cp-card-chip{font-size:.69rem;font-weight:600;padding:2px 8px;border-radius:6px;background:#fff;border:1px solid var(--border);color:#5c5248;}
-    .gk-popup-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-    .gk-popup-title-chip{color:rgba(255,255,255,.9);font-size:.8rem;font-weight:600;}
-    .gk-popup-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-    .gk-popup-det-btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.24);color:#fff!important;font-size:.82rem;padding:8px 15px;border-radius:999px;cursor:pointer;}
-    .gk-sw{position:relative;display:inline-block;width:46px;height:26px;flex-shrink:0;}
-    .gk-sw input{opacity:0;width:0;height:0;position:absolute;}
-    .gk-sw-track{position:absolute;cursor:pointer;inset:0;background:#d8d0c6;border-radius:999px;transition:background .2s;}
-    .gk-sw-track::before{content:'';position:absolute;height:20px;width:20px;left:3px;bottom:3px;background:#fff;border-radius:50%;transition:transform .2s;}
-    .gk-sw input:checked + .gk-sw-track{background:#2a8a4a;}
-    .gk-sw input:checked + .gk-sw-track::before{transform:translateX(20px);}
-    .gk-bnr-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);}
-    .gkn-cp-arrow{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(201,164,76,.36);color:#f3efe6;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;}
-    .gkn-cp-counter{font-size:.73rem;font-weight:700;color:rgba(227,199,119,.92);min-width:44px;text-align:center;}
-    .gkn-cp-dots{display:inline-flex;align-items:center;gap:6px;}
-    .gkn-cp-dot{width:7px;height:7px;border-radius:999px;border:none;background:rgba(255,255,255,.28);cursor:pointer;padding:0;}
-    .gkn-cp-dot.is-active{width:22px;background:linear-gradient(90deg,var(--luxe-gold),var(--luxe-gold-light));}
+    .gkn-cp-modal-card{background:#fff;border-radius:18px;width:100%;max-width:780px;margin:auto;overflow:hidden;position:relative;transform:scale(.92);opacity:0;transition:transform .24s cubic-bezier(.22,1,.36,1),opacity .2s ease;}
+    .gkn-cp-modal-ov.is-open .gkn-cp-modal-card{transform:scale(1);opacity:1;}
+
+    /* Admin Modal & Add Partner Form */
+    .gkn-admin-ov{display:none;position:fixed;inset:0;background:rgba(12,10,8,.78);z-index:100400;overflow-y:auto;padding:18px;align-items:center;justify-content:center;}
+    .gkn-admin-ov.is-open{display:flex;}
+    .gkn-admin-card{background:#fff;border-radius:16px;width:100%;max-width:680px;margin:auto;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35);}
   </style>
 </head>
 <body>
@@ -546,9 +233,6 @@
       <span class="logo-main"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa</span>
       <span class="logo-sub">Ghaziabad</span>
     </a>
-    <button class="navbar-toggler border-0 d-lg-none" type="button" id="drawerToggle" onclick="openDrawer()" aria-label="Open menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
     <div class="collapse navbar-collapse d-none d-lg-flex" id="navMenu">
       <ul class="navbar-nav ms-auto align-items-center gap-1">
         <li class="nav-item"><a class="nav-link" href="#listings">Buy</a></li>
@@ -556,8 +240,6 @@
         <li class="nav-item"><a class="nav-link" href="#commercial">Commercial</a></li>
         <li class="nav-item"><a class="nav-link nav-link-luxe" href="#luxe"><i class="bi bi-gem me-1"></i>Luxe</a></li>
         <li class="nav-item"><a class="nav-link nav-link-cp" href="#channel-partners"><i class="bi bi-patch-check-fill me-1"></i>Partners</a></li>
-        <li class="nav-item"><a class="nav-link" href="#localities">Societies</a></li>
-        <li class="nav-item"><a class="nav-link" href="/about-us/">About Us</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         <li class="nav-item ms-1"><a class="nav-link btn-post" href="#contact">+ Post Free Property</a></li>
       </ul>
@@ -565,78 +247,29 @@
   </div>
 </nav>
 
-<div id="drawerOverlay" onclick="closeDrawer()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10100;"></div>
-<div id="sideDrawer" style="position:fixed;top:0;left:0;height:100%;width:280px;background:#fff;z-index:10200;transform:translateX(-100%);transition:transform .32s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;">
-  <div style="background:var(--primary);padding:20px 18px 16px;display:flex;align-items:center;justify-content:space-between;">
-    <div>
-      <div style="font-family:'Playfair Display',serif;font-size:1.25rem;color:#fff;font-weight:700;"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa</div>
-      <div style="font-size:.68rem;color:rgba(255,255,255,.75);letter-spacing:.12em;text-transform:uppercase;margin-top:2px;">Ghaziabad</div>
-    </div>
-    <button onclick="closeDrawer()" style="background:rgba(255,255,255,.18);border:none;color:#fff;width:34px;height:34px;border-radius:6px;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
-  </div>
-  <nav style="flex:1;overflow-y:auto;padding:12px 0;">
-    <a href="#channel-partners" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#fdf3ec;color:var(--primary-dark);text-decoration:none;font-weight:700;font-size:.95rem;border-bottom:1px solid #f0cfb3;"><i class="bi bi-patch-check-fill" style="color:var(--primary);"></i> Channel Partners &amp; Projects</a>
-    <a href="#listings" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-house-fill" style="color:var(--primary);"></i> Buy &amp; Rent Homes</a>
-    <a href="#commercial" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-building" style="color:var(--primary);"></i> Commercial</a>
-    <a href="/luxe/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#12100d;color:#e3c777;text-decoration:none;font-weight:700;font-size:.95rem;border-bottom:1px solid rgba(201,164,76,.3);"><i class="bi bi-gem"></i> ✦ Luxe Villas &amp; Floors</a>
-    <a href="#localities" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-map-fill" style="color:var(--primary);"></i> Societies</a>
-    <a href="/about-us/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-patch-check-fill" style="color:var(--primary);"></i> About &amp; Verification</a>
-    <a href="#calculator" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;border-bottom:1px solid var(--border);"><i class="bi bi-calculator-fill" style="color:var(--primary);"></i> EMI &amp; Stamp Duty</a>
-    <a href="#contact" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;font-size:.95rem;"><i class="bi bi-envelope-fill" style="color:var(--primary);"></i> Contact Us</a>
-  </nav>
-</div>
-
 <section class="hero" id="heroSection">
-  <div class="hero-top">
-    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Hero_poster.webp" aria-hidden="true" tabindex="-1">
-      <source src="assets/Hero_video.mp4" type="video/mp4">
-      <source src="assets/Hero_video.webm" type="video/webm">
-    </video>
-    <div class="container" style="position:relative;z-index:2">
-      <div class="row">
-        <div class="col-lg-7">
-          <p class="section-eyebrow text-white opacity-75 fade-up">Ghaziabad</p>
-          <h1 class="hero-title fade-up delay-1">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
-          <p class="hero-sub fade-up delay-2">Buy, sell or rent verified residential flats, <strong>Luxe villas &amp; builder floors</strong>, and commercial properties in Ghaziabad. 300+ verified listings await.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="container hero-search" style="position:relative;z-index:2">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Hero_poster.webp" aria-hidden="true" tabindex="-1">
+    <source src="assets/Hero_video.mp4" type="video/mp4">
+    <source src="assets/Hero_video.webm" type="video/webm">
+  </video>
+  <div class="container" style="position:relative;z-index:2">
     <div class="row">
       <div class="col-lg-8">
-        <div class="search-card fade-up delay-3">
+        <p class="section-eyebrow text-white opacity-75">Ghaziabad</p>
+        <h1 class="hero-title">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
+        <p class="hero-sub">Buy, sell or rent verified residential flats, <strong>Luxe villas &amp; builder floors</strong>, and commercial properties in Ghaziabad. 300+ verified listings await.</p>
+        <div class="search-card">
           <div class="search-tabs" id="searchTabs">
             <button class="stab active" data-mode="buy">🏠 Buy</button>
             <button class="stab" data-mode="rent">🔑 Rent</button>
-            <button class="stab" data-mode="sell">📋 Sell</button>
             <button class="stab" data-mode="commercial">🏢 Commercial</button>
-            <button class="stab stab-luxe" data-mode="luxe">✦ Luxe Villas &amp; Floors</button>
+            <button class="stab" data-mode="luxe">✦ Luxe Villas &amp; Floors</button>
             <button class="stab" data-mode="new">✨ New Projects</button>
           </div>
           <div class="row g-2">
-            <div class="col-md-4">
-              <select class="search-input" id="propTypeSelect">
-                <option value="">All Property Types</option>
-                <option>Apartment / Flat</option>
-                <option>Luxury Builder Floor</option>
-                <option>Villa / Row House</option>
-                <option>Office Space</option>
-                <option>Retail Shop</option>
-              </select>
-            </div>
-            <div class="col-md-3">
-              <select class="search-input" id="bhkSelect">
-                <option value="">BHK / Size</option>
-                <option>1 BHK</option>
-                <option>2 BHK</option>
-                <option>3 BHK</option>
-                <option>4 BHK+</option>
-              </select>
-            </div>
-            <div class="col-md-3">
+            <div class="col-md-5">
               <select class="search-input" id="societySelect">
-                <option value="">Select Society</option>
+                <option value="">Select Society / Hub</option>
                 <option>KW Srishti</option>
                 <option>SG Grand Rajnagar Extension</option>
                 <option>Ajnara Integrity</option>
@@ -647,31 +280,26 @@
                 <option>VVIP Style Mall</option>
               </select>
             </div>
-            <div class="col-md-2">
-              <button class="btn-search h-100" onclick="scrollToListings()"><i class="bi bi-search me-1"></i>Search</button>
-            </div>
-            <div class="col-12 mt-1">
-              <div class="budget-row">
-                <div class="d-flex justify-content-between align-items-center mb-1">
-                  <span class="budget-label" id="budgetLabel">Budget: Up to</span>
+            <div class="col-md-4">
+              <div class="budget-row py-2">
+                <div class="d-flex justify-content-between small">
+                  <span id="budgetLabel">Up to</span>
                   <span class="budget-val" id="budgetDisplay">₹50 Lakh</span>
                 </div>
-                <input type="range" id="budgetSlider" min="1" max="100" value="50" step="1" oninput="updateBudget(this.value)">
-                <div class="d-flex justify-content-between" style="font-size:.7rem;color:var(--text-muted);margin-top:4px">
-                  <span id="budgetMin">₹10 Lakh</span>
-                  <span id="budgetMax">₹5 Cr+</span>
-                </div>
+                <input type="range" id="budgetSlider" min="1" max="100" value="50" oninput="updateBudget(this.value)">
               </div>
             </div>
+            <div class="col-md-3">
+              <button class="btn-search h-100" onclick="scrollToListings()"><i class="bi bi-search me-1"></i>Search</button>
+            </div>
           </div>
-          <div class="hero-post-row"><span>Own a property?</span> <a href="#contact" class="hero-post-link"><i class="bi bi-plus-circle-fill"></i> Post it FREE</a> · <a href="#channel-partners" style="color:var(--primary-dark);font-weight:800;text-decoration:none;">Channel Partners</a> · <a href="/luxe/" style="color:#12100d;font-weight:800;text-decoration:none;">Explore Luxe Villas &amp; Floors</a></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stats-bar" id="statsBar">
+<div class="stats-bar">
   <div class="container">
     <div class="row text-center gy-3">
       <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">300+</div><div class="stat-label">Active Listings</div></div></div>
@@ -682,131 +310,99 @@
   </div>
 </div>
 
-<!-- ── CHANNEL PARTNERS (NARROW 3-TILE MARQUEE + EDITORIAL RIBBON) ── -->
+<!-- ── CHANNEL PARTNERS (UNIFIED VIEW + INFINITE MARQUEE + COMING SOON) ── -->
 <section id="channel-partners" class="gkn-cp-section" aria-labelledby="gknCpHeading">
   <div class="container">
-    <div class="gkn-cp-head-row">
+    <div class="d-flex align-items-end justify-content-between gap-3 flex-wrap">
       <div>
         <p class="section-eyebrow mb-1"><i class="bi bi-patch-check-fill me-1"></i>Official Developer Mandates</p>
         <h2 id="gknCpHeading" class="section-title mb-0">Channel Partners &amp; Featured Projects</h2>
         <div class="section-divider"></div>
-        <p class="gkn-cp-sub">Direct inventory from developer partnerships in Ghaziabad &amp; NCR. Click any tile or project name to inspect layouts, amenities, and UP-RERA notes.</p>
+        <p class="gkn-cp-sub">Tap any scrolling banner or project card to zoom in and view layouts, UP-RERA status, and instant WhatsApp desk details.</p>
       </div>
-      <div class="gkn-cp-view-toggle" role="tablist" aria-label="Channel partner view mode">
-        <button type="button" class="gkn-cp-toggle-btn is-active" data-cp-view="developers" role="tab" aria-selected="true">By Developer (<span id="cpDevCount">3</span>)</button>
-        <button type="button" class="gkn-cp-toggle-btn" data-cp-view="projects" role="tab" aria-selected="false">All Projects (<span id="cpProjCount">3</span>)</button>
-      </div>
+      <button type="button" class="btn btn-dark rounded-pill px-4 fw-semibold" onclick="openAdminModal()">
+        <i class="bi bi-plus-circle me-1"></i>Manage / Add Partner
+      </button>
     </div>
 
-    <!-- Narrow 3-Tile Infinite Marquee -->
-    <div class="gkn-cp-marquee" id="cpBannerSlider" role="region" aria-label="Featured channel partner tiles">
+    <!-- Never-ending Marquee (3 Partners + Coming Soon Tile) -->
+    <div class="gkn-cp-marquee" id="cpBannerSlider" role="region" aria-label="Featured channel partner marquee">
       <div class="gkn-cp-marquee-track" id="cpMarqueeTrack"></div>
     </div>
 
     <!-- Editorial Ribbon + Single "See more →" Action -->
-    <div class="gkn-cp-editorial-bar" id="cpEditorialBar" aria-label="Featured partner shortcuts">
+    <div class="gkn-cp-editorial-bar">
       <div class="gkn-cp-ribbon-list" id="cpRibbonList"></div>
       <button type="button" class="gkn-cp-see-more" id="cpSeeMoreBtn">See more &rarr;</button>
     </div>
 
-    <!-- Quick-Jump Developer Strip -->
-    <div class="gkn-cp-strip" aria-label="Authorized channel partner list">
-      <span class="gkn-cp-strip-label">Partnered Developers</span>
-      <div class="gkn-cp-strip-pills" id="cpTrustStrip"></div>
-      <button type="button" class="gkn-cp-strip-all-link" id="cpBrowseAllLink">1-Click All Projects &rarr;</button>
+    <!-- Developer Quick-Jump Strip -->
+    <div class="gkn-cp-strip">
+      <span class="gkn-cp-strip-label">Developers</span>
+      <div class="gkn-cp-strip-pills" id="cpDevStrip"></div>
+      <button type="button" class="btn btn-link btn-sm text-decoration-none fw-bold" style="color:var(--primary);" onclick="selectDeveloper('')">Show All</button>
     </div>
 
-    <!-- Filter Pills + Instant Search -->
+    <!-- Simple Filter Pills -->
     <div class="gkn-cp-controls">
       <div class="gkn-cp-filters" role="group" aria-label="Filter partner projects">
         <button type="button" class="gkn-cp-filter is-active" data-cp-filter="all">All</button>
         <button type="button" class="gkn-cp-filter" data-cp-filter="residential">Residential</button>
         <button type="button" class="gkn-cp-filter" data-cp-filter="commercial">Commercial</button>
-        <button type="button" class="gkn-cp-filter" data-cp-filter="preview">Preview / New Launch</button>
-        <button type="button" class="gkn-cp-filter" data-cp-filter="under-construction">Under Construction</button>
-        <button type="button" class="gkn-cp-filter" data-cp-filter="ready">Ready to Move</button>
+        <button type="button" class="gkn-cp-filter" data-cp-filter="coming-soon">Coming Soon</button>
       </div>
-      <div class="gkn-cp-search-wrap">
-        <input type="search" id="cpSearchInput" class="gkn-cp-search" placeholder="Search developer, project or area…" aria-label="Search channel partner projects" autocomplete="off">
-        <button type="button" id="cpSearchClear" class="gkn-cp-search-clear" aria-label="Clear search">&times;</button>
-      </div>
+      <input type="search" id="cpSearchInput" class="search-input" style="max-width:260px;border-radius:999px;padding:7px 14px;" placeholder="Search developer or project...">
     </div>
 
-    <div id="cpMount" class="gkn-cp-grid-dev"></div>
-
-    <div class="gkn-cp-footer-note">
-      <p><strong>Transparency Note:</strong> Channel partner mandates are non-exclusive. Availability, carpet vs. super/sellable areas, pricing, and UP-RERA status are subject to developer confirmation. Verify on <a href="https://www.up-rera.in" target="_blank" rel="noopener" style="color:var(--primary-dark);font-weight:600;">up-rera.in</a> prior to booking.</p>
-      <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20we%20are%20a%20developer%20interested%20in%20a%20Channel%20Partner%20tie-up." target="_blank" rel="noopener" class="gkn-cp-partner-btn"><i class="bi bi-building-add"></i> Partner With Us</a>
-    </div>
+    <!-- Unified Partner Project Cards -->
+    <div id="cpMount" class="gkn-cp-grid"></div>
   </div>
 </section>
 
-<!-- ── RESIDENTIAL, COMMERCIAL & LUXE LISTINGS ── -->
-<section id="listings" class="py-5 mt-2">
+<!-- ── RESIDENTIAL ── -->
+<section id="listings" class="py-5">
   <div class="container">
-    <div id="partnerShowcaseBannerSlot"></div>
-    <div class="row align-items-end mb-3">
-      <div class="col">
-        <p class="section-eyebrow" id="resSectionEyebrow">Residential Properties</p>
-        <h2 class="section-title" id="resSectionTitle">Buy &amp; Rent Homes</h2>
-        <div class="section-divider"></div>
-      </div>
-    </div>
-    <div class="filter-bar" id="resFilerBar">
+    <p class="section-eyebrow">Residential Properties</p>
+    <h2 class="section-title">Buy &amp; Rent Homes</h2>
+    <div class="section-divider mb-3"></div>
+    <div class="filter-bar" id="resFilterBar">
       <button class="fbtn active" data-filter="all">All</button>
-      <button class="fbtn f-residential" data-filter="buy">🏠 For Sale / Buy</button>
-      <button class="fbtn f-residential" data-filter="rent">🔑 For Rent</button>
-      <button class="fbtn f-residential" data-filter="new">✨ New Projects</button>
+      <button class="fbtn" data-filter="buy">For Sale</button>
+      <button class="fbtn" data-filter="rent">For Rent</button>
+      <button class="fbtn" data-filter="new">New Launch</button>
     </div>
-    <div id="no-results-res"><p class="text-muted py-4 text-center">No properties match this filter.</p></div>
     <div class="row g-4" id="resGrid"></div>
   </div>
 </section>
 
+<!-- ── COMMERCIAL ── -->
 <section id="commercial" class="py-5" style="background:#fff">
   <div class="container">
-    <div class="row align-items-end mb-3">
-      <div class="col">
-        <p class="section-eyebrow">Commercial Properties</p>
-        <h2 class="section-title">Shops, Offices &amp; Malls</h2>
-        <div class="section-divider"></div>
-      </div>
-    </div>
-    <div class="filter-bar" id="commFilterBar">
-      <button class="fbtn active" data-filter="all">All Commercial</button>
-      <button class="fbtn f-commercial" data-filter="buy">🛒 Buy / Own</button>
-      <button class="fbtn f-commercial" data-filter="rent">🏪 Rent / Lease</button>
-      <button class="fbtn f-commercial" data-filter="new">✨ New Launch</button>
-    </div>
-    <div id="no-results-comm"><p class="text-muted py-4 text-center">No commercial properties match this filter.</p></div>
+    <p class="section-eyebrow">Commercial Properties</p>
+    <h2 class="section-title">Shops, Offices &amp; Malls</h2>
+    <div class="section-divider mb-3"></div>
     <div class="row g-4" id="commGrid"></div>
   </div>
 </section>
 
+<!-- ── LUXE COLLECTION ── -->
 <section id="luxe" class="luxe-section py-5">
   <div class="container">
-    <div class="row align-items-end mb-3 g-3">
+    <div class="row align-items-end mb-4 g-3">
       <div class="col-md-8">
         <p class="section-eyebrow"><i class="bi bi-gem me-1"></i>GharKhojoNa Luxe · Private Collection</p>
         <h2 class="section-title">Independent Villas &amp; Luxury Floors</h2>
         <div class="section-divider"></div>
-        <p class="mt-3 mb-0" style="color:rgba(255,255,255,.76);max-width:640px;">Bespoke 4 BHK+ stilt luxury builder floors with private lifts and gated villas across Raj Nagar Extension, Indirapuram, Siddharth Vihar &amp; Wave City.</p>
       </div>
       <div class="col-md-4 text-md-end">
         <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-gem"></i> Explore Luxe Collection <i class="bi bi-arrow-right"></i></a>
       </div>
     </div>
-    <div class="filter-bar" id="luxeFilterBar">
-      <button class="fbtn f-luxe active" data-filter="all">✦ All Luxe</button>
-      <button class="fbtn f-luxe" data-filter="buy">🏛️ Ready Villas &amp; Floors</button>
-      <button class="fbtn f-luxe" data-filter="new">✨ New Luxe Launches</button>
-    </div>
-    <div id="no-results-luxe" style="display:none;"></div>
     <div class="row g-4" id="luxeGrid"></div>
   </div>
 </section>
 
-<!-- ── CALCULATOR & CONTACT ── -->
+<!-- ── CALCULATOR ── -->
 <section id="calculator" class="py-5" style="background:#fff">
   <div class="container">
     <div class="text-center mb-4">
@@ -814,52 +410,33 @@
       <h2 class="section-title">Ghaziabad EMI &amp; UP Stamp Duty Estimator</h2>
       <div class="section-divider mx-auto"></div>
     </div>
-    <div class="calc-card mx-auto" style="max-width:880px;">
+    <div class="calc-card mx-auto" style="max-width:840px;">
       <div class="row g-4 align-items-center">
         <div class="col-md-6">
-          <div class="mb-3">
-            <label class="form-label small fw-bold text-uppercase text-muted">Property Value (₹ Lakh): <strong id="calcPriceLbl" style="color:var(--primary);">₹65 Lakh</strong></label>
-            <input type="range" id="calcPrice" min="15" max="500" step="5" value="65" oninput="runGkCalc()">
-          </div>
-          <div class="row g-2 mb-3">
+          <label class="form-label small fw-bold">Property Value: <strong id="calcPriceLbl" style="color:var(--primary);">₹65 Lakh</strong></label>
+          <input type="range" id="calcPrice" min="15" max="500" step="5" value="65" class="form-range mb-3" oninput="runGkCalc()">
+          <div class="row g-2">
             <div class="col-6">
-              <label class="form-label small fw-bold text-uppercase text-muted">Loan %</label>
               <select id="calcLoanPct" class="form-select form-select-sm" onchange="runGkCalc()">
                 <option value="80" selected>80% Loan</option>
                 <option value="75">75% Loan</option>
                 <option value="60">60% Loan</option>
-                <option value="0">Full Cash (0%)</option>
+                <option value="0">Full Cash</option>
               </select>
             </div>
             <div class="col-6">
-              <label class="form-label small fw-bold text-uppercase text-muted">Tenure (Years)</label>
-              <select id="calcTenure" class="form-select form-select-sm" onchange="runGkCalc()">
-                <option value="15">15 Years</option>
-                <option value="20" selected>20 Years</option>
-                <option value="25">25 Years</option>
-              </select>
-            </div>
-          </div>
-          <div class="row g-2">
-            <div class="col-6">
-              <label class="form-label small fw-bold text-uppercase text-muted">Interest Rate (%)</label>
-              <input type="number" id="calcRate" class="form-control form-control-sm" value="8.5" step="0.1" min="6" max="15" oninput="runGkCalc()">
-            </div>
-            <div class="col-6">
-              <label class="form-label small fw-bold text-uppercase text-muted">Buyer Type (UP)</label>
               <select id="calcBuyer" class="form-select form-select-sm" onchange="runGkCalc()">
                 <option value="male">Male (7% Stamp)</option>
-                <option value="female">Female (1% Rebate up to ₹10L)</option>
+                <option value="female">Female (1% Rebate)</option>
               </select>
             </div>
           </div>
         </div>
         <div class="col-md-6">
           <div class="calc-out">
-            <div class="d-flex justify-content-between py-2 border-bottom"><span class="small text-muted">Estimated Monthly EMI</span><strong id="outEmi" style="color:var(--primary);font-size:1.15rem;">₹45,127/mo</strong></div>
-            <div class="d-flex justify-content-between py-2 border-bottom"><span class="small text-muted">UP Stamp Duty (Approx.)</span><strong id="outStamp">₹4.55 Lakh</strong></div>
-            <div class="d-flex justify-content-between py-2 border-bottom"><span class="small text-muted">UP Registration Fee (1%)</span><strong id="outReg">₹0.65 Lakh</strong></div>
-            <div class="d-flex justify-content-between pt-2"><span class="small fw-bold">Total Govt. Registry Cost</span><strong id="outTotalGov" style="color:var(--dark);">₹5.20 Lakh</strong></div>
+            <div class="d-flex justify-content-between py-2 border-bottom"><span>Monthly EMI</span><strong id="outEmi" style="color:var(--primary);">₹45,127/mo</strong></div>
+            <div class="d-flex justify-content-between py-2 border-bottom"><span>UP Stamp Duty</span><strong id="outStamp">₹4.55 Lakh</strong></div>
+            <div class="d-flex justify-content-between pt-2"><span>Total Registry Cost</span><strong id="outTotalGov">₹5.20 Lakh</strong></div>
           </div>
         </div>
       </div>
@@ -867,48 +444,126 @@
   </div>
 </section>
 
+<!-- ── CONTACT ── -->
 <section id="contact" class="contact-section">
   <div class="container">
-    <div class="row g-5">
+    <div class="row g-4">
       <div class="col-lg-5">
-        <p class="section-eyebrow">Get In Touch</p>
-        <h2 class="section-title mb-3">We're Here to Help You Find Your Home</h2>
-        <div class="section-divider mb-4"></div>
-        <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-telephone-fill"></i></div><div><div class="contact-text-title">Phone / WhatsApp</div><div class="contact-text-val"><a href="tel:+919625027172" style="color:inherit;text-decoration:none">+91 96250 27172</a></div></div></div>
-        <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-envelope-fill"></i></div><div><div class="contact-text-title">Email</div><div class="contact-text-val"><a href="mailto:webservices.mng@gmail.com" style="color:inherit;text-decoration:none">care@gharkhojona.com</a></div></div></div>
+        <p class="section-eyebrow" style="color:var(--accent);">Get In Touch</p>
+        <h2 class="section-title mb-3">Talk to Our Ghaziabad Desk</h2>
+        <p class="small opacity-75">Phone / WhatsApp: <a href="tel:+919625027172" style="color:#fff;">+91 96250 27172</a></p>
+        <p class="small opacity-75">Email: <a href="mailto:webservices.mng@gmail.com" style="color:#fff;">care@gharkhojona.com</a></p>
       </div>
       <div class="col-lg-7">
-        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:32px">
-          <div id="form-success" style="display:none;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);border-radius:10px;padding:20px;text-align:center;color:#fff;margin-bottom:20px"><strong>Thank you! We'll call you back within 2 hours.</strong></div>
-          <form id="lead-form" action="https://formspree.io/f/mvzlqlve" method="POST" class="contact-form">
-            <input type="hidden" name="_subject" value="New Property Enquiry – GharKhojoNa Ghaziabad">
-            <div class="row g-3">
-              <div class="col-md-6"><input type="text" name="full_name" class="form-control" placeholder="Your Full Name" required></div>
-              <div class="col-md-6"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" required></div>
-              <div class="col-12"><textarea name="message" class="form-control" rows="3" placeholder="Tell us your requirements (BHK, budget, possession timeline...)"></textarea></div>
-              <div class="col-12"><button type="submit" id="submit-btn" class="btn-search w-100 py-3">Send Enquiry</button></div>
-            </div>
-          </form>
-        </div>
+        <div id="form-success" style="display:none;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);border-radius:10px;padding:16px;margin-bottom:16px;">Thank you! We will call you back within 2 hours.</div>
+        <form id="lead-form" action="https://formspree.io/f/mvzlqlve" method="POST" class="contact-form">
+          <input type="hidden" name="_subject" value="New Property Enquiry – GharKhojoNa Ghaziabad">
+          <div class="row g-3">
+            <div class="col-md-6"><input type="text" name="full_name" class="form-control" placeholder="Your Full Name" required></div>
+            <div class="col-md-6"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" required></div>
+            <div class="col-12"><textarea name="message" class="form-control" rows="3" placeholder="BHK, budget, society or Luxe requirement..."></textarea></div>
+            <div class="col-12"><button type="submit" id="submit-btn" class="btn-search py-3">Send Enquiry</button></div>
+          </div>
+        </form>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="container">
-    <div class="footer-bottom">
-      <p>© 2026 GharKhojoNa – Ghaziabad. All rights reserved.</p>
-      <p><a href="/privacy-policy/" style="text-decoration:none">Privacy Policy</a> · <a href="/terms/" style="text-decoration:none">Terms</a> · <a href="#" onclick="openAdminLogin();return false" style="text-decoration:none">Admin Login</a></p>
-    </div>
+  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small">
+    <span>© 2026 GharKhojoNa – Ghaziabad. All rights reserved.</span>
+    <span class="d-flex gap-3">
+      <a href="/luxe/">Luxe</a>
+      <a href="/about-us/">About Us</a>
+      <a href="/privacy-policy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="#" onclick="openAdminModal();return false;">Admin Login</a>
+    </span>
   </div>
 </footer>
 
 <div class="sticky-bottom-cta" role="region" aria-label="Quick Contact Actions">
-  <span class="sbc-label">GharKhojoNa Ghaziabad</span>
-  <a href="#contact" class="sbc-btn sbc-visit"><i class="bi bi-calendar-check-fill"></i><span>Book Visit</span></a>
-  <a href="tel:+919625027172" class="sbc-btn sbc-call"><i class="bi bi-telephone-fill"></i><span>Call Now</span></a>
-  <a href="https://wa.me/919625027172" target="_blank" rel="noopener" class="sbc-btn sbc-wa"><i class="bi bi-whatsapp"></i><span>WhatsApp</span></a>
+  <a href="#contact" class="sbc-btn sbc-visit"><i class="bi bi-calendar-check-fill"></i>Book Visit</a>
+  <a href="tel:+919625027172" class="sbc-btn sbc-call"><i class="bi bi-telephone-fill"></i>Call Now</a>
+  <a href="https://wa.me/919625027172" target="_blank" rel="noopener" class="sbc-btn sbc-wa"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+</div>
+
+<!-- ── ZOOM-IN PROJECT DETAIL MODAL ── -->
+<div class="gkn-cp-modal-ov" id="cpDetailModal" role="dialog" aria-modal="true" onclick="if(event.target===this)closeCpModal()">
+  <div class="gkn-cp-modal-card">
+    <div style="position:relative;height:230px;background:#181410;">
+      <img id="cpModalImg" src="assets/Rajnagar_extension.jpeg" alt="Project preview" style="width:100%;height:100%;object-fit:cover;display:block;">
+      <button type="button" onclick="closeCpModal()" aria-label="Close" style="position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(24,20,16,.8);color:#fff;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div style="padding:22px;">
+      <div id="cpModalDev" style="font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--primary-dark);"></div>
+      <h3 id="cpModalTitle" style="font-family:'Playfair Display',serif;margin:4px 0 8px;"></h3>
+      <p id="cpModalNote" style="font-size:.9rem;color:#4a4139;margin-bottom:12px;"></p>
+      <div id="cpModalConfigs" style="font-size:.85rem;font-weight:700;margin-bottom:10px;"></div>
+      <ul id="cpModalHighlights" style="padding-left:18px;font-size:.85rem;color:#3f3831;margin-bottom:12px;"></ul>
+      <div id="cpModalRera" style="background:#fff9eb;border:1px solid #f0d799;border-radius:10px;padding:10px 12px;font-size:.78rem;color:#664909;margin-bottom:14px;"></div>
+      <div class="d-flex gap-2 flex-wrap">
+        <a id="cpModalWa" href="https://wa.me/919625027172" target="_blank" rel="noopener" class="gkn-cp-btn-wa"><i class="bi bi-whatsapp"></i> WhatsApp Desk</a>
+        <a href="tel:+919625027172" class="gkn-cp-btn-det" style="text-decoration:none;"><i class="bi bi-telephone-fill"></i> Call Now</a>
+        <a id="cpModalPage" href="/luxe/" class="btn btn-outline-secondary btn-sm fw-bold">Open Page</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── ADMIN MODAL (ADD NEW DEVELOPER / PARTNER LIVE) ── -->
+<div class="gkn-admin-ov" id="adminPartnerModal" role="dialog" aria-modal="true" onclick="if(event.target===this)closeAdminModal()">
+  <div class="gkn-admin-card">
+    <div style="background:var(--primary);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;">
+      <strong><i class="bi bi-building-add me-2"></i>Add New Channel Partner / Developer</strong>
+      <button type="button" onclick="closeAdminModal()" style="background:rgba(255,255,255,.2);border:0;color:#fff;width:32px;height:32px;border-radius:6px;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <form id="addPartnerForm" style="padding:20px;" onsubmit="handleAddPartnerSubmit(event)">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label small fw-bold">Developer Name *</label>
+          <input type="text" id="npDevName" class="form-control" required placeholder="e.g. Apex Infra NCR">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label small fw-bold">Project Name *</label>
+          <input type="text" id="npProjName" class="form-control" required placeholder="e.g. Apex Heights">
+        </div>
+        <div class="col-md-4">
+          <label class="form-label small fw-bold">Category</label>
+          <select id="npCategory" class="form-select">
+            <option value="residential">Residential</option>
+            <option value="commercial">Commercial</option>
+            <option value="coming-soon">Coming Soon</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label small fw-bold">Locality</label>
+          <input type="text" id="npLocality" class="form-control" value="Raj Nagar Extension, Ghaziabad">
+        </div>
+        <div class="col-md-4">
+          <label class="form-label small fw-bold">UP-RERA / Status</label>
+          <input type="text" id="npRera" class="form-control" placeholder="Pending / UPRERA...">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label small fw-bold">Configurations</label>
+          <input type="text" id="npConfigs" class="form-control" placeholder="3 & 4 BHK · Details on request">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label small fw-bold">Banner Image Path / URL</label>
+          <input type="text" id="npImage" class="form-control" value="assets/atulyam-banner.png">
+        </div>
+        <div class="col-12">
+          <label class="form-label small fw-bold">Short Note</label>
+          <textarea id="npNote" class="form-control" rows="2" placeholder="Key highlights, towers, or launch notes..."></textarea>
+        </div>
+        <div class="col-12 d-flex justify-content-between align-items-center flex-wrap gap-2">
+          <small id="npStatus" class="text-muted">Shows immediately on this site &amp; tries live sync.</small>
+          <button type="submit" class="btn btn-primary fw-bold px-4">Add &amp; Show Live</button>
+        </div>
+      </div>
+    </form>
+  </div>
 </div>
 
 <!-- GKN_CP_DATA_START -->
@@ -920,26 +575,18 @@
     "shortName": "Meghna Infra",
     "initials": "MI",
     "accentColor": "#8B3A1E",
-    "logo": "assets/partners/meghna-infra.webp",
-    "mandateLabel": "Authorized Channel Partner",
     "reraNote": "UPRERAPRJ777307/11/2026",
-    "localities": ["Raj Nagar Extension"],
-    "summary": "Residential high-rise developer behind Atulyam Residency (Towers Tulip & Lotus) in Raj Nagar Extension.",
     "projects": [
       {
         "name": "Atulyam Residency (Tulip & Lotus)",
         "slug": "meghna-atulyam-residency",
         "url": "/societies/meghna-atulyam-residency/",
-        "hasStaticPage": true,
         "category": "residential",
-        "stage": "preview",
         "stageLabel": "New Launch",
-        "tagline": "Rare Beyond Compare",
         "locality": "Raj Nagar Extension, Ghaziabad",
         "configs": "3 BHK (1,800 sq.ft.) · 3 BHK+Study (2,050 sq.ft.) · 4 BHK+Dress (2,480 sq.ft.)",
         "rera": "UPRERAPRJ777307/11/2026",
         "note": "Luxury 3 & 4 BHK residences across Tulip & Lotus towers.",
-        "amenities": ["Modern Clubhouse", "Swimming Pool", "Gymnasium", "Mini Theatre"],
         "highlights": ["3 BHK & 4 BHK layouts", "Towers Tulip & Lotus", "UP-RERA listed"],
         "image": "assets/atulyam-banner.png",
         "shortTitle": "Atulyam Residency",
@@ -953,26 +600,18 @@
     "shortName": "Anthem Yash Kirti",
     "initials": "AY",
     "accentColor": "#1E3A5F",
-    "logo": "assets/partners/anthem.webp",
-    "mandateLabel": "Authorized Channel Partner",
     "reraNote": "UPRERAPRJ663959",
-    "localities": ["Raj Nagar Extension"],
-    "summary": "Low-density residential community in Raj Nagar Extension.",
     "projects": [
       {
         "name": "Kingdom Homes (Tower C)",
         "slug": "kingdom-homes",
         "url": "/societies/kingdom-homes/",
-        "hasStaticPage": false,
         "category": "residential",
-        "stage": "preview",
         "stageLabel": "Preview",
-        "tagline": "Live Life King Size",
         "locality": "Raj Nagar Extension, Ghaziabad",
         "configs": "2 BHK (1,020 sq.ft.) · 3 BHK (1,505–1,560 sq.ft.)",
         "rera": "UPRERAPRJ663959",
         "note": "GDA-approved low-density project.",
-        "amenities": ["Clubhouse", "Gymnasium", "Green Lawn"],
         "highlights": ["6 flats per floor", "70% open green space"],
         "image": "assets/kingdom-homes-banner.png",
         "shortTitle": "Kingdom Homes",
@@ -986,30 +625,48 @@
     "shortName": "Arcforce Infra",
     "initials": "AI",
     "accentColor": "#4A3768",
-    "logo": "assets/partners/arcforce.webp",
-    "mandateLabel": "Channel Partner",
     "reraNote": "Pending UP-RERA verification",
-    "localities": ["Ghaziabad / NCR"],
-    "summary": "Mixed-use commercial & studio development.",
     "projects": [
       {
         "name": "Entillia One (Chitect / Antillia Rigel)",
         "slug": "entillia-one",
         "url": "/commercial/entillia-one/",
-        "hasStaticPage": false,
         "category": "commercial",
-        "stage": "preview",
         "stageLabel": "Preview",
-        "tagline": "Corner Retail, Anchor & Studio Suites",
         "locality": "Commercial Corridor",
         "configs": "Retail Shops (262–1,107 sq.ft.) · Studio Suites (655 sq.ft.)",
         "rera": "Pending UP-RERA verification",
         "note": "Mixed-use corner-plot commercial hub.",
-        "amenities": ["Corner Road Frontage", "Dual Anchor Stores", "Escalator Atrium"],
         "highlights": ["LGF, UGF & 1st floor retail", "Studio suites on upper floors"],
         "image": "assets/entillia-one-banner.png",
         "shortTitle": "Entillia One",
         "waText": "Hello GharKhojoNa, please share details for Entillia One."
+      }
+    ]
+  },
+  {
+    "id": "gharkhojona-upcoming",
+    "name": "GharKhojoNa Mandate Desk",
+    "shortName": "Coming Soon",
+    "initials": "CS",
+    "accentColor": "#C8651B",
+    "reraNote": "RERA details on launch",
+    "projects": [
+      {
+        "name": "New Project — Coming Soon",
+        "slug": "coming-soon-project",
+        "url": "/luxe/",
+        "category": "coming-soon",
+        "stageLabel": "Coming Soon",
+        "locality": "Raj Nagar Extension & Ghaziabad NCR",
+        "configs": "Priority Pre-Launch EOI & Floor Plan Alerts",
+        "rera": "Pending launch filing",
+        "note": "Upcoming residential & Luxe mandate being onboarded. Join the priority list for early layout access.",
+        "highlights": ["Early-bird priority alerts", "Verified legal & RERA check on launch"],
+        "image": "assets/Rajnagar_extension.jpeg",
+        "shortTitle": "New Project (Coming Soon)",
+        "comingSoon": true,
+        "waText": "Hello GharKhojoNa, please add me to the priority list for your upcoming Coming Soon project in Ghaziabad."
       }
     ]
   }
@@ -1022,125 +679,352 @@
   const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGkht2SeK9sbfTAJBTNjsAup4G-Q2rlo-BS3NGd6wQ5fgHMvR/exec';
   const WA_NUMBER = '919625027172';
   const FALLBACK_IMG = 'assets/Rajnagar_extension.jpeg';
-  const CFG_KEY = 'gkn_banner_cfg_v1';
+  const CUSTOM_CP_KEY = 'gkn_cp_custom_v1';
 
-  let bannerCfg = { slider: true, popup: true, disabled: [] };
+  let basePartners = [];
+  try { basePartners = JSON.parse(document.getElementById('gkn-cp-data').textContent || '[]'); } catch (_) {}
+
+  let customPartners = [];
   try {
-    const saved = JSON.parse(localStorage.getItem(CFG_KEY) || 'null');
-    if (saved && typeof saved === 'object') {
-      bannerCfg = {
-        slider: saved.slider !== false,
-        popup: saved.popup !== false,
-        disabled: Array.isArray(saved.disabled) ? saved.disabled.map(String) : []
-      };
-    }
+    const saved = JSON.parse(localStorage.getItem(CUSTOM_CP_KEY) || '[]');
+    if (Array.isArray(saved)) customPartners = saved;
   } catch (_) {}
 
-  let partners = [];
-  try { partners = JSON.parse(document.getElementById('gkn-cp-data').textContent || '[]'); } catch (_) {}
+  let activeFilter = 'all';
+  let selectedDevId = '';
+  let searchTerm = '';
+  let indexMap = new Map();
 
-  const projectIndex = new Map();
-  const allTiles = [];
-  partners.forEach(d => {
-    (d.projects || []).forEach(p => {
-      const key = p.slug || p.name;
-      projectIndex.set(key, { d, p });
-      allTiles.push({ d, p, key });
-    });
-  });
+  function allPartners() {
+    return [...customPartners, ...basePartners];
+  }
 
   function esc(v) {
     return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
 
-  function renderMarqueeAndRibbon() {
-    const marquee = document.getElementById('cpBannerSlider');
+  function rebuildIndex() {
+    indexMap = new Map();
+    allPartners().forEach(d => {
+      (d.projects || []).forEach(p => {
+        indexMap.set(p.slug || p.name, { d, p });
+      });
+    });
+  }
+
+  function renderMarquee() {
     const track = document.getElementById('cpMarqueeTrack');
+    if (!track) return;
+    const items = [];
+    allPartners().forEach(d => {
+      (d.projects || []).forEach(p => items.push({ d, p, key: p.slug || p.name }));
+    });
+    const looped = items.length > 1 ? [...items, ...items] : items;
+    track.innerHTML = looped.map(item => {
+      const { d, p, key } = item;
+      if (p.comingSoon || p.category === 'coming-soon') {
+        return `
+          <div class="gkn-cp-tile gkn-cp-tile-coming" role="button" tabindex="0" data-cp-zoom="${esc(key)}">
+            <span class="gkn-cp-tile-badge">COMING SOON</span>
+            <div class="gkn-cp-tile-coming-title">${esc(p.name)}</div>
+            <div class="gkn-cp-tile-coming-sub">${esc(p.locality)} · Tap for EOI</div>
+          </div>`;
+      }
+      return `
+        <div class="gkn-cp-tile" role="button" tabindex="0" data-cp-zoom="${esc(key)}">
+          <img src="${esc(p.image || FALLBACK_IMG)}" alt="${esc(p.name)}" loading="eager" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+          <span class="gkn-cp-tile-badge">${esc(p.stageLabel || d.shortName)}</span>
+        </div>`;
+    }).join('');
+  }
+
+  function renderRibbonAndStrip() {
     const ribbon = document.getElementById('cpRibbonList');
-    const seeMoreBtn = document.getElementById('cpSeeMoreBtn');
-    if (!marquee || !track || !ribbon) return;
+    const strip = document.getElementById('cpDevStrip');
+    const partners = allPartners();
 
-    const disabledSet = new Set(bannerCfg.disabled || []);
-    const active = allTiles.filter(item => !disabledSet.has(item.key));
-    const show = bannerCfg.slider !== false && active.length > 0;
-    marquee.classList.toggle('is-hidden', !show);
-
-    if (show) {
-      const loopList = active.length > 1 ? [...active, ...active] : active;
-      track.innerHTML = loopList.map(item => `
-        <button type="button" class="gkn-cp-tile" onclick="openCpModal('${esc(item.key)}')" aria-label="View ${esc(item.p.name)}">
-          <img src="${esc(item.p.image || FALLBACK_IMG)}" alt="${esc(item.p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+    if (ribbon) {
+      const items = [];
+      partners.forEach(d => (d.projects || []).forEach(p => items.push({ d, p, key: p.slug || p.name })));
+      ribbon.innerHTML = items.map(item => `
+        <button type="button" class="gkn-cp-ribbon-item" data-cp-zoom="${esc(item.key)}">
+          <span class="gkn-cp-ribbon-dot" style="background:${esc(item.d.accentColor || '#c8651b')}"></span>
+          <span>${esc(item.p.shortTitle || item.p.name)}</span>
         </button>
       `).join('');
     }
 
-    ribbon.innerHTML = active.map(item => `
-      <button type="button" class="gkn-cp-ribbon-item" onclick="openCpModal('${esc(item.key)}')">
-        <span class="gkn-cp-ribbon-dot" style="background:${esc(item.d.accentColor || '#c8651b')}"></span>
-        <span>${esc(item.p.shortTitle || item.p.name)}</span>
-      </button>
-    `).join('');
-
-    if (seeMoreBtn) {
-      seeMoreBtn.onclick = () => {
-        const target = document.getElementById('luxe') || document.getElementById('listings');
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      };
+    if (strip) {
+      strip.innerHTML = partners.map(d => `
+        <button type="button" class="gkn-cp-strip-pill${selectedDevId === d.id ? ' is-selected' : ''}" onclick="selectDeveloper('${esc(d.id)}')">
+          <span class="gkn-cp-mini-mono" style="background:${esc(d.accentColor || '#c8651b')}">${esc(d.initials || 'CP')}</span>
+          <span>${esc(d.shortName || d.name)}</span>
+        </button>
+      `).join('');
     }
   }
 
-  window.applyBannerConfig = function () {
-    renderMarqueeAndRibbon();
+  function renderCards() {
+    const mount = document.getElementById('cpMount');
+    if (!mount) return;
+    const rows = [];
+    allPartners().forEach(d => {
+      if (selectedDevId && d.id !== selectedDevId) return;
+      (d.projects || []).forEach(p => {
+        if (activeFilter !== 'all' && p.category !== activeFilter) return;
+        const hay = `${d.name} ${p.name} ${p.locality} ${p.configs}`.toLowerCase();
+        if (searchTerm && !hay.includes(searchTerm.toLowerCase())) return;
+        rows.push({ d, p, key: p.slug || p.name });
+      });
+    });
+
+    if (!rows.length) {
+      mount.innerHTML = '<div class="text-center py-4 text-muted">No matching partner projects.</div>';
+      return;
+    }
+
+    mount.innerHTML = rows.map(({ d, p, key }) => {
+      const wa = encodeURIComponent(p.waText || `Hello GharKhojoNa, please share details for ${p.name} (${d.name}).`);
+      return `
+        <article class="gkn-cp-card" data-cp-zoom="${esc(key)}">
+          <div class="gkn-cp-card-media">
+            <img src="${esc(p.image || FALLBACK_IMG)}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+            <span class="gkn-cp-tile-badge">${esc(p.stageLabel || 'Partner')}</span>
+          </div>
+          <div class="gkn-cp-card-body">
+            <div class="gkn-cp-devtag">${esc(d.shortName || d.name)}</div>
+            <h3 class="gkn-cp-card-title">${esc(p.name)}</h3>
+            <div class="gkn-cp-card-meta">${esc(p.locality)} · ${esc(p.configs)}</div>
+            <div class="gkn-cp-card-actions">
+              <button type="button" class="gkn-cp-btn-det" data-cp-zoom="${esc(key)}">Details</button>
+              <a href="https://wa.me/${WA_NUMBER}?text=${wa}" target="_blank" rel="noopener" class="gkn-cp-btn-wa" onclick="event.stopPropagation()"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  function renderAllPartnersUI() {
+    rebuildIndex();
+    renderMarquee();
+    renderRibbonAndStrip();
+    renderCards();
+  }
+
+  window.selectDeveloper = function (id) {
+    selectedDevId = selectedDevId === id ? '' : id;
+    renderRibbonAndStrip();
+    renderCards();
   };
 
   window.openCpModal = function (key) {
-    const entry = projectIndex.get(key);
-    if (!entry) return;
+    const entry = indexMap.get(key);
+    const modal = document.getElementById('cpDetailModal');
+    if (!entry || !modal) return;
     const { d, p } = entry;
-    alert(`${p.name} (${d.name})\n${p.configs}\nUP-RERA: ${p.rera || d.reraNote}`);
+    document.getElementById('cpModalImg').src = p.image || FALLBACK_IMG;
+    document.getElementById('cpModalDev').textContent = d.name;
+    document.getElementById('cpModalTitle').textContent = p.name;
+    document.getElementById('cpModalNote').textContent = p.note || '';
+    document.getElementById('cpModalConfigs').textContent = p.configs ? `Configurations: ${p.configs}` : '';
+    document.getElementById('cpModalHighlights').innerHTML = (p.highlights || []).map(h => `<li>${esc(h)}</li>`).join('');
+    document.getElementById('cpModalRera').textContent = `UP-RERA / Status: ${p.rera || d.reraNote || 'Verify on up-rera.in'}`;
+    document.getElementById('cpModalWa').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(p.waText || `Hello GharKhojoNa, details for ${p.name}`)}`;
+    document.getElementById('cpModalPage').href = p.url || '/luxe/';
+    requestAnimationFrame(() => modal.classList.add('is-open'));
+    document.body.style.overflow = 'hidden';
   };
 
-  fetch(SHEET_URL + '?action=getSettings', { cache: 'no-store' })
-    .then(r => r.json())
-    .then(data => {
-      if (data && data.ok && data.settings) {
-        bannerCfg = {
-          slider: data.settings.slider !== false,
-          popup: data.settings.popup !== false,
-          disabled: Array.isArray(data.settings.disabled) ? data.settings.disabled.map(String) : []
-        };
-        try { localStorage.setItem(CFG_KEY, JSON.stringify(bannerCfg)); } catch (_) {}
-        renderMarqueeAndRibbon();
-      }
-    })
-    .catch(() => {});
+  window.closeCpModal = function () {
+    const modal = document.getElementById('cpDetailModal');
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+  };
 
+  window.openAdminModal = function () {
+    const m = document.getElementById('adminPartnerModal');
+    if (m) { m.classList.add('is-open'); document.body.style.overflow = 'hidden'; }
+  };
+
+  window.closeAdminModal = function () {
+    const m = document.getElementById('adminPartnerModal');
+    if (m) { m.classList.remove('is-open'); document.body.style.overflow = ''; }
+  };
+
+  window.handleAddPartnerSubmit = async function (e) {
+    e.preventDefault();
+    const devName = document.getElementById('npDevName').value.trim();
+    const projName = document.getElementById('npProjName').value.trim();
+    const category = document.getElementById('npCategory').value;
+    const locality = document.getElementById('npLocality').value.trim() || 'Ghaziabad';
+    const rera = document.getElementById('npRera').value.trim() || 'Pending confirmation';
+    const configs = document.getElementById('npConfigs').value.trim() || 'Details on request';
+    const image = document.getElementById('npImage').value.trim() || FALLBACK_IMG;
+    const note = document.getElementById('npNote').value.trim() || 'New developer mandate added via Admin.';
+
+    const slug = (devName + '-' + projName).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + Date.now().toString().slice(-4);
+    const initials = devName.split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || 'CP';
+
+    const partnerObj = {
+      id: 'custom-' + Date.now(),
+      name: devName,
+      shortName: devName,
+      initials,
+      accentColor: '#c8651b',
+      reraNote: rera,
+      projects: [{
+        name: projName,
+        slug,
+        url: '/luxe/',
+        category,
+        stageLabel: category === 'coming-soon' ? 'Coming Soon' : 'New Launch',
+        locality,
+        configs,
+        rera,
+        note,
+        highlights: [configs, locality],
+        image,
+        shortTitle: projName,
+        comingSoon: category === 'coming-soon',
+        waText: `Hello GharKhojoNa, please share details for ${projName} by ${devName}.`
+      }]
+    };
+
+    customPartners.unshift(partnerObj);
+    try { localStorage.setItem(CUSTOM_CP_KEY, JSON.stringify(customPartners)); } catch (_) {}
+    renderAllPartnersUI();
+    document.getElementById('addPartnerForm').reset();
+    closeAdminModal();
+
+    // Best-effort live sync to Google Apps Script if supported
+    try {
+      await fetch(SHEET_URL, {
+        method: 'POST',
+        body: JSON.stringify({ action: 'savePartner', partner: partnerObj })
+      });
+    } catch (_) {}
+  };
+
+  document.addEventListener('click', function (e) {
+    const target = e.target.closest('[data-cp-zoom]');
+    if (!target) return;
+    const key = target.getAttribute('data-cp-zoom');
+    if (!indexMap.has(key)) return;
+    e.preventDefault();
+    target.classList.add('is-zooming');
+    setTimeout(() => {
+      target.classList.remove('is-zooming');
+      window.openCpModal(key);
+    }, 150);
+  });
+
+  document.querySelectorAll('[data-cp-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.cpFilter;
+      document.querySelectorAll('[data-cp-filter]').forEach(b => b.classList.toggle('is-active', b === btn));
+      renderCards();
+    });
+  });
+
+  const searchEl = document.getElementById('cpSearchInput');
+  if (searchEl) {
+    searchEl.addEventListener('input', () => {
+      searchTerm = searchEl.value.trim();
+      renderCards();
+    });
+  }
+
+  const seeMoreBtn = document.getElementById('cpSeeMoreBtn');
+  if (seeMoreBtn) {
+    seeMoreBtn.addEventListener('click', () => {
+      const luxe = document.getElementById('luxe');
+      if (luxe) luxe.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  window.updateBudget = function (val) {
+    const lakh = Math.round(10 + (parseInt(val, 10) / 100) * 490);
+    document.getElementById('budgetDisplay').textContent = lakh >= 100 ? ('₹' + (lakh / 100).toFixed(2).replace(/\.?0+$/, '') + ' Cr') : ('₹' + lakh + ' Lakh');
+  };
+  window.scrollToListings = function () {
+    document.getElementById('listings')?.scrollIntoView({ behavior: 'smooth' });
+  };
   window.runGkCalc = function () {
     const priceL = parseFloat(document.getElementById('calcPrice')?.value || 65);
     const loanPct = parseFloat(document.getElementById('calcLoanPct')?.value || 80);
-    const years = parseInt(document.getElementById('calcTenure')?.value || 20, 10);
-    const rate = parseFloat(document.getElementById('calcRate')?.value || 8.5);
     const buyer = document.getElementById('calcBuyer')?.value || 'male';
     const priceRs = priceL * 100000;
     document.getElementById('calcPriceLbl').textContent = '₹' + priceL + ' Lakh';
     const principal = priceRs * (loanPct / 100);
     let emi = 0;
     if (principal > 0) {
-      const r = (rate / 12) / 100;
-      const n = years * 12;
+      const r = (8.5 / 12) / 100, n = 240;
       emi = Math.round((principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1));
     }
     let stamp = priceRs * 0.07;
     if (buyer === 'female') stamp -= Math.min(priceRs, 1000000) * 0.01;
     const reg = priceRs * 0.01;
-    const fmtL = v => '₹' + (v / 100000).toFixed(2) + ' Lakh';
-    document.getElementById('outEmi').textContent = emi > 0 ? ('₹' + emi.toLocaleString('en-IN') + '/mo') : '₹0 (No Loan)';
-    document.getElementById('outStamp').textContent = fmtL(stamp);
-    document.getElementById('outReg').textContent = fmtL(reg);
-    document.getElementById('outTotalGov').textContent = fmtL(stamp + reg);
+    document.getElementById('outEmi').textContent = emi ? ('₹' + emi.toLocaleString('en-IN') + '/mo') : '₹0 (No Loan)';
+    document.getElementById('outStamp').textContent = '₹' + (stamp / 100000).toFixed(2) + ' Lakh';
+    document.getElementById('outTotalGov').textContent = '₹' + ((stamp + reg) / 100000).toFixed(2) + ' Lakh';
   };
+
+  async function hydrateLiveListings() {
+    const resGrid = document.getElementById('resGrid');
+    const commGrid = document.getElementById('commGrid');
+    const luxeGrid = document.getElementById('luxeGrid');
+    const fallbackCard = (title, price, loc, badge, isLuxe) => `
+      <div class="col-6 col-lg-4">
+        <div class="prop-card${isLuxe ? ' prop-card-luxe' : ''}">
+          <div class="prop-img-wrap"><img src="${FALLBACK_IMG}" alt="${esc(title)}" loading="lazy"></div>
+          <div class="prop-body">
+            <div class="prop-price">${esc(price)}</div>
+            <div class="prop-title">${esc(title)}</div>
+            <div class="prop-location">${esc(loc)}</div>
+          </div>
+          <a class="prop-wa" href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Hello GharKhojoNa, I want details for ' + title)}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>`;
+
+    try {
+      const r = await fetch(SHEET_URL + '?action=get', { cache: 'no-store' });
+      const items = await r.json();
+      if (Array.isArray(items) && items.length) {
+        const active = items.filter(p => (p.status || 'active') === 'active');
+        const res = active.filter(p => p.type === 'residential');
+        const comm = active.filter(p => p.type === 'commercial');
+        const luxe = active.filter(p => p.type === 'luxe' || p.badge === 'luxe');
+        if (resGrid) resGrid.innerHTML = res.slice(0, 6).map(p => fallbackCard(p.title, p.price, p.loc || 'Ghaziabad', p.badge, false)).join('');
+        if (commGrid) commGrid.innerHTML = comm.slice(0, 6).map(p => fallbackCard(p.title, p.price, p.loc || 'Ghaziabad', p.badge, false)).join('');
+        if (luxeGrid) luxeGrid.innerHTML = luxe.length
+          ? luxe.map(p => fallbackCard(p.title, p.price, p.loc || 'Ghaziabad', p.badge, true)).join('')
+          : fallbackCard('4 BHK Stilt Luxury Builder Floor', 'On Request', 'Raj Nagar Extension & Indirapuram', 'luxe', true);
+        return;
+      }
+    } catch (_) {}
+
+    if (resGrid) resGrid.innerHTML = fallbackCard('3 BHK Verified Flat – KW Srishti', '₹78 Lakh', 'Raj Nagar Extension', 'buy', false);
+    if (commGrid) commGrid.innerHTML = fallbackCard('High Street Retail Unit – KW Delhi 6', '₹65 Lakh', 'Raj Nagar Extension', 'comm', false);
+    if (luxeGrid) luxeGrid.innerHTML = fallbackCard('Independent Villa & Luxury Floor', 'On Request', 'Raj Nagar Extension & Indirapuram', 'luxe', true);
+  }
+
+  const leadForm = document.getElementById('lead-form');
+  if (leadForm) {
+    leadForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      btn.disabled = true;
+      try {
+        const res = await fetch(leadForm.action, { method: 'POST', body: new FormData(leadForm), headers: { Accept: 'application/json' } });
+        if (res.ok) { leadForm.style.display = 'none'; document.getElementById('form-success').style.display = 'block'; }
+      } finally { btn.disabled = false; }
+    });
+  }
+
+  renderAllPartnersUI();
   runGkCalc();
-  renderMarqueeAndRibbon();
+  hydrateLiveListings();
 })();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

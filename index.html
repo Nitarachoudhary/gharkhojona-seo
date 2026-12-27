@@ -54,7 +54,7 @@
     "url": "https://www.gharkhojona.com",
     "logo": "https://www.gharkhojona.com/assets/Rajnagar_extension.jpeg",
     "image": "https://www.gharkhojona.com/assets/Rajnagar_extension.jpeg",
-    "description": "Ghaziabad's most trusted hyper-local real estate platform for buying, selling and renting verified residential flats, luxury villas &amp; builder floors, and commercial spaces in Rajnagar Extension and Ghaziabad, Delhi NCR.",
+    "description": "Ghaziabad's most trusted hyper-local real estate platform for buying, selling and renting verified residential flats, luxury villas & builder floors, and commercial spaces in Rajnagar Extension and Ghaziabad, Delhi NCR.",
     "telephone": "+919625027172",
     "email": "care@gharkhojona.com",
     "address": {
@@ -95,340 +95,524 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
   <style>
     :root{
-      --cta-tint:.38; --footer-tint-top:.40; --footer-tint-bottom:.62;--primary:#c8651b;--primary-dark:#a04e10;--accent:#f5c842;--gold:#c9a44c;--luxe-gold:#c9a44c;--luxe-gold-light:#e3c777;--luxe-gold-deep:#9a7728;--dark:#181410;--surface:#faf8f5;--card-bg:#fff;--text-muted:#7a6f65;--border:#e8e0d6;}
+      --cta-tint:.38; --footer-tint-top:.40; --footer-tint-bottom:.62;--primary:#c8651b;--primary-dark:#a04e10;--accent:#f5c842;--gold:#f5c842;--dark:#181410;--surface:#faf8f5;--card-bg:#fff;--text-muted:#7a6f65;--border:#e8e0d6;}
     *{box-sizing:border-box;margin:0;padding:0;}
-    html{scroll-behavior:smooth;max-width:100%;overflow-x:clip;}
-    body{font-family:'DM Sans',sans-serif;background:var(--surface);color:var(--dark);padding-bottom:68px;max-width:100%;overflow-x:clip;}
+    html{scroll-behavior:smooth;max-width:100%;overflow-x:clip;touch-action:pan-y;}
+    body{font-family:'DM Sans',sans-serif;background:var(--surface);color:var(--dark);padding-bottom:64px;max-width:100%;overflow-x:clip;touch-action:pan-y;}
+    section,.container,.row{max-width:100%;}
     .navbar{background:#fff;border-bottom:1px solid var(--border);padding:12px 0;}
     .logo-main{font-family:'Playfair Display',serif;font-size:1.55rem;color:var(--primary);}
     .logo-sub{font-size:0.72rem;color:var(--text-muted);display:block;letter-spacing:.15em;text-transform:uppercase;margin-top:-3px;}
     .nav-link{color:var(--dark)!important;font-weight:500;font-size:.9rem;padding:6px 12px!important;}
     .nav-link:hover{color:var(--primary)!important;}
-    .nav-link-luxe{background:#11100d!important;color:var(--luxe-gold-light)!important;border:1px solid rgba(201,164,76,.5);border-radius:20px;padding:6px 14px!important;font-weight:700!important;margin:0 4px;}
-    .nav-link-cp{background:rgba(200,101,27,.10)!important;color:var(--primary)!important;border:1px solid rgba(200,101,27,.32);border-radius:20px;padding:6px 13px!important;font-weight:700!important;margin:0 3px;white-space:nowrap;}
-    .btn-post{background:var(--primary);color:#fff!important;border-radius:6px;padding:8px 18px!important;font-weight:600;}
-    .hero{min-height:86vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:40px 0;}
+    .nav-link-luxe{background:#12100d!important;color:var(--accent)!important;border:1px solid rgba(245,200,66,.55);border-radius:20px;padding:6px 14px!important;font-weight:700!important;margin:0 4px;}
+    .nav-link-luxe:hover{background:#000!important;color:#ffd659!important;}
+    .btn-post{background:var(--primary);color:#fff!important;border-radius:6px;padding:8px 18px!important;font-weight:600;animation:gknPulseO 2.4s infinite;}
+    .btn-post:hover{background:var(--primary-dark);}
+    .hero{min-height:90vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:stretch;position:relative;overflow:hidden;padding:40px 0;}
+    .hero-top{display:contents;}
     .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;}
     .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.55));z-index:1;}
     .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:90px;background:linear-gradient(to bottom,transparent,var(--surface));z-index:1;}
-    .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.12;color:#fff;}
+    @media (prefers-reduced-motion:reduce){.hero-video{display:none;}.btn-cta-post,.btn-cta-expert,.btn-post{animation:none;}}
+    .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.12;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.4);}
     .hero-title span{color:var(--accent);}
     .hero-sub{color:rgba(255,255,255,.82);font-size:1rem;max-width:520px;margin-top:12px;}
-    .search-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.18);margin-top:32px;}
+    .search-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.18);margin-top:36px;}
     .search-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
-    .search-tabs .stab{background:var(--surface);border:1.5px solid var(--border);border-radius:8px;color:var(--dark);font-weight:600;font-size:.84rem;padding:7px 14px;cursor:pointer;}
+    .search-tabs .stab{background:var(--surface);border:1.5px solid var(--border);border-radius:8px;color:var(--dark);font-weight:600;font-size:.84rem;padding:7px 14px;cursor:pointer;transition:all .2s;}
     .search-tabs .stab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+    .search-tabs .stab.stab-luxe{background:#12100d;color:var(--accent);border-color:rgba(245,200,66,.6);}
+    .search-tabs .stab.stab-luxe.active,.search-tabs .stab.stab-luxe:hover{background:var(--accent);color:#12100d;border-color:var(--accent);}
     .search-input{border:1px solid var(--border);border-radius:8px;padding:10px 13px;font-size:.9rem;width:100%;}
+    .search-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.12);outline:none;}
+    select.search-input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M0 0l6 8 6-8z' fill='%237a6f65'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px;}
     .btn-search{background:var(--primary);color:#fff;border:none;border-radius:8px;padding:10px 22px;font-weight:600;font-size:.92rem;width:100%;}
+    .btn-search:hover{background:var(--primary-dark);}
     .budget-row{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px;}
+    .budget-label{font-size:.78rem;font-weight:600;color:var(--text-muted);margin-bottom:6px;}
     .budget-val{font-weight:700;color:var(--primary);font-size:.9rem;}
+    input[type=range]{-webkit-appearance:none;width:100%;height:4px;border-radius:4px;background:var(--border);outline:none;}
+    input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--primary);cursor:pointer;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.2);}
     .stats-bar{background:var(--primary);padding:20px 0;}
     .stat-item{text-align:center;color:#fff;}
     .stat-num{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;}
-    .stat-label{font-size:.78rem;opacity:.85;letter-spacing:.08em;text-transform:uppercase;}
+    .stat-label{font-size:.78rem;opacity:.85;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;}
     .section-eyebrow{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--primary);font-weight:600;}
     .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,4vw,2.5rem);color:var(--dark);line-height:1.2;}
     .section-divider{width:48px;height:3px;background:var(--primary);border-radius:2px;margin:12px 0 0;}
-    .filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;}
-    .fbtn{border-radius:20px!important;font-size:.82rem;font-weight:600;padding:6px 16px;border:1.5px solid var(--border);background:#fff;color:var(--dark);cursor:pointer;}
+    .filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;}
+    .fbtn{border-radius:20px!important;font-size:.82rem;font-weight:600;padding:6px 16px;border:1.5px solid var(--border);background:#fff;color:var(--dark);cursor:pointer;transition:all .2s;white-space:nowrap;}
     .fbtn.active,.fbtn:hover{background:var(--primary);border-color:var(--primary);color:#fff;}
+    .fbtn.f-residential{border-color:#2a8a4a;}
+    .fbtn.f-residential.active,.fbtn.f-residential:hover{background:#2a8a4a;border-color:#2a8a4a;color:#fff;}
+    .fbtn.f-commercial{border-color:#6b4fa0;}
+    .fbtn.f-commercial.active,.fbtn.f-commercial:hover{background:#6b4fa0;border-color:#6b4fa0;color:#fff;}
+    .fbtn.f-luxe{background:#181510;border-color:rgba(245,200,66,.45);color:rgba(255,255,255,.85);}
+    .fbtn.f-luxe.active,.fbtn.f-luxe:hover{background:var(--accent);border-color:var(--accent);color:#0e0c09;}
 
-    /* Luxe Section */
-    .luxe-section{background:radial-gradient(circle at 85% 15%,rgba(201,164,76,.14),transparent 45%),linear-gradient(160deg,#0a0c12 0%,#131214 55%,#0b0a09 100%);color:#fff;border-top:1px solid rgba(201,164,76,.35);border-bottom:1px solid rgba(201,164,76,.35);}
-    .luxe-section .section-eyebrow{color:var(--luxe-gold-light);}
-    .luxe-section .section-title{color:#fff;}
-    .btn-luxe-explore{background:linear-gradient(135deg,var(--luxe-gold-light) 0%,var(--luxe-gold) 100%);color:#0c0a08!important;font-weight:700;border-radius:999px;padding:10px 24px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;}
-
-    /* Property Cards + 4-up Desktop Density + Badges + Descriptions */
-    .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);border:1px solid var(--border);height:100%;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;}
-    .prop-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.12);}
-    .prop-card-luxe{background:#131210;border:1px solid rgba(201,164,76,.35);color:#fff;}
-    .prop-card-luxe .prop-price{color:var(--luxe-gold-light);}
-    .prop-card-luxe .prop-title{color:#fff;}
-    .prop-card-luxe .prop-location,.prop-card-luxe .prop-desc{color:rgba(255,255,255,.76);}
-    .prop-img-wrap{position:relative;overflow:hidden;height:195px;background:#181410;}
-    .prop-img-wrap img{width:100%;height:100%;object-fit:cover;display:block;}
-    .prop-badge{position:absolute;top:10px;left:10px;padding:4px 11px;border-radius:20px;font-size:.72rem;font-weight:700;z-index:2;}
-    .prop-cat-tag{position:absolute;bottom:10px;left:10px;padding:3px 10px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(24,20,16,.84);color:#fff;z-index:2;}
-    .badge-buy{background:#2a8a4a;color:#fff;}
-    .badge-rent{background:#1d6fa4;color:#fff;}
-    .badge-new,.badge-sell{background:var(--primary);color:#fff;}
-    .badge-comm{background:#6b4fa0;color:#fff;}
-    .badge-luxe{background:#0c0a08;color:#e3c777;border:1px solid rgba(201,164,76,.6);}
-    .prop-body{padding:14px 15px 10px;flex:1 1 auto;display:flex;flex-direction:column;}
-    .prop-price{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--primary);font-weight:700;}
-    .prop-title{font-size:.95rem;font-weight:700;margin-top:4px;line-height:1.35;}
-    .prop-location{font-size:.8rem;color:var(--text-muted);margin-top:4px;display:flex;align-items:center;gap:5px;}
-    .prop-desc{font-size:.82rem;color:var(--text-muted);margin-top:7px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
-    .prop-footer{display:flex;align-items:center;gap:10px;padding:9px 15px;border-top:1px solid var(--border);background:#fdfaf7;font-size:.76rem;color:var(--text-muted);flex-wrap:wrap;margin-top:auto;}
-    .prop-card-luxe .prop-footer{background:#0c0b09;border-top-color:rgba(201,164,76,.22);color:rgba(255,255,255,.82);}
-    .prop-share{margin-left:auto;display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;border:1px solid var(--border);background:#fff;color:var(--primary);font-size:.7rem;font-weight:700;cursor:pointer;}
-    .prop-share:hover{background:var(--primary);color:#fff;border-color:var(--primary);}
-    .prop-wa{display:flex;align-items:center;justify-content:center;gap:8px;margin:0 14px 14px;padding:10px;background:#25D366;color:#fff!important;font-weight:700;border-radius:10px;text-decoration:none!important;}
-    @media (min-width:1200px){
-      #resGrid .prop-img-wrap,#commGrid .prop-img-wrap,#luxeGrid .prop-img-wrap{height:175px;}
-      #resGrid .prop-body,#commGrid .prop-body,#luxeGrid .prop-body{padding:13px 14px 10px;}
-      #resGrid .prop-price,#commGrid .prop-price,#luxeGrid .prop-price{font-size:1.15rem;}
-    }
+    /* Smooth Infinite Channel Partner Marquee */
+    .partner-marquee-wrap{position:relative;overflow:hidden;border-radius:16px;background:#fff;border:1px solid var(--border);padding:18px 16px;margin-bottom:28px;box-shadow:0 6px 24px rgba(0,0,0,.04);}
+    .partner-marquee-track{display:flex;align-items:stretch;gap:16px;width:max-content;will-change:transform;animation:gknMarquee var(--marquee-duration,30s) linear infinite;}
+    .partner-marquee-wrap:hover .partner-marquee-track,
+    .partner-marquee-wrap:focus-within .partner-marquee-track{animation-play-state:paused;}
+    @keyframes gknMarquee{0%{transform:translate3d(0,0,0);}100%{transform:translate3d(calc(-50% - 8px),0,0);}}
+    .partner-tile{flex:0 0 300px;width:300px;min-width:300px;background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;}
+    .partner-tile:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.1);}
+    .partner-tile img{width:100%;height:155px;object-fit:cover;display:block;background:#efe9e1;}
+    .partner-tile-body{padding:12px 14px;}
+    .partner-tile-name{font-weight:700;font-size:.95rem;color:var(--dark);}
+    .partner-tile-sub{font-size:.78rem;color:var(--text-muted);margin-top:2px;}
     @media (max-width:767.98px){
-      #resGrid,#commGrid,#luxeGrid{--bs-gutter-x:.65rem;--bs-gutter-y:.65rem;}
-      .prop-img-wrap{height:132px;}
-      .prop-badge{top:7px;left:7px;padding:2px 8px;font-size:.62rem;}
-      .prop-cat-tag{display:none;}
-      .prop-body{padding:10px 10px 8px;}
-      .prop-price{font-size:1rem;}
-      .prop-title{font-size:.82rem;}
-      .prop-location{font-size:.7rem;}
-      .prop-desc{font-size:.72rem;-webkit-line-clamp:2;margin-top:5px;}
-      .prop-footer{padding:7px 10px;gap:6px;font-size:.68rem;}
-      .prop-wa{margin:0 10px 10px;padding:8px;font-size:.76rem;}
+      .partner-tile{flex:0 0 250px;width:250px;min-width:250px;}
+      .partner-tile img{height:132px;}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .partner-marquee-track{animation:none;flex-wrap:wrap;width:100%;}
+      .partner-tile[data-dup="1"]{display:none;}
     }
 
-    .calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;}
+    /* Black & Gold Luxe Section */
+    .luxe-section{background:radial-gradient(circle at 85% 15%,rgba(245,200,66,.13),transparent 42%),linear-gradient(160deg,#0c0a08 0%,#17140f 55%,#0c0a08 100%);color:#fff;border-top:2px solid rgba(245,200,66,.45);border-bottom:2px solid rgba(245,200,66,.45);}
+    .luxe-section .section-eyebrow{color:var(--accent);}
+    .luxe-section .section-title{color:#fff;}
+    .luxe-section .section-divider{background:var(--accent);}
+    .btn-luxe-explore{background:linear-gradient(135deg,#f5c842,#d4af37);color:#0e0c09!important;font-weight:800;border-radius:30px;padding:10px 26px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 26px rgba(245,200,66,.22);transition:transform .2s;}
+    .btn-luxe-explore:hover{transform:translateY(-2px);}
+
+    /* Cards (4-per-row desktop) */
+    .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);transition:transform .28s,box-shadow .28s;border:1px solid var(--border);height:100%;display:flex;flex-direction:column;}
+    .prop-card:hover{transform:translateY(-6px);box-shadow:0 14px 40px rgba(0,0,0,.13);}
+    .prop-card-luxe{background:#15120e;border:1px solid rgba(245,200,66,.35);color:#fff;}
+    .prop-card-luxe .prop-price{color:var(--accent);}
+    .prop-card-luxe .prop-title{color:#fff;}
+    .prop-card-luxe .prop-location,.prop-card-luxe .prop-desc{color:rgba(255,255,255,.72);}
+    .prop-card-luxe .prop-location i,.prop-card-luxe .prop-footer i{color:var(--accent);}
+    .prop-card-luxe .prop-footer{background:#0e0c09;border-top-color:rgba(245,200,66,.2);color:rgba(255,255,255,.78);}
+    .prop-img-wrap{position:relative;overflow:hidden;height:200px;}
+    .prop-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+    .prop-card:hover .prop-img-wrap img{transform:scale(1.06);}
+    .prop-badge{position:absolute;top:10px;left:10px;padding:4px 11px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.04em;}
+    .prop-cat-tag{position:absolute;bottom:10px;left:10px;padding:3px 10px;border-radius:6px;font-size:.7rem;font-weight:700;letter-spacing:.05em;backdrop-filter:blur(6px);}
+    .badge-rent{background:#1d6fa4;color:#fff;}
+    .badge-buy{background:#2a8a4a;color:#fff;}
+    .badge-sell{background:var(--primary);color:#fff;}
+    .badge-new{background:var(--accent);color:var(--dark);}
+    .badge-comm{background:#6b4fa0;color:#fff;}
+    .badge-luxe{background:#0c0a08;color:#f5c842;border:1px solid rgba(245,200,66,.65);}
+    .cat-residential{background:rgba(42,138,74,.85);color:#fff;}
+    .cat-commercial{background:rgba(107,79,160,.85);color:#fff;}
+    .cat-luxe{background:rgba(12,10,8,.9);color:#f5c842;border:1px solid rgba(245,200,66,.5);}
+    .prop-body{padding:14px 14px 10px;flex:1 1 auto;display:flex;flex-direction:column;}
+    .prop-price{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--primary);font-weight:700;}
+    .prop-title{font-size:.92rem;font-weight:600;color:var(--dark);margin-top:4px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em;}
+    .prop-location{font-size:.78rem;color:var(--text-muted);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .prop-location i{color:var(--primary);}
+    .prop-desc{font-size:.78rem;color:var(--text-muted);margin-top:6px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em;}
+    .prop-footer{display:flex;gap:10px;padding:9px 14px;border-top:1px solid var(--border);background:#fdfaf7;font-size:.76rem;color:var(--text-muted);flex-wrap:wrap;margin-top:auto;flex-shrink:0;align-items:center;}
+    .prop-footer span{display:flex;align-items:center;gap:4px;}
+    .prop-footer i{color:var(--primary);}
+    .prop-share{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:26px;padding:0 9px;border-radius:20px;border:1.5px solid var(--border);background:#fff;color:var(--primary);cursor:pointer;flex-shrink:0;font-size:.7rem;font-weight:600;}
+    .prop-share:hover{background:var(--primary);color:#fff;border-color:var(--primary);}
+    .wa-short{display:none;}
+    .prop-wa{display:flex;align-items:center;justify-content:center;gap:6px;margin:2px 12px 12px;padding:8px 10px;background:rgba(37,211,102,.09);border:1px solid rgba(37,211,102,.42);color:#146c35!important;font-weight:600;font-size:.78rem;text-decoration:none!important;border-radius:9px;white-space:nowrap;transition:background .2s,color .2s,border-color .2s;}
+    .prop-wa:hover{background:#25D366;border-color:#25D366;color:#fff!important;}
+    .prop-wa i{font-size:.9rem;}
+    .prop-card-luxe .prop-wa{background:linear-gradient(135deg,#f5c842,#d4af37);border:none;color:#0e0c09!important;font-weight:600;}
+    .prop-card-luxe .prop-wa:hover{filter:brightness(1.05);color:#0e0c09!important;}
+
+    /* Full-banner Channel Partner Detail Modal (#cpDetailModal) */
+    #cpDetailModal{display:none;position:fixed;inset:0;background:rgba(8,10,16,.84);z-index:100500;align-items:center;justify-content:center;padding:16px;overflow-y:auto;}
+    #cpDetailModal.is-open{display:flex;}
+    #cpDetailModal .gkn-cp-modal-card{position:relative;width:100%;max-width:820px;max-height:90vh;overflow-y:auto;background:#14120f;color:#fff;border:1.5px solid rgba(245,200,66,.45);border-radius:16px;margin:auto;box-shadow:0 28px 80px rgba(0,0,0,.6);}
+    #cpDetailModal .gkn-cp-modal-card > div:first-child{position:relative;height:auto;max-height:62vh;background:#0b111d;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+    #cpModalImg{width:100%;height:auto;max-height:62vh;object-fit:contain;display:block;}
+
+    /* Admin toggle switch */
+    .gk-switch{position:relative;display:inline-block;width:44px;height:24px;}
+    .gk-switch input{opacity:0;width:0;height:0;}
+    .gk-slider{position:absolute;cursor:pointer;inset:0;background:#ccc;border-radius:24px;transition:.25s;}
+    .gk-slider:before{position:absolute;content:"";height:18px;width:18px;left:3px;bottom:3px;background:#fff;border-radius:50%;transition:.25s;}
+    .gk-switch input:checked + .gk-slider{background:#2a8a4a;}
+    .gk-switch input:checked + .gk-slider:before{transform:translateX(20px);}
+
+    .why-card{background:var(--card-bg);border-radius:14px;padding:28px 22px;border:1px solid var(--border);text-align:center;height:100%;transition:box-shadow .25s;}
+    .why-card:hover{box-shadow:0 8px 30px rgba(200,101,27,.1);}
+    .why-icon{width:56px;height:56px;border-radius:14px;background:rgba(200,101,27,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;}
+    .why-icon i{font-size:1.5rem;color:var(--primary);}
+    .why-title{font-weight:700;font-size:.97rem;margin-bottom:8px;}
+    .why-desc{font-size:.85rem;color:var(--text-muted);line-height:1.6;}
+    .area-feature{background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.07);}
+    .area-feature img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;}
+    .area-flag{display:inline-block;background:var(--primary);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
+    .area-actions{display:flex;gap:10px;flex-wrap:wrap;}
+    .area-actions a{flex:1 1 170px;max-width:240px;height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 18px;border-radius:10px;font-weight:700;font-size:.92rem;text-decoration:none!important;}
+    .area-actions .aa-view{background:var(--primary);color:#fff!important;}
+    .area-actions .aa-wa{background:#25D366;color:#fff!important;}
+    .area-mini{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px 16px;text-align:center;height:100%;}
+    .area-mini i.pin{font-size:1.5rem;color:var(--primary);}
+    .area-mini .nm{font-weight:700;color:var(--dark);margin:6px 0 4px;}
+    .area-mini a{display:block;margin-top:8px;font-size:.78rem;font-weight:700;color:#1a9d4a;text-decoration:none;}
+    .testi-card{background:var(--card-bg);border-radius:14px;padding:26px 22px;border:1px solid var(--border);height:100%;}
+    .testi-stars{color:var(--accent);font-size:.9rem;}
+    .testi-text{font-size:.88rem;color:var(--text-muted);line-height:1.65;font-style:italic;margin:10px 0 14px;}
+    .testi-name{font-weight:700;font-size:.88rem;}
+    .testi-role{font-size:.76rem;color:var(--text-muted);}
+    .testi-initials{width:44px;height:44px;border-radius:50%;background:rgba(200,101,27,.14);color:var(--primary);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;flex-shrink:0;}
+    .calc-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px;box-shadow:0 6px 26px rgba(0,0,0,.05);}
     .calc-out{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;}
-    .contact-section{background:var(--dark);padding:64px 0;color:#fff;}
+    .contact-section{background:var(--dark);padding:70px 0;}
+    .contact-section .section-eyebrow{color:var(--accent);}
     .contact-section .section-title{color:#fff;}
-    .contact-form .form-control{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#fff;border-radius:8px;padding:11px 13px;}
-    footer{padding:36px 0 24px;background:#12100d;color:#fff;}
-    footer a{color:rgba(255,255,255,.8);text-decoration:none;}
-    .sticky-bottom-cta{position:fixed;bottom:0;left:0;right:0;z-index:9998;background:#fff;border-top:3px solid var(--primary);padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:8px;}
-    .sbc-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;border-radius:6px;padding:10px 16px;font-weight:700;font-size:.85rem;text-decoration:none;}
+    .contact-section .section-divider{background:var(--accent);}
+    .contact-form .form-control,.contact-form .form-select{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#fff;border-radius:8px;padding:11px 13px;font-size:.88rem;}
+    .contact-form .form-control::placeholder{color:rgba(255,255,255,.4);}
+    .contact-form .form-control:focus,.contact-form .form-select:focus{background:rgba(255,255,255,.1);border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.25);color:#fff;outline:none;}
+    .contact-form .form-select option{background:#2a2218;color:#fff;}
+    .contact-info-item{display:flex;align-items:flex-start;gap:13px;margin-bottom:20px;}
+    .contact-icon{width:42px;height:42px;border-radius:10px;background:rgba(200,101,27,.18);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+    .contact-icon i{color:var(--primary);font-size:1.05rem;}
+    .contact-text-title{color:rgba(255,255,255,.6);font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;}
+    .contact-text-val{color:#fff;font-weight:500;font-size:.92rem;margin-top:2px;}
+    footer{position:relative;padding:48px 0 24px;background:linear-gradient(rgba(10,8,5,var(--footer-tint-top)),rgba(10,8,5,var(--footer-tint-bottom))),url('assets/Rajnagar_Extension_footer.jpeg') center/cover no-repeat;background-attachment:fixed;}
+    footer p,footer .footer-desc,footer .footer-links a,footer .footer-bottom a{color:rgba(255,255,255,.82)!important;text-shadow:0 1px 6px rgba(0,0,0,.6);}
+    footer .footer-links a:hover,footer .footer-bottom a:hover{color:var(--accent)!important;}
+    @media (max-width:991px),(hover:none),(prefers-reduced-motion:reduce){footer{background-attachment:scroll;}}
+    .footer-brand{font-family:'Playfair Display',serif;font-size:1.45rem;color:var(--primary);}
+    .footer-heading{color:rgba(255,255,255,.9);font-weight:700;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;}
+    .footer-links{list-style:none;padding:0;}
+    .footer-links li{margin-bottom:8px;}
+    .footer-links a{text-decoration:none;font-size:.85rem;}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:38px;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+    .social-icons a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);display:inline-flex;align-items:center;justify-content:center;color:rgba(255,255,255,.7);font-size:.9rem;text-decoration:none;margin-right:7px;}
+    .social-icons a:hover{background:var(--primary);color:#fff;}
+
+    @keyframes gknPulseY{0%{box-shadow:0 0 0 0 rgba(245,200,66,.7)}70%{box-shadow:0 0 0 16px rgba(245,200,66,0)}100%{box-shadow:0 0 0 0 rgba(245,200,66,0)}}
+    @keyframes gknPulseO{0%{box-shadow:0 0 0 0 rgba(200,101,27,.6)}70%{box-shadow:0 0 0 12px rgba(200,101,27,0)}100%{box-shadow:0 0 0 0 rgba(200,101,27,0)}}
+    .btn-cta-post{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 30px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none!important;background:var(--accent);color:#181410!important;animation:gknPulseY 2s infinite;}
+    .btn-cta-post .free{background:#181410;color:var(--accent);font-size:.62rem;letter-spacing:.08em;padding:3px 7px;border-radius:20px;}
+    .post-banner{padding:34px 0;background:var(--surface);}
+    .pb-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(120deg,#a04e10,#c8651b 60%,#e07830);border-radius:18px;padding:26px 30px;box-shadow:0 12px 36px rgba(200,101,27,.28);}
+    .pb-title{font-family:'Playfair Display',serif;font-size:clamp(1.25rem,3vw,1.7rem);color:#fff;font-weight:700;}
+    .pb-sub{color:rgba(255,255,255,.88);font-size:.93rem;margin-top:3px;}
+    .hero-post-row{margin-top:12px;text-align:center;font-size:.86rem;color:var(--text-muted);}
+    .hero-post-link{font-weight:800;color:var(--primary);text-decoration:none;}
+
+    .sticky-bottom-cta{position:fixed;bottom:0;left:0;right:0;z-index:9998;background:#fff;border-top:3px solid var(--primary);box-shadow:0 -4px 28px rgba(0,0,0,.15);padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:8px;}
+    .sbc-label{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:var(--dark);white-space:nowrap;margin-right:6px;}
+    .sbc-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:none;border-radius:6px;padding:11px 22px;font-weight:700;font-size:.88rem;cursor:pointer;text-decoration:none;white-space:nowrap;flex-shrink:0;}
     .sbc-visit{background:var(--primary);color:#fff!important;}
     .sbc-call{background:#1a1a1a;color:#fff!important;}
     .sbc-wa{background:#25d366;color:#fff!important;}
+    @media(max-width:600px){.sbc-label{display:none;}.sticky-bottom-cta{padding:8px 8px;gap:6px;}.sbc-btn{flex:1;padding:11px 6px;font-size:.75rem;gap:5px;}}
 
-    /* Channel Partners Section */
-    .gkn-cp-section{background:#fff;padding:52px 0;border-bottom:1px solid var(--border);scroll-margin-top:76px;}
-    .gkn-cp-sub{color:var(--text-muted);font-size:.93rem;max-width:650px;margin:10px 0 0;line-height:1.55;}
-    .gkn-cp-marquee{position:relative;overflow:hidden;border-radius:14px;background:#faf8f5;border:1px solid var(--border);padding:10px;margin:18px 0 12px;-webkit-overflow-scrolling:touch;}
-    .gkn-cp-marquee-track{display:flex;gap:12px;width:max-content;animation:gknMarqueeLoop 28s linear infinite;will-change:transform;transform:translate3d(0,0,0);}
-    .gkn-cp-marquee:hover .gkn-cp-marquee-track,.gkn-cp-marquee:focus-within .gkn-cp-marquee-track{animation-play-state:paused;}
-    .gkn-cp-tile{position:relative;flex:0 0 320px;height:185px;border-radius:12px;overflow:hidden;border:1px solid rgba(24,20,16,.14);background:#181410;cursor:pointer;transition:transform .22s ease,box-shadow .22s ease;touch-action:manipulation;}
-    .gkn-cp-tile:hover,.gkn-cp-tile.is-zooming{transform:scale(1.04);box-shadow:0 12px 28px rgba(24,20,16,.22);z-index:2;}
-    .gkn-cp-tile img{width:100%;height:100%;object-fit:cover;display:block;}
-    .gkn-cp-tile-badge{position:absolute;top:10px;left:10px;padding:3px 10px;border-radius:999px;font-size:.68rem;font-weight:800;letter-spacing:.04em;background:rgba(24,20,16,.86);color:var(--accent);border:1px solid rgba(245,200,66,.45);}
-    .gkn-cp-tile-coming{background:linear-gradient(135deg,#181410 0%,#2d2117 60%,#4a2c14 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;}
-    .gkn-cp-tile-coming-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff;margin-top:6px;}
-    .gkn-cp-tile-coming-sub{font-size:.8rem;color:rgba(255,255,255,.82);margin-top:4px;}
-    @keyframes gknMarqueeLoop{0%{transform:translate3d(0,0,0);}100%{transform:translate3d(-50%,0,0);}}
-    @media(max-width:767.98px){
-      .gkn-cp-tile{flex:0 0 250px;height:155px;}
-      .gkn-cp-marquee-track{animation-duration:22s;}
-    }
-    @media(prefers-reduced-motion:reduce){
-      .gkn-cp-marquee-track{animation:none;flex-wrap:wrap;width:100%;}
-    }
-
-    .gkn-cp-editorial-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 4px;margin-bottom:16px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);flex-wrap:wrap;}
-    .gkn-cp-ribbon-list{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;}
-    .gkn-cp-ribbon-item{display:inline-flex;align-items:center;gap:7px;color:var(--dark);background:none;border:0;font-size:.86rem;font-weight:600;cursor:pointer;}
-    .gkn-cp-ribbon-dot{width:8px;height:8px;border-radius:999px;background:var(--primary);}
-    .gkn-cp-see-more{background:none;border:0;color:var(--primary-dark);font-weight:700;font-size:.86rem;cursor:pointer;}
-
-    .gkn-cp-strip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:11px 14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;margin-bottom:16px;}
-    .gkn-cp-strip-label{font-size:.69rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--primary-dark);}
-    .gkn-cp-strip-pills{display:flex;gap:8px;flex-wrap:wrap;flex:1;}
-    .gkn-cp-strip-pill{display:inline-flex;align-items:center;gap:7px;padding:5px 12px 5px 6px;border-radius:999px;background:#fff;border:1px solid var(--border);font-size:.8rem;font-weight:600;cursor:pointer;}
-    .gkn-cp-strip-pill.is-selected{border-color:var(--primary);background:#fdf3ec;}
-    .gkn-cp-mini-mono{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:.66rem;font-weight:800;}
-    .gkn-cp-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px;}
-    .gkn-cp-filters{display:flex;gap:7px;flex-wrap:wrap;}
-    .gkn-cp-filter{border:1.5px solid var(--border);background:#fff;color:var(--dark);padding:6px 14px;border-radius:999px;font-size:.79rem;font-weight:600;cursor:pointer;}
-    .gkn-cp-filter.is-active{background:var(--primary);border-color:var(--primary);color:#fff;}
-    .gkn-cp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;}
-    .gkn-cp-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .2s,box-shadow .2s;}
-    .gkn-cp-card:hover,.gkn-cp-card.is-zooming{transform:scale(1.02);box-shadow:0 14px 32px rgba(24,20,16,.12);}
-    .gkn-cp-card-media{height:175px;background:#181410;position:relative;}
-    .gkn-cp-card-media img{width:100%;height:100%;object-fit:cover;display:block;}
-    .gkn-cp-card-body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1;}
-    .gkn-cp-devtag{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--primary-dark);}
-    .gkn-cp-card-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;margin:0;}
-    .gkn-cp-card-meta{font-size:.8rem;color:var(--text-muted);}
-    .gkn-cp-card-actions{display:flex;gap:8px;margin-top:auto;padding-top:8px;}
-    .gkn-cp-btn-wa{flex:1;text-align:center;padding:8px 12px;border-radius:8px;background:#25d366;color:#fff!important;font-weight:700;font-size:.8rem;text-decoration:none!important;}
-    .gkn-cp-btn-det{padding:8px 12px;border-radius:8px;background:var(--dark);color:#fff!important;border:0;font-weight:700;font-size:.8rem;cursor:pointer;}
-
-    .gkn-cp-modal-ov,.gkn-admin-ov{display:none;position:fixed;inset:0;background:rgba(12,10,8,.78);backdrop-filter:blur(5px);z-index:100300;overflow-y:auto;padding:18px;align-items:center;justify-content:center;}
-    .gkn-cp-modal-ov.is-open,.gkn-admin-ov.is-open{display:flex;}
-    .gkn-cp-modal-card{background:#fff;border-radius:18px;width:100%;max-width:780px;margin:auto;overflow:hidden;position:relative;transform:scale(.92);opacity:0;transition:transform .24s cubic-bezier(.22,1,.36,1),opacity .2s ease;}
-    .gkn-cp-modal-ov.is-open .gkn-cp-modal-card{transform:scale(1);opacity:1;}
-    .gkn-admin-card{background:#fff;border-radius:16px;width:100%;max-width:680px;margin:auto;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35);}
-    .sh-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--border);background:#fff;color:var(--dark)!important;font-weight:700;font-size:.84rem;cursor:pointer;text-decoration:none!important;}
+    .sh-btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 12px;border-radius:10px;border:1.5px solid var(--border);background:#fff;color:var(--dark)!important;font-weight:700;font-size:.84rem;cursor:pointer;text-decoration:none!important;white-space:nowrap;}
     .sh-wa{background:#25D366;border-color:#25D366;color:#fff!important;width:100%;}
+
+    .gk-banner-popup-overlay{display:none;position:fixed;inset:0;background:rgba(12,14,20,.78);backdrop-filter:blur(5px);z-index:100400;align-items:center;justify-content:center;padding:16px;overflow-y:auto;}
+    .gk-banner-popup-overlay.is-open{display:flex;}
+    .gk-banner-popup-card{position:relative;background:#141824;border:1.5px solid rgba(245,200,66,.45);border-radius:16px;width:100%;max-width:860px;box-shadow:0 28px 80px rgba(0,0,0,.55);margin:auto;}
+    .gk-banner-popup-close{position:absolute;top:-14px;right:-14px;width:38px;height:38px;border-radius:50%;background:#c8651b;color:#fff;border:2.5px solid #fff;font-size:1.05rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;}
+    .gk-banner-popup-media{border-radius:14px 14px 0 0;overflow:hidden;background:#0d1018;}
+    .gk-banner-popup-media img{display:block;width:100%;max-height:68vh;object-fit:contain;}
+    .gk-banner-popup-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:#141824;border-top:1px solid rgba(255,255,255,.1);border-radius:0 0 16px 16px;}
+    .gk-popup-meta{color:#fff;}
+    .gk-popup-meta-title{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:#f5c842;}
+    .gk-popup-meta-sub{font-size:.78rem;color:rgba(255,255,255,.72);}
+    .gk-popup-actions{display:flex;flex-wrap:wrap;gap:10px;margin-left:auto;}
+    .gk-popup-call-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#f5c842;color:#181410!important;text-decoration:none!important;font-weight:800;font-size:.92rem;padding:10px 20px;border-radius:9px;}
+    .gk-popup-wa-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#25d366;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:.92rem;padding:10px 20px;border-radius:9px;}
+
+    @media (max-width:767.98px){
+      .hero{display:block;min-height:0;padding:0;background:var(--surface);}
+      .hero::before,.hero::after{display:none;}
+      .hero-top{display:block;position:relative;overflow:hidden;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;padding:22px 0 26px;min-height:290px;}
+      .hero-top::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.5),rgba(12,12,12,.5));z-index:1;}
+      .hero-top .hero-video{z-index:0;}
+      .hero-title{font-size:1.55rem;line-height:1.18;}
+      .hero-sub{font-size:.84rem;margin-top:8px;}
+      .search-card{margin:12px 0 6px;padding:14px;border-radius:14px;}
+      .section-title{font-size:1.5rem;}
+      .wa-long{display:none;} .wa-short{display:inline;}
+      .prop-wa{margin:0 10px 10px;padding:8px 8px;font-size:.78rem;}
+      .area-actions a{flex:1 1 0;max-width:none;height:44px;font-size:.84rem;padding:0 10px;}
+      .btn-cta-post{flex:1 1 100%;}
+      .pb-inner{padding:20px 18px;text-align:center;justify-content:center;}
+    }
   </style>
 </head>
 <body>
+<!-- NAVBAR -->
 <nav class="navbar navbar-expand-lg sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex flex-column text-decoration-none" href="#" id="logoTrigger" title="GharKhojoNa">
       <span class="logo-main"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa</span>
       <span class="logo-sub">Ghaziabad</span>
     </a>
+    <button class="navbar-toggler border-0 d-lg-none" type="button" id="drawerToggle" onclick="openDrawer()" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
     <div class="collapse navbar-collapse d-none d-lg-flex" id="navMenu">
       <ul class="navbar-nav ms-auto align-items-center gap-1">
         <li class="nav-item"><a class="nav-link" href="#listings">Buy</a></li>
         <li class="nav-item"><a class="nav-link" href="#listings">Rent</a></li>
         <li class="nav-item"><a class="nav-link" href="#commercial">Commercial</a></li>
         <li class="nav-item"><a class="nav-link nav-link-luxe" href="#luxe"><i class="bi bi-gem me-1"></i>Luxe</a></li>
-        <li class="nav-item"><a class="nav-link nav-link-cp" href="#channel-partners"><i class="bi bi-patch-check-fill me-1"></i>Partners</a></li>
+        <li class="nav-item"><a class="nav-link" href="#localities">Societies</a></li>
+        <li class="nav-item"><a class="nav-link" href="/about-us/">About Us</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        <li class="nav-item ms-1"><a class="nav-link btn-post" href="#contact">+ Post Free Property</a></li>
+        <li class="nav-item ms-2"><a class="nav-link btn-post" href="#contact">+ Post Free Property</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
+<!-- MOBILE DRAWER -->
+<div id="drawerOverlay" onclick="closeDrawer()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10100;"></div>
+<div id="sideDrawer" style="position:fixed;top:0;left:0;height:100%;width:280px;background:#fff;z-index:10200;transform:translateX(-100%);transition:transform .32s cubic-bezier(.4,0,.2,1);box-shadow:4px 0 32px rgba(0,0,0,.18);display:flex;flex-direction:column;">
+  <div style="background:var(--primary);padding:20px 18px 16px;display:flex;align-items:center;justify-content:space-between;">
+    <div>
+      <div style="font-family:'Playfair Display',serif;font-size:1.25rem;color:#fff;font-weight:700;"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa</div>
+      <div style="font-size:.68rem;color:rgba(255,255,255,.75);letter-spacing:.12em;text-transform:uppercase;margin-top:2px;">Ghaziabad</div>
+    </div>
+    <button onclick="closeDrawer()" style="background:rgba(255,255,255,.18);border:none;color:#fff;width:34px;height:34px;border-radius:6px;font-size:1.1rem;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <nav style="flex:1;overflow-y:auto;padding:12px 0;">
+    <a href="#listings" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Buy &amp; Rent Homes</a>
+    <a href="#commercial" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Commercial</a>
+    <a href="/luxe/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#12100d;color:#f5c842;text-decoration:none;font-weight:700;border-bottom:1px solid rgba(245,200,66,.3);">✦ Luxe Villas &amp; Floors</a>
+    <a href="#localities" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Societies</a>
+    <a href="/about-us/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">About &amp; Verification</a>
+    <a href="#calculator" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">EMI &amp; Stamp Duty</a>
+    <a href="#contact" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Contact Us</a>
+  </nav>
+</div>
+
+<!-- HERO -->
 <section class="hero" id="heroSection">
-  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Hero_poster.webp" aria-hidden="true" tabindex="-1">
-    <source src="assets/Hero_video.mp4" type="video/mp4">
-    <source src="assets/Hero_video.webm" type="video/webm">
-  </video>
-  <div class="container" style="position:relative;z-index:2">
+  <div class="hero-top">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/Hero_poster.webp" aria-hidden="true" tabindex="-1">
+      <source src="assets/Hero_video.mp4" type="video/mp4">
+      <source src="assets/Hero_video.webm" type="video/webm">
+    </video>
+    <div class="container" style="position:relative;z-index:2">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="section-eyebrow text-white opacity-75">Ghaziabad</p>
+          <h1 class="hero-title">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
+          <p class="hero-sub">Buy, sell or rent verified residential flats, <strong>Luxe villas &amp; builder floors</strong>, and commercial properties in Ghaziabad. 300+ verified listings await.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container hero-search" style="position:relative;z-index:2">
     <div class="row">
       <div class="col-lg-8">
-        <p class="section-eyebrow text-white opacity-75">Ghaziabad</p>
-        <h1 class="hero-title">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
-        <p class="hero-sub">Buy, sell or rent verified residential flats, <strong>Luxe villas &amp; builder floors</strong>, and commercial properties in Ghaziabad. 300+ verified listings await.</p>
         <div class="search-card">
           <div class="search-tabs" id="searchTabs">
             <button class="stab active" data-mode="buy">🏠 Buy</button>
             <button class="stab" data-mode="rent">🔑 Rent</button>
+            <button class="stab" data-mode="sell">📋 Sell</button>
             <button class="stab" data-mode="commercial">🏢 Commercial</button>
-            <button class="stab" data-mode="luxe">✦ Luxe Villas &amp; Floors</button>
+            <button class="stab stab-luxe" data-mode="luxe">✦ Luxe Villas &amp; Floors</button>
             <button class="stab" data-mode="new">✨ New Projects</button>
           </div>
           <div class="row g-2">
-            <div class="col-md-5">
-              <select class="search-input" id="societySelect">
-                <option value="">Select Society / Hub</option>
-                <option>KW Srishti</option>
-                <option>SG Grand Rajnagar Extension</option>
-                <option>Ajnara Integrity</option>
-                <option>VVIP Addresses</option>
-                <option>Gaurs Cascades</option>
-                <option>Meghna Atulyam Residency</option>
-                <option>KW Delhi 6 Mall</option>
-                <option>VVIP Style Mall</option>
+            <div class="col-md-4">
+              <select class="search-input" id="propTypeSelect">
+                <option value="">All Property Types</option>
+                <option>Apartment / Flat</option>
+                <option>Luxury Builder Floor</option>
+                <option>Villa / Row House</option>
+                <option>Independent House</option>
+                <option>Plot / Land</option>
+                <option>Office Space</option>
+                <option>Retail Shop</option>
+                <option>Mall / High Street Unit</option>
               </select>
             </div>
-            <div class="col-md-4">
-              <div class="budget-row py-2">
-                <div class="d-flex justify-content-between small">
-                  <span id="budgetLabel">Up to</span>
-                  <span class="budget-val" id="budgetDisplay">₹50 Lakh</span>
-                </div>
-                <input type="range" id="budgetSlider" min="1" max="100" value="50" oninput="updateBudget(this.value)">
-              </div>
+            <div class="col-md-3">
+              <select class="search-input" id="bhkSelect">
+                <option value="">BHK / Size</option>
+                <option>1 BHK</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK+</option><option>Studio</option>
+              </select>
             </div>
             <div class="col-md-3">
+              <select class="search-input" id="societySelect"><option value="">Select Society</option></select>
+            </div>
+            <div class="col-md-2">
               <button class="btn-search h-100" onclick="scrollToListings()"><i class="bi bi-search me-1"></i>Search</button>
             </div>
+            <div class="col-12 mt-1">
+              <div class="budget-row">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <span class="budget-label" id="budgetLabel">Budget: Up to</span>
+                  <span class="budget-val" id="budgetDisplay">₹50 Lakh</span>
+                </div>
+                <input type="range" id="budgetSlider" min="1" max="100" value="50" step="1" oninput="updateBudget(this.value)">
+                <div class="d-flex justify-content-between" style="font-size:.7rem;color:var(--text-muted);margin-top:4px">
+                  <span id="budgetMin">₹10 Lakh</span>
+                  <span id="budgetMax">₹5 Cr+</span>
+                </div>
+              </div>
+            </div>
           </div>
+          <div class="hero-post-row"><span>Own a property?</span> <a href="#contact" class="hero-post-link"><i class="bi bi-plus-circle-fill"></i> Post it FREE</a> · <a href="/luxe/" style="color:#12100d;font-weight:800;text-decoration:none;"><i class="bi bi-gem" style="color:#c8651b;"></i> Explore Luxe Villas &amp; Floors</a></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<div class="stats-bar">
+<!-- STATS -->
+<div class="stats-bar" id="statsBar">
   <div class="container">
     <div class="row text-center gy-3">
       <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">300+</div><div class="stat-label">Active Listings</div></div></div>
       <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Happy Families</div></div></div>
-      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">75+</div><div class="stat-label">Societies &amp; Hubs</div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">76+</div><div class="stat-label">Societies &amp; Hubs</div></div></div>
       <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">10 Yrs</div><div class="stat-label">Local Expertise</div></div></div>
     </div>
   </div>
 </div>
 
-<!-- CHANNEL PARTNERS -->
-<section id="channel-partners" class="gkn-cp-section" aria-labelledby="gknCpHeading">
+<!-- RESIDENTIAL + CHANNEL PARTNERS SLIDER -->
+<section id="listings" class="py-5 mt-2">
   <div class="container">
-    <div class="d-flex align-items-end justify-content-between gap-3 flex-wrap">
-      <div>
-        <p class="section-eyebrow mb-1"><i class="bi bi-patch-check-fill me-1"></i>Official Developer Mandates</p>
-        <h2 id="gknCpHeading" class="section-title mb-0">Channel Partners &amp; Featured Projects</h2>
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <span class="section-eyebrow">Channel Partners</span>
+      <small class="text-muted">Hover or tap any channel partner for details</small>
+    </div>
+    <div class="partner-marquee-wrap" aria-label="Channel Partners Showcase">
+      <div class="partner-marquee-track" id="partnerMarqueeTrack"></div>
+    </div>
+    <div class="row align-items-end mb-3">
+      <div class="col">
+        <p class="section-eyebrow" id="resSectionEyebrow">Residential Properties</p>
+        <h2 class="section-title" id="resSectionTitle">Buy &amp; Rent Homes</h2>
         <div class="section-divider"></div>
-        <p class="gkn-cp-sub">Tap any scrolling banner or project card to zoom in and view layouts, UP-RERA status, and instant WhatsApp desk details.</p>
       </div>
-      <button type="button" class="btn btn-dark rounded-pill px-4 fw-semibold" onclick="openAdminModal()">
-        <i class="bi bi-plus-circle me-1"></i>Manage / Add Partner
-      </button>
     </div>
-
-    <div class="gkn-cp-marquee" id="cpBannerSlider" role="region" aria-label="Featured channel partner marquee">
-      <div class="gkn-cp-marquee-track" id="cpMarqueeTrack"></div>
-    </div>
-
-    <div class="gkn-cp-editorial-bar">
-      <div class="gkn-cp-ribbon-list" id="cpRibbonList"></div>
-      <button type="button" class="gkn-cp-see-more" id="cpSeeMoreBtn">See more &rarr;</button>
-    </div>
-
-    <div class="gkn-cp-strip">
-      <span class="gkn-cp-strip-label">Developers</span>
-      <div class="gkn-cp-strip-pills" id="cpDevStrip"></div>
-      <button type="button" class="btn btn-link btn-sm text-decoration-none fw-bold" style="color:var(--primary);" onclick="selectDeveloper('')">Show All</button>
-    </div>
-
-    <div class="gkn-cp-controls">
-      <div class="gkn-cp-filters" role="group" aria-label="Filter partner projects">
-        <button type="button" class="gkn-cp-filter is-active" data-cp-filter="all">All</button>
-        <button type="button" class="gkn-cp-filter" data-cp-filter="residential">Residential</button>
-        <button type="button" class="gkn-cp-filter" data-cp-filter="commercial">Commercial</button>
-        <button type="button" class="gkn-cp-filter" data-cp-filter="coming-soon">Coming Soon</button>
-      </div>
-      <input type="search" id="cpSearchInput" class="search-input" style="max-width:260px;border-radius:999px;padding:7px 14px;" placeholder="Search developer or project...">
-    </div>
-
-    <div id="cpMount" class="gkn-cp-grid"></div>
-  </div>
-</section>
-
-<!-- RESIDENTIAL (4-up desktop) -->
-<section id="listings" class="py-5">
-  <div class="container">
-    <p class="section-eyebrow">Residential Properties</p>
-    <h2 class="section-title">Buy &amp; Rent Homes</h2>
-    <div class="section-divider mb-3"></div>
-    <div class="filter-bar" id="resFilterBar">
+    <div class="filter-bar" id="resFilerBar">
       <button class="fbtn active" data-filter="all">All</button>
-      <button class="fbtn" data-filter="buy">For Sale</button>
-      <button class="fbtn" data-filter="rent">For Rent</button>
-      <button class="fbtn" data-filter="new">New Launch</button>
+      <button class="fbtn f-residential" data-filter="buy">🏠 For Sale / Buy</button>
+      <button class="fbtn f-residential" data-filter="rent">🔑 For Rent</button>
+      <button class="fbtn f-residential" data-filter="new">✨ New Projects</button>
     </div>
-    <div class="row g-3 g-lg-4" id="resGrid"></div>
+    <div id="no-results-res" style="display:none;"><p class="text-muted py-4 text-center">No properties match this filter.</p></div>
+    <div class="row g-3" id="resGrid"></div>
   </div>
 </section>
 
-<!-- COMMERCIAL (4-up desktop) -->
+<!-- COMMERCIAL -->
 <section id="commercial" class="py-5" style="background:#fff">
   <div class="container">
-    <p class="section-eyebrow">Commercial Properties</p>
-    <h2 class="section-title">Shops, Offices &amp; Malls</h2>
-    <div class="section-divider mb-3"></div>
-    <div class="row g-3 g-lg-4" id="commGrid"></div>
-  </div>
-</section>
-
-<!-- LUXE COLLECTION (4-up desktop) -->
-<section id="luxe" class="luxe-section py-5">
-  <div class="container">
-    <div class="row align-items-end mb-4 g-3">
-      <div class="col-md-8">
-        <p class="section-eyebrow"><i class="bi bi-gem me-1"></i>GharKhojoNa Luxe · Private Collection</p>
-        <h2 class="section-title">Independent Villas &amp; Luxury Floors</h2>
+    <div class="row align-items-end mb-3">
+      <div class="col">
+        <p class="section-eyebrow">Commercial Properties</p>
+        <h2 class="section-title">Shops, Offices &amp; Malls</h2>
         <div class="section-divider"></div>
       </div>
-      <div class="col-md-4 text-md-end">
-        <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-gem"></i> Explore Luxe Collection <i class="bi bi-arrow-right"></i></a>
-      </div>
     </div>
-    <div class="row g-3 g-lg-4" id="luxeGrid"></div>
+    <div class="filter-bar" id="commFilterBar">
+      <button class="fbtn active" data-filter="all">All Commercial</button>
+      <button class="fbtn f-commercial" data-filter="buy">🛒 Buy / Own</button>
+      <button class="fbtn f-commercial" data-filter="rent">🏪 Rent / Lease</button>
+      <button class="fbtn f-commercial" data-filter="new">✨ New Launch</button>
+    </div>
+    <div id="no-results-comm" style="display:none;"><p class="text-muted py-4 text-center">No commercial properties match this filter.</p></div>
+    <div class="row g-3" id="commGrid"></div>
   </div>
 </section>
 
-<!-- CALCULATOR -->
+<!-- LUXE SECTION (ISOLATED) -->
+<section id="luxe" class="luxe-section py-5">
+  <div class="container">
+    <div class="row align-items-end mb-3 g-3">
+      <div class="col-md-8">
+        <p class="section-eyebrow"><i class="bi bi-gem me-1"></i>GharKhojoNa Luxe · Rare Beyond Compare</p>
+        <h2 class="section-title">Independent Villas &amp; Luxury Floors</h2>
+        <div class="section-divider"></div>
+        <p class="mt-3 mb-0" style="color:rgba(255,255,255,.76);max-width:640px;">Bespoke 4 BHK+ stilt luxury builder floors with private lifts, plunge-pool decks, and gated villas across Raj Nagar Extension, Indirapuram, Siddharth Vihar &amp; Wave City.</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <a href="/luxe/" class="btn-luxe-explore"><i class="bi bi-gem"></i> Open Full Luxe Showcase <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+    <div class="filter-bar" id="luxeFilterBar">
+      <button class="fbtn f-luxe active" data-filter="all">✦ All Luxe</button>
+      <button class="fbtn f-luxe" data-filter="buy">🏛️ Ready Villas &amp; Floors</button>
+      <button class="fbtn f-luxe" data-filter="new">✨ New Luxe Launches</button>
+    </div>
+    <div id="no-results-luxe" style="display:none;"><p class="py-4 text-center" style="color:rgba(255,255,255,.7);">Private off-market Villas &amp; Luxury Floors are available on request. <a href="/luxe/" style="color:#f5c842;font-weight:700;">Explore our Luxe Showcase</a>.</p></div>
+    <div class="row g-3" id="luxeGrid"></div>
+  </div>
+</section>
+
+<!-- POST BANNER -->
+<section class="post-banner" id="postBannerSection">
+  <div class="container">
+    <div class="pb-inner">
+      <div>
+        <div class="pb-title">Own a flat, villa, floor or shop in Ghaziabad?</div>
+        <div class="pb-sub">List it FREE &mdash; genuine buyers and tenants contact you directly.</div>
+      </div>
+      <a href="#contact" class="btn-cta-post"><i class="bi bi-plus-circle-fill"></i> Post Free Property <span class="free">FREE</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" class="py-5" style="background:var(--surface)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Our Promise</p>
+      <h2 class="section-title">Why Choose GharKhojoNa?</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-patch-check-fill"></i></div><div class="why-title">100% Verified Listings</div><div class="why-desc">Every property in Ghaziabad is physically verified by our local agents. <a href="/verification-process/" style="color:var(--primary);font-weight:600;">See our 4-step process</a>.</div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-people-fill"></i></div><div class="why-title">Local Area Experts</div><div class="why-desc">Our team knows every society, builder, and project in Ghaziabad inside out.</div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-shield-lock-fill"></i></div><div class="why-title">Safe Transactions</div><div class="why-desc">Registry assistance, legal paperwork, and home loan tie-ups ensure every deal is smooth and secure.</div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-lightning-charge-fill"></i></div><div class="why-title">Quick Turnaround</div><div class="why-desc">From site visit to possession — our streamlined process closes deals faster than anyone in the area.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALITIES -->
+<section id="areas" class="py-5" style="background:var(--surface)">
+  <div class="container">
+    <div class="text-center mb-4">
+      <p class="section-eyebrow">Where We Work</p>
+      <h2 class="section-title">Ghaziabad Localities</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="area-feature mb-5">
+      <div class="row g-0 align-items-stretch">
+        <div class="col-lg-5"><img loading="lazy" decoding="async" src="assets/Rajnagar_extension.jpeg" alt="Rajnagar Extension, Ghaziabad"></div>
+        <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+          <span class="area-flag mb-3 align-self-start">&#9733; Primary Focus</span>
+          <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--dark)">Rajnagar Extension</h3>
+          <p class="text-muted">Our home market in Ghaziabad. Browse 75+ residential societies, luxury floors, and commercial properties here.</p>
+          <div class="area-actions">
+            <a href="/property-in-rajnagar-extension/" class="aa-view"><i class="bi bi-buildings"></i> Explore Hub</a>
+            <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20am%20looking%20for%20property%20in%20Rajnagar%20Extension%2C%20Ghaziabad." target="_blank" rel="noopener" class="aa-wa"><i class="bi bi-whatsapp"></i> WhatsApp Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-3 justify-content-center" id="localities">
+      <div class="col-6 col-md-4 col-lg-2"><div class="area-mini"><i class="bi bi-geo-alt-fill pin"></i><div class="nm">Siddharth Vihar</div><a href="/property-in-siddharth-vihar/" style="color:var(--primary);">Explore Guide →</a></div></div>
+      <div class="col-6 col-md-4 col-lg-2"><div class="area-mini"><i class="bi bi-geo-alt-fill pin"></i><div class="nm">Crossing Republik</div><a href="/property-in-crossing-republik/" style="color:var(--primary);">Explore Guide →</a></div></div>
+      <div class="col-6 col-md-4 col-lg-2"><div class="area-mini"><i class="bi bi-geo-alt-fill pin"></i><div class="nm">Wave City</div><a href="/property-in-wave-city/" style="color:var(--primary);">Explore Guide →</a></div></div>
+      <div class="col-6 col-md-4 col-lg-2"><div class="area-mini"><i class="bi bi-geo-alt-fill pin"></i><div class="nm">Vaishali</div><a href="/property-in-vaishali/" style="color:var(--primary);">Explore Guide →</a></div></div>
+      <div class="col-6 col-md-4 col-lg-2"><div class="area-mini"><i class="bi bi-geo-alt-fill pin"></i><div class="nm">Vasundhara</div><a href="/property-in-vasundhara/" style="color:var(--primary);">Explore Guide →</a></div></div>
+      <div class="col-6 col-md-4 col-lg-2"><div class="area-mini"><i class="bi bi-geo-alt-fill pin"></i><div class="nm">Indirapuram</div><a href="/property-in-indirapuram/" style="color:var(--primary);">Explore Guide →</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EMI & UP STAMP DUTY CALCULATOR -->
 <section id="calculator" class="py-5" style="background:#fff">
   <div class="container">
     <div class="text-center mb-4">
@@ -436,36 +620,65 @@
       <h2 class="section-title">Ghaziabad EMI &amp; UP Stamp Duty Estimator</h2>
       <div class="section-divider mx-auto"></div>
     </div>
-    <div class="calc-card mx-auto" style="max-width:840px;">
+    <div class="calc-card mx-auto" style="max-width:880px;">
       <div class="row g-4 align-items-center">
         <div class="col-md-6">
-          <label class="form-label small fw-bold">Property Value: <strong id="calcPriceLbl" style="color:var(--primary);">₹65 Lakh</strong></label>
-          <input type="range" id="calcPrice" min="15" max="500" step="5" value="65" class="form-range mb-3" oninput="runGkCalc()">
-          <div class="row g-2">
+          <div class="mb-3">
+            <label class="form-label small fw-bold text-uppercase text-muted">Property Value (₹ Lakh): <strong id="calcPriceLbl" style="color:var(--primary);">₹65 Lakh</strong></label>
+            <input type="range" id="calcPrice" min="15" max="500" step="5" value="65" oninput="runGkCalc()">
+          </div>
+          <div class="row g-2 mb-3">
             <div class="col-6">
+              <label class="form-label small fw-bold text-uppercase text-muted">Loan %</label>
               <select id="calcLoanPct" class="form-select form-select-sm" onchange="runGkCalc()">
-                <option value="80" selected>80% Loan</option>
-                <option value="75">75% Loan</option>
-                <option value="60">60% Loan</option>
-                <option value="0">Full Cash</option>
+                <option value="80" selected>80% Loan</option><option value="75">75% Loan</option><option value="60">60% Loan</option><option value="0">Full Cash (0%)</option>
               </select>
             </div>
             <div class="col-6">
+              <label class="form-label small fw-bold text-uppercase text-muted">Tenure (Years)</label>
+              <select id="calcTenure" class="form-select form-select-sm" onchange="runGkCalc()">
+                <option value="15">15 Years</option><option value="20" selected>20 Years</option><option value="25">25 Years</option>
+              </select>
+            </div>
+          </div>
+          <div class="row g-2">
+            <div class="col-6">
+              <label class="form-label small fw-bold text-uppercase text-muted">Interest Rate (%)</label>
+              <input type="number" id="calcRate" class="form-control form-control-sm" value="8.5" step="0.1" min="6" max="15" oninput="runGkCalc()">
+            </div>
+            <div class="col-6">
+              <label class="form-label small fw-bold text-uppercase text-muted">Buyer Type (UP)</label>
               <select id="calcBuyer" class="form-select form-select-sm" onchange="runGkCalc()">
-                <option value="male">Male (7% Stamp)</option>
-                <option value="female">Female (1% Rebate)</option>
+                <option value="male">Male (7% Stamp)</option><option value="female">Female (1% Rebate up to ₹10L)</option>
               </select>
             </div>
           </div>
         </div>
         <div class="col-md-6">
           <div class="calc-out">
-            <div class="d-flex justify-content-between py-2 border-bottom"><span>Monthly EMI</span><strong id="outEmi" style="color:var(--primary);">₹45,127/mo</strong></div>
-            <div class="d-flex justify-content-between py-2 border-bottom"><span>UP Stamp Duty</span><strong id="outStamp">₹4.55 Lakh</strong></div>
-            <div class="d-flex justify-content-between pt-2"><span>Total Registry Cost</span><strong id="outTotalGov">₹5.20 Lakh</strong></div>
+            <div class="d-flex justify-content-between py-2 border-bottom"><span class="small text-muted">Estimated Monthly EMI</span><strong id="outEmi" style="color:var(--primary);font-size:1.15rem;">₹45,127/mo</strong></div>
+            <div class="d-flex justify-content-between py-2 border-bottom"><span class="small text-muted">UP Stamp Duty (Approx.)</span><strong id="outStamp">₹4.55 Lakh</strong></div>
+            <div class="d-flex justify-content-between py-2 border-bottom"><span class="small text-muted">UP Registration Fee (1%)</span><strong id="outReg">₹0.65 Lakh</strong></div>
+            <div class="d-flex justify-content-between pt-2"><span class="small fw-bold">Total Govt. Registry Cost</span><strong id="outTotalGov" style="color:var(--dark);">₹5.20 Lakh</strong></div>
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonialsSection" class="py-5" style="background:var(--surface)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Real Stories</p>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Found a perfect 3 BHK in Ajnara Integrity within a week. The team at GharKhojoNa was incredibly helpful!"</p><div class="d-flex align-items-center gap-3"><div class="testi-initials" aria-hidden="true">RG</div><div><div class="testi-name">Ramesh Gupta</div><div class="testi-role">Buyer – Ajnara Integrity</div></div></div></div></div>
+      <div class="col-md-4"><div class="testi-card"><div class="testi-stars">★★★★★</div><p class="testi-text">"Rented out my flat in SG Grand within 10 days. Verified tenant, smooth paperwork — highly recommend GharKhojoNa!"</p><div class="d-flex align-items-center gap-3"><div class="testi-initials" aria-hidden="true">PS</div><div><div class="testi-name">Priya Sharma</div><div class="testi-role">Landlord – SG Grand</div></div></div></div></div>
+      <div class="col-md-4"><div class="testi-card"><div class="testi-stars">★★★★☆</div><p class="testi-text">"Best local platform for Ghaziabad. Compared 6 societies in one afternoon. Their area knowledge is exceptional."</p><div class="d-flex align-items-center gap-3"><div class="testi-initials" aria-hidden="true">AS</div><div><div class="testi-name">Anil Srivastava</div><div class="testi-role">Buyer – VVIP Addresses</div></div></div></div></div>
     </div>
   </div>
 </section>
@@ -473,763 +686,715 @@
 <!-- CONTACT -->
 <section id="contact" class="contact-section">
   <div class="container">
-    <div class="row g-4">
+    <div class="row g-5">
       <div class="col-lg-5">
-        <p class="section-eyebrow" style="color:var(--accent);">Get In Touch</p>
-        <h2 class="section-title mb-3">Talk to Our Ghaziabad Desk</h2>
-        <p class="small opacity-75">Phone / WhatsApp: <a href="tel:+919625027172" style="color:#fff;">+91 96250 27172</a></p>
-        <p class="small opacity-75">Email: <a href="mailto:webservices.mng@gmail.com" style="color:#fff;">care@gharkhojona.com</a></p>
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title mb-3">We're Here to Help You Find Your Home</h2>
+        <div class="section-divider mb-4"></div>
+        <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-telephone-fill"></i></div><div><div class="contact-text-title">Phone / WhatsApp</div><div class="contact-text-val"><a href="tel:+919625027172" style="color:inherit;text-decoration:none">+91 96250 27172</a></div></div></div>
+        <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-envelope-fill"></i></div><div><div class="contact-text-title">Email</div><div class="contact-text-val"><a href="mailto:webservices.mng@gmail.com" style="color:inherit;text-decoration:none">care@gharkhojona.com</a></div></div></div>
+        <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-clock-fill"></i></div><div><div class="contact-text-title">Working Hours</div><div class="contact-text-val">Mon – Sun: 9:00 AM – 7:00 PM</div></div></div>
       </div>
       <div class="col-lg-7">
-        <div id="form-success" style="display:none;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);border-radius:10px;padding:16px;margin-bottom:16px;">Thank you! We will call you back within 2 hours.</div>
-        <form id="lead-form" action="https://formspree.io/f/mvzlqlve" method="POST" class="contact-form">
-          <input type="hidden" name="_subject" value="New Property Enquiry – GharKhojoNa Ghaziabad">
-          <div class="row g-3">
-            <div class="col-md-6"><input type="text" name="full_name" class="form-control" placeholder="Your Full Name" required></div>
-            <div class="col-md-6"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" required></div>
-            <div class="col-12"><textarea name="message" class="form-control" rows="3" placeholder="BHK, budget, society or Luxe requirement..."></textarea></div>
-            <div class="col-12"><button type="submit" id="submit-btn" class="btn-search py-3">Send Enquiry</button></div>
-          </div>
-        </form>
+        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:32px">
+          <div id="form-success" style="display:none;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);border-radius:10px;padding:20px;text-align:center;color:#fff;margin-bottom:20px"><strong>Thank you! We'll call you back within 2 hours.</strong></div>
+          <form id="lead-form" action="https://formspree.io/f/mvzlqlve" method="POST" class="contact-form">
+            <input type="hidden" name="_subject" value="New Property Enquiry – GharKhojoNa Ghaziabad">
+            <input type="hidden" name="_replyto" value="webservices.mng@gmail.com">
+            <input type="hidden" name="source" value="gharkhojona-website">
+            <div class="row g-3">
+              <div class="col-md-6"><input type="text" name="full_name" class="form-control" placeholder="Your Full Name" required></div>
+              <div class="col-md-6"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" required></div>
+              <div class="col-md-6"><input type="email" name="email" class="form-control" placeholder="Email Address (optional)"></div>
+              <div class="col-md-6">
+                <select name="enquiry_type" class="form-control form-select" required>
+                  <option value="">I want to...</option>
+                  <option>Buy a Property</option><option>Rent a Property</option><option>Luxe Villa / Luxury Floor</option><option>Sell my Property</option><option>List for Rent</option><option>Commercial Space</option><option>General Enquiry</option>
+                </select>
+              </div>
+              <div class="col-12"><select name="society" class="form-control form-select" id="contactSocietySelect"><option value="">Preferred Society / Area</option></select></div>
+              <div class="col-12"><textarea name="message" class="form-control" rows="3" placeholder="Tell us your requirements..."></textarea></div>
+              <div class="col-12"><button type="submit" id="submit-btn" class="btn-search w-100 py-3">Send Enquiry — We'll Call Back in 2 Hrs</button></div>
+            </div>
+          </form>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
-  <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3 small">
-    <span>© 2026 GharKhojoNa – Ghaziabad. All rights reserved.</span>
-    <span class="d-flex gap-3">
-      <a href="/luxe/">Luxe</a>
-      <a href="/about-us/">About Us</a>
-      <a href="/privacy-policy/">Privacy</a>
-      <a href="/terms/">Terms</a>
-      <a href="#" onclick="openAdminModal();return false;">Admin Login</a>
-    </span>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-brand"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa</div>
+        <p class="footer-desc">Ghaziabad's most trusted real estate platform for residential, Luxe villas &amp; floors, and commercial properties.</p>
+        <div class="social-icons mt-3">
+          <a href="https://wa.me/919625027172" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.youtube.com/@GharKhojoNa" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-heading">Explore</div>
+        <ul class="footer-links">
+          <li><a href="/luxe/" style="color:#f5c842!important;font-weight:700;">✦ Luxe Villas &amp; Floors</a></li>
+          <li><a href="/about-us/">About GharKhojoNa</a></li>
+          <li><a href="/verification-process/">Verification Process</a></li>
+          <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-heading">Legal</div>
+        <ul class="footer-links">
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms/">Terms &amp; Disclaimer</a></li>
+          <li><a href="#" onclick="openAdminLogin();return false">Admin Login</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-heading">Property Alerts</div>
+        <form action="https://formspree.io/f/mvzlqlve" method="POST" style="display:flex;gap:6px">
+          <input type="hidden" name="_subject" value="Newsletter Alert Signup – GharKhojoNa">
+          <input type="email" name="email" required class="form-control" placeholder="Your email">
+          <button type="submit" class="btn-search px-3" style="width:auto;">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 GharKhojoNa – Ghaziabad (Rajnagar Extension &amp; Indirapuram). All rights reserved.</p>
+      <p><a href="mailto:webservices.mng@gmail.com">care@gharkhojona.com</a></p>
+    </div>
   </div>
 </footer>
 
+<!-- STICKY BOTTOM CTA -->
 <div class="sticky-bottom-cta" role="region" aria-label="Quick Contact Actions">
-  <a href="#contact" class="sbc-btn sbc-visit"><i class="bi bi-calendar-check-fill"></i>Book Visit</a>
-  <a href="tel:+919625027172" class="sbc-btn sbc-call"><i class="bi bi-telephone-fill"></i>Call Now</a>
-  <a href="https://wa.me/919625027172" target="_blank" rel="noopener" class="sbc-btn sbc-wa"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+  <span class="sbc-label">GharKhojoNa Ghaziabad</span>
+  <a href="#contact" class="sbc-btn sbc-visit"><i class="bi bi-calendar-check-fill"></i><span>Book Visit</span></a>
+  <a href="tel:+919625027172" class="sbc-btn sbc-call"><i class="bi bi-telephone-fill"></i><span>Call Now</span></a>
+  <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20am%20looking%20for%20a%20property%20in%20Ghaziabad." target="_blank" rel="noopener" class="sbc-btn sbc-wa"><i class="bi bi-whatsapp"></i><span>WhatsApp</span></a>
+</div>
+
+<!-- CHANNEL PARTNER DETAIL MODAL (#cpDetailModal - full uncropped banner view) -->
+<div id="cpDetailModal" role="dialog" aria-modal="true" onclick="if(event.target===this)closePartnerModal()">
+  <div class="gkn-cp-modal-card">
+    <div><img id="cpModalImg" src="assets/Rajnagar_extension.jpeg" alt="Channel Partner Banner" onerror="safeImgOnError(this, 'assets/Rajnagar_extension.jpeg')"></div>
+    <div class="p-4">
+      <div class="d-flex justify-content-between align-items-start gap-3">
+        <div>
+          <span class="badge bg-warning text-dark mb-2">Channel Partner</span>
+          <h3 id="cpModalTitle" style="font-family:'Playfair Display',serif;margin:0;"></h3>
+          <p id="cpModalSub" class="mt-2 mb-0" style="color:rgba(255,255,255,.78);"></p>
+        </div>
+        <button type="button" class="btn btn-sm btn-outline-light" onclick="closePartnerModal()">Close</button>
+      </div>
+      <div class="d-flex gap-2 flex-wrap mt-4">
+        <a id="cpModalWa" href="https://wa.me/919625027172" target="_blank" rel="noopener" class="btn btn-success fw-bold"><i class="bi bi-whatsapp me-1"></i>WhatsApp Desk</a>
+        <a href="tel:+919625027172" class="btn btn-warning fw-bold"><i class="bi bi-telephone-fill me-1"></i>Call +91 96250 27172</a>
+        <a id="cpModalFullImg" href="assets/Rajnagar_extension.jpeg" target="_blank" rel="noopener" class="btn btn-outline-light">Open Full Image</a>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- SHARE MODAL -->
-<div id="shareModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100450;align-items:center;justify-content:center;padding:16px;" onclick="if(event.target===this)closeShare()">
-  <div role="dialog" aria-label="Share this property" style="background:#fff;border-radius:16px;width:100%;max-width:420px;padding:20px;box-shadow:0 20px 60px rgba(0,0,0,.3);">
-    <div style="display:flex;align-items:center;gap:8px;">
-      <div style="font-weight:700;font-size:1.02rem;"><i class="bi bi-share-fill" style="color:var(--primary);"></i> Share this property</div>
-      <button onclick="closeShare()" aria-label="Close" style="margin-left:auto;background:none;border:none;font-size:1.1rem;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
+<div id="shareModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:100200;align-items:center;justify-content:center;padding:16px;" onclick="if(event.target===this)closeShare()">
+  <div style="background:#fff;border-radius:16px;width:100%;max-width:400px;padding:20px;">
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <strong><i class="bi bi-share-fill text-primary me-1"></i>Share this property</strong>
+      <button onclick="closeShare()" class="btn btn-sm btn-light"><i class="bi bi-x-lg"></i></button>
     </div>
-    <div id="shTitle" style="font-size:.84rem;color:var(--text-muted);margin:4px 0 12px;"></div>
-    <img id="shPreviewImg" src="assets/Rajnagar_extension.jpeg" alt="Property preview" style="width:100%;height:150px;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid var(--border);" onerror="this.onerror=null;this.src='assets/Rajnagar_extension.jpeg';">
-    <a id="shWa" class="sh-btn sh-wa" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Send on WhatsApp</a>
-    <div style="display:flex;gap:8px;margin-top:8px;">
-      <button type="button" id="shCopy" class="sh-btn"><i class="bi bi-link-45deg"></i> Copy details</button>
-      <a id="shMail" class="sh-btn"><i class="bi bi-envelope"></i> Email</a>
-      <button type="button" id="shMore" class="sh-btn" style="display:none;"><i class="bi bi-image"></i> Share photo</button>
+    <div id="shTitle" class="small text-muted mb-3"></div>
+    <a id="shWa" class="sh-btn sh-wa mb-2" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> Send on WhatsApp</a>
+    <div class="d-flex gap-2 mb-2">
+      <button type="button" id="shCopy" class="sh-btn"><i class="bi bi-link-45deg"></i> Copy link</button>
+      <button type="button" id="shNativeShare" class="sh-btn"><i class="bi bi-share"></i> Share + Photo</button>
     </div>
-    <input id="shLink" readonly onclick="this.select()" aria-label="Property link" style="width:100%;margin-top:10px;border:1.5px solid var(--border);border-radius:8px;padding:8px 10px;font-size:.76rem;">
+    <input id="shLink" readonly class="form-control form-control-sm">
   </div>
 </div>
 
-<!-- ZOOM-IN PROJECT DETAIL MODAL -->
-<div class="gkn-cp-modal-ov" id="cpDetailModal" role="dialog" aria-modal="true" onclick="if(event.target===this)closeCpModal()">
-  <div class="gkn-cp-modal-card">
-    <div style="position:relative;height:230px;background:#181410;">
-      <img id="cpModalImg" src="assets/Rajnagar_extension.jpeg" alt="Project preview" style="width:100%;height:100%;object-fit:cover;display:block;">
-      <button type="button" onclick="closeCpModal()" aria-label="Close" style="position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(24,20,16,.8);color:#fff;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
+<!-- ADMIN LOGIN MODAL -->
+<div id="adminLoginModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:99000;align-items:center;justify-content:center;">
+  <div style="background:#fff;border-radius:16px;width:100%;max-width:380px;margin:16px;overflow:hidden;">
+    <div style="background:var(--primary);padding:18px 22px;color:#fff;display:flex;justify-content:space-between;align-items:center;">
+      <strong><i class="bi bi-shield-lock-fill me-2"></i>Admin Login</strong>
+      <button onclick="closeAdminLogin()" style="background:none;border:none;color:#fff;font-size:1.1rem;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div style="padding:24px;">
+      <div id="loginError" style="display:none;background:#fde8e8;color:#c0392b;border-radius:8px;padding:10px;font-size:.84rem;margin-bottom:12px;"></div>
+      <input type="text" id="adminUserInput" placeholder="Username" class="form-control mb-3">
+      <input type="password" id="adminPwInput" placeholder="Password" class="form-control mb-3" onkeydown="if(event.key==='Enter')doAdminLogin()">
+      <button id="adminLoginBtn" onclick="doAdminLogin()" class="btn-search py-2">Login to Admin Panel</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN PANEL OVERLAY -->
+<div id="adminPanel" style="display:none;position:fixed;inset:0;z-index:98000;background:var(--surface);overflow-y:auto;">
+  <div style="background:#fff;border-bottom:1px solid var(--border);padding:13px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;gap:12px;flex-wrap:wrap;">
+    <div style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--primary);">GharKhojoNa Admin Panel</div>
+    <div class="d-flex gap-2 flex-wrap">
+      <button onclick="openPropModal()" class="btn btn-sm btn-primary">+ Add Property</button>
+      <button onclick="resetPartnersToChannel()" class="btn btn-sm btn-outline-dark">Reset to Channel Partners</button>
+      <button onclick="syncPartnerSettingsToSheet()" class="btn btn-sm btn-outline-success">Sync Channel Settings</button>
+      <button onclick="closeAdminPanel()" class="btn btn-sm btn-outline-secondary">View Website</button>
+      <button onclick="doLogout()" class="btn btn-sm btn-outline-danger">Logout</button>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:20px auto;padding:0 20px;">
+    <div class="card border-0 shadow-sm mb-4">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+          <h5 class="mb-0 fw-bold"><i class="bi bi-sliders me-2 text-primary"></i>Channel Partner Controls</h5>
+          <span class="badge bg-light text-dark border" id="partnerCfgStatus">Local + Sheet Sync</span>
+        </div>
+        <div class="row g-2 mb-4" id="partnerToggleList"></div>
+        <hr>
+        <h6 class="fw-bold mb-2">Add New Channel Partner</h6>
+        <div class="row g-2">
+          <div class="col-md-3"><input type="text" id="npName" class="form-control form-control-sm" placeholder="Channel Partner Name"></div>
+          <div class="col-md-3"><input type="text" id="npTagline" class="form-control form-control-sm" placeholder="e.g. Channel Partner · Rajnagar Extension"></div>
+          <div class="col-md-4"><input type="text" id="npImg" class="form-control form-control-sm" placeholder="Banner Image URL (optional)"></div>
+          <div class="col-md-2"><button type="button" onclick="addPartnerBanner()" class="btn btn-sm btn-dark w-100 fw-bold">Add Partner</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col"><div class="p-3 bg-white rounded-3 border"><div class="small text-muted">Residential</div><div class="fs-4 fw-bold" id="statRes">0</div></div></div>
+      <div class="col"><div class="p-3 bg-white rounded-3 border"><div class="small text-muted">Commercial</div><div class="fs-4 fw-bold" id="statComm">0</div></div></div>
+      <div class="col"><div class="p-3 rounded-3 border" style="background:#14120f;color:#f5c842;"><div class="small">✦ Luxe</div><div class="fs-4 fw-bold" id="statLuxe">0</div></div></div>
+      <div class="col"><div class="p-3 bg-white rounded-3 border"><div class="small text-muted">For Sale</div><div class="fs-4 fw-bold" id="statBuy">0</div></div></div>
+      <div class="col"><div class="p-3 bg-white rounded-3 border"><div class="small text-muted">For Rent</div><div class="fs-4 fw-bold" id="statRent">0</div></div></div>
+    </div>
+
+    <div class="card border-0 shadow-sm">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+          <h5 class="mb-0 fw-bold">All Properties</h5>
+          <div class="d-flex gap-2">
+            <input type="text" id="adminSearch" class="form-control form-control-sm" placeholder="Search..." oninput="renderAdminTable()">
+            <select id="adminFilter" class="form-select form-select-sm" onchange="renderAdminTable()">
+              <option value="all">All Types</option>
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="luxe">✦ Luxe (Villa / Luxury Floor)</option>
+              <option value="buy">For Sale</option>
+              <option value="rent">For Rent</option>
+              <option value="new">New Launch</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-sm align-middle">
+            <thead><tr><th>Photo</th><th>Property</th><th>Price</th><th>Type</th><th>Category</th><th>Actions</th></tr></thead>
+            <tbody id="adminTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADD / EDIT PROPERTY MODAL -->
+<div id="propModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:99500;overflow-y:auto;padding:16px;align-items:flex-start;justify-content:center;">
+  <div style="background:#fff;border-radius:15px;width:100%;max-width:700px;margin:auto;overflow:hidden;">
+    <div style="background:var(--primary);padding:16px 22px;color:#fff;display:flex;justify-content:space-between;align-items:center;">
+      <h3 id="modalTitle" style="font-family:'Playfair Display',serif;font-size:1.1rem;margin:0;">Add New Property</h3>
+      <button onclick="closePropModal()" style="background:none;border:none;color:#fff;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
     </div>
     <div style="padding:22px;">
-      <div id="cpModalDev" style="font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--primary-dark);"></div>
-      <h3 id="cpModalTitle" style="font-family:'Playfair Display',serif;margin:4px 0 8px;"></h3>
-      <p id="cpModalNote" style="font-size:.9rem;color:#4a4139;margin-bottom:12px;"></p>
-      <div id="cpModalConfigs" style="font-size:.85rem;font-weight:700;margin-bottom:10px;"></div>
-      <ul id="cpModalHighlights" style="padding-left:18px;font-size:.85rem;color:#3f3831;margin-bottom:12px;"></ul>
-      <div id="cpModalRera" style="background:#fff9eb;border:1px solid #f0d799;border-radius:10px;padding:10px 12px;font-size:.78rem;color:#664909;margin-bottom:14px;"></div>
-      <div class="d-flex gap-2 flex-wrap">
-        <a id="cpModalWa" href="https://wa.me/919625027172" target="_blank" rel="noopener" class="gkn-cp-btn-wa"><i class="bi bi-whatsapp"></i> WhatsApp Desk</a>
-        <a href="tel:+919625027172" class="gkn-cp-btn-det" style="text-decoration:none;"><i class="bi bi-telephone-fill"></i> Call Now</a>
-        <a id="cpModalPage" href="/luxe/" class="btn btn-outline-secondary btn-sm fw-bold">Open Page</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ADMIN MODAL (ADD NEW DEVELOPER / PARTNER LIVE) -->
-<div class="gkn-admin-ov" id="adminPartnerModal" role="dialog" aria-modal="true" onclick="if(event.target===this)closeAdminModal()">
-  <div class="gkn-admin-card">
-    <div style="background:var(--primary);color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;">
-      <strong><i class="bi bi-building-add me-2"></i>Add New Channel Partner / Developer</strong>
-      <button type="button" onclick="closeAdminModal()" style="background:rgba(255,255,255,.2);border:0;color:#fff;width:32px;height:32px;border-radius:6px;cursor:pointer;"><i class="bi bi-x-lg"></i></button>
-    </div>
-    <form id="addPartnerForm" style="padding:20px;" onsubmit="handleAddPartnerSubmit(event)">
+      <input type="hidden" id="eid">
       <div class="row g-3">
-        <div class="col-md-6">
-          <label class="form-label small fw-bold">Developer Name *</label>
-          <input type="text" id="npDevName" class="form-control" required placeholder="e.g. Apex Infra NCR">
-        </div>
-        <div class="col-md-6">
-          <label class="form-label small fw-bold">Project Name *</label>
-          <input type="text" id="npProjName" class="form-control" required placeholder="e.g. Apex Heights">
-        </div>
+        <div class="col-md-6"><label class="form-label small fw-bold">Title *</label><input type="text" id="fTitle" class="form-control"></div>
+        <div class="col-md-6"><label class="form-label small fw-bold">Price *</label><input type="text" id="fPrice" class="form-control"></div>
+        <div class="col-md-4"><label class="form-label small fw-bold">Location *</label><input type="text" id="fLoc" class="form-control"></div>
+        <div class="col-md-4"><label class="form-label small fw-bold">Society *</label><input type="text" id="fSociety" list="societyList" class="form-control"><datalist id="societyList"></datalist></div>
         <div class="col-md-4">
-          <label class="form-label small fw-bold">Category</label>
-          <select id="npCategory" class="form-select">
+          <label class="form-label small fw-bold">Type</label>
+          <select id="fType" class="form-select">
             <option value="residential">Residential</option>
             <option value="commercial">Commercial</option>
-            <option value="coming-soon">Coming Soon</option>
+            <option value="luxe">✦ Luxe (Villa / Luxury Floor)</option>
           </select>
         </div>
+        <div class="col-md-3"><label class="form-label small fw-bold">Category</label><select id="fCat" class="form-select"><option value="buy">For Sale</option><option value="rent">For Rent</option><option value="new">New Launch</option></select></div>
+        <div class="col-md-3"><label class="form-label small fw-bold">BHK</label><input type="text" id="fBhk" class="form-control"></div>
+        <div class="col-md-3"><label class="form-label small fw-bold">Area (sq.ft)</label><input type="text" id="fArea" class="form-control"></div>
+        <div class="col-md-3"><label class="form-label small fw-bold">Floor</label><input type="text" id="fFloor" class="form-control"></div>
+        <div class="col-md-8"><label class="form-label small fw-bold">Main Image URL</label><input type="url" id="fImg" class="form-control"></div>
         <div class="col-md-4">
-          <label class="form-label small fw-bold">Locality</label>
-          <input type="text" id="npLocality" class="form-control" value="Raj Nagar Extension, Ghaziabad">
+          <label class="form-label small fw-bold">Badge</label>
+          <select id="fBadge" class="form-select">
+            <option value="buy">For Sale</option><option value="rent">For Rent</option><option value="new">New Launch</option><option value="comm">Commercial</option><option value="luxe">✦ Luxe Exclusive</option>
+          </select>
         </div>
-        <div class="col-md-4">
-          <label class="form-label small fw-bold">UP-RERA / Status</label>
-          <input type="text" id="npRera" class="form-control" placeholder="Pending / UPRERA...">
-        </div>
-        <div class="col-md-6">
-          <label class="form-label small fw-bold">Configurations</label>
-          <input type="text" id="npConfigs" class="form-control" placeholder="3 & 4 BHK · Details on request">
-        </div>
-        <div class="col-md-6">
-          <label class="form-label small fw-bold">Banner Image Path / URL</label>
-          <input type="text" id="npImage" class="form-control" value="assets/atulyam-banner.png">
-        </div>
-        <div class="col-12">
-          <label class="form-label small fw-bold">Short Note</label>
-          <textarea id="npNote" class="form-control" rows="2" placeholder="Key highlights, towers, or launch notes..."></textarea>
-        </div>
-        <div class="col-12 d-flex justify-content-between align-items-center flex-wrap gap-2">
-          <small id="npStatus" class="text-muted">Shows immediately on this site &amp; tries live sync.</small>
-          <button type="submit" class="btn btn-primary fw-bold px-4">Add &amp; Show Live</button>
-        </div>
+        <div class="col-12"><label class="form-label small fw-bold">Description</label><textarea id="fDesc" rows="2" class="form-control"></textarea></div>
       </div>
-    </form>
+    </div>
+    <div style="padding:14px 22px;border-top:1px solid var(--border);display:flex;gap:8px;justify-content:flex-end;">
+      <button onclick="closePropModal()" class="btn btn-outline-secondary">Cancel</button>
+      <button onclick="saveProp()" id="saveBtn" class="btn btn-primary fw-bold">Save Property</button>
+    </div>
   </div>
 </div>
 
-<!-- GKN_CP_DATA_START -->
-<script id="gkn-cp-data" type="application/json">
-[
-  {
-    "id": "meghna-infra-developer",
-    "name": "Meghna Infra Developer",
-    "shortName": "Meghna Infra",
-    "initials": "MI",
-    "accentColor": "#8B3A1E",
-    "reraNote": "UPRERAPRJ777307/11/2026",
-    "projects": [
-      {
-        "name": "Atulyam Residency (Tulip & Lotus)",
-        "slug": "meghna-atulyam-residency",
-        "url": "/societies/meghna-atulyam-residency/",
-        "category": "residential",
-        "stageLabel": "New Launch",
-        "locality": "Raj Nagar Extension, Ghaziabad",
-        "configs": "3 BHK (1,800 sq.ft.) · 3 BHK+Study (2,050 sq.ft.) · 4 BHK+Dress (2,480 sq.ft.)",
-        "rera": "UPRERAPRJ777307/11/2026",
-        "note": "Luxury 3 & 4 BHK residences across Tulip & Lotus towers.",
-        "highlights": ["3 BHK & 4 BHK layouts", "Towers Tulip & Lotus", "UP-RERA listed"],
-        "image": "assets/atulyam-banner.png",
-        "shortTitle": "Atulyam Residency",
-        "waText": "Hello GharKhojoNa, please share details for Atulyam Residency in Raj Nagar Extension."
-      }
-    ]
-  },
-  {
-    "id": "anthem-yash-kirti",
-    "name": "Anthem Yash Kirti Infracity Pvt. Ltd.",
-    "shortName": "Anthem Yash Kirti",
-    "initials": "AY",
-    "accentColor": "#1E3A5F",
-    "reraNote": "UPRERAPRJ663959",
-    "projects": [
-      {
-        "name": "Kingdom Homes (Tower C)",
-        "slug": "kingdom-homes",
-        "url": "/societies/kingdom-homes/",
-        "category": "residential",
-        "stageLabel": "Preview",
-        "locality": "Raj Nagar Extension, Ghaziabad",
-        "configs": "2 BHK (1,020 sq.ft.) · 3 BHK (1,505–1,560 sq.ft.)",
-        "rera": "UPRERAPRJ663959",
-        "note": "GDA-approved low-density project.",
-        "highlights": ["6 flats per floor", "70% open green space"],
-        "image": "assets/kingdom-homes-banner.png",
-        "shortTitle": "Kingdom Homes",
-        "waText": "Hello GharKhojoNa, please share details for Kingdom Homes (Tower C)."
-      }
-    ]
-  },
-  {
-    "id": "arcforce-infrastructure",
-    "name": "M/S Arcforce Infrastructure Pvt. Ltd.",
-    "shortName": "Arcforce Infra",
-    "initials": "AI",
-    "accentColor": "#4A3768",
-    "reraNote": "Pending UP-RERA verification",
-    "projects": [
-      {
-        "name": "Entillia One (Chitect / Antillia Rigel)",
-        "slug": "entillia-one",
-        "url": "/commercial/entillia-one/",
-        "category": "commercial",
-        "stageLabel": "Preview",
-        "locality": "Commercial Corridor",
-        "configs": "Retail Shops (262–1,107 sq.ft.) · Studio Suites (655 sq.ft.)",
-        "rera": "Pending UP-RERA verification",
-        "note": "Mixed-use corner-plot commercial hub.",
-        "highlights": ["LGF, UGF & 1st floor retail", "Studio suites on upper floors"],
-        "image": "assets/entillia-one-banner.png",
-        "shortTitle": "Entillia One",
-        "waText": "Hello GharKhojoNa, please share details for Entillia One."
-      }
-    ]
-  },
-  {
-    "id": "gharkhojona-upcoming",
-    "name": "GharKhojoNa Mandate Desk",
-    "shortName": "Coming Soon",
-    "initials": "CS",
-    "accentColor": "#C8651B",
-    "reraNote": "RERA details on launch",
-    "projects": [
-      {
-        "name": "New Project — Coming Soon",
-        "slug": "coming-soon-project",
-        "url": "/luxe/",
-        "category": "coming-soon",
-        "stageLabel": "Coming Soon",
-        "locality": "Raj Nagar Extension & Ghaziabad NCR",
-        "configs": "Priority Pre-Launch EOI & Floor Plan Alerts",
-        "rera": "Pending launch filing",
-        "note": "Upcoming residential & Luxe mandate being onboarded. Join the priority list for early layout access.",
-        "highlights": ["Early-bird priority alerts", "Verified legal & RERA check on launch"],
-        "image": "assets/Rajnagar_extension.jpeg",
-        "shortTitle": "New Project (Coming Soon)",
-        "comingSoon": true,
-        "waText": "Hello GharKhojoNa, please add me to the priority list for your upcoming Coming Soon project in Ghaziabad."
-      }
-    ]
-  }
-]
-</script>
-<!-- GKN_CP_DATA_END -->
+<!-- 12s SESSION-GATED NO-REPEAT CHANNEL PARTNER POPUP -->
+<div class="gk-banner-popup-overlay" id="gkBannerPopup" role="dialog" aria-modal="true" aria-label="Featured Channel Partner Banner" onclick="if(event.target===this)closeBannerPopup()">
+  <div class="gk-banner-popup-card">
+    <button type="button" class="gk-banner-popup-close" onclick="closeBannerPopup()" aria-label="Close popup"><i class="bi bi-x-lg"></i></button>
+    <div class="gk-banner-popup-media"><img id="gkPopupImg" src="assets/atulyam-hero.jpg" alt="Featured Channel Partner" onerror="safeImgOnError(this, 'assets/Rajnagar_extension.jpeg')"></div>
+    <div class="gk-banner-popup-footer">
+      <div class="gk-popup-meta">
+        <div class="gk-popup-meta-title" id="gkPopupTitle">Atulyam Residency</div>
+        <div class="gk-popup-meta-sub" id="gkPopupSub">Verified Channel Partner · Rajnagar Extension</div>
+      </div>
+      <div class="gk-popup-actions">
+        <a href="tel:+919625027172" class="gk-popup-call-btn"><i class="bi bi-telephone-fill"></i> Call Now</a>
+        <a id="gkPopupWa" href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20would%20like%20details%20about%20the%20featured%20channel%20partner." target="_blank" rel="noopener" class="gk-popup-wa-btn"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
 
-<script>
-(function () {
-  const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGkht2SeK9sbfTAJBTNjsAup4G-Q2rlo-BS3NGd6wQ5fgHMvR/exec';
-  const WA_NUMBER = '919625027172';
-  const FALLBACK_IMG = 'assets/Rajnagar_extension.jpeg';
-  const CUSTOM_CP_KEY = 'gkn_cp_custom_v1';
-  const CFG_KEY = 'gkn_banner_cfg_v1';
-
-  let basePartners = [];
-  try { basePartners = JSON.parse(document.getElementById('gkn-cp-data').textContent || '[]'); } catch (_) {}
-
-  let customPartners = [];
-  try {
-    const saved = JSON.parse(localStorage.getItem(CUSTOM_CP_KEY) || '[]');
-    if (Array.isArray(saved)) customPartners = saved;
-  } catch (_) {}
-
-  let bannerCfg = { slider: true, popup: true, disabled: [] };
-  try {
-    const savedCfg = JSON.parse(localStorage.getItem(CFG_KEY) || 'null');
-    if (savedCfg && typeof savedCfg === 'object') {
-      bannerCfg = {
-        slider: savedCfg.slider !== false,
-        popup: savedCfg.popup !== false,
-        disabled: Array.isArray(savedCfg.disabled) ? savedCfg.disabled.map(String) : []
-      };
-    }
-  } catch (_) {}
-
-  let liveProps = [];
-  let activeFilter = 'all';
-  let selectedDevId = '';
-  let searchTerm = '';
-  let indexMap = new Map();
-
-  function allPartners() { return [...customPartners, ...basePartners]; }
-
-  function esc(v) {
-    return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  }
-
-  function safeUrl(u) {
-    const s = String(u || '').trim();
-    if (/^(https?:\/\/|\/(?!\/)|assets\/)/i.test(s)) return s;
-    return FALLBACK_IMG;
-  }
-
-  function propUrl(id) {
-    const base = /^https?:$/.test(location.protocol)
-      ? location.origin + location.pathname.replace(/index\.html$/, '')
-      : 'https://www.gharkhojona.com/';
-    return base + '?p=' + encodeURIComponent(id);
-  }
-
-  function rebuildIndex() {
-    indexMap = new Map();
-    allPartners().forEach(d => {
-      (d.projects || []).forEach(p => {
-        indexMap.set(p.slug || p.name, { d, p });
-      });
-    });
-  }
-
-  function renderMarquee() {
-    const marquee = document.getElementById('cpBannerSlider');
-    const track = document.getElementById('cpMarqueeTrack');
-    if (!marquee || !track) return;
-
-    const disabledSet = new Set(bannerCfg.disabled || []);
-    const items = [];
-    allPartners().forEach(d => {
-      (d.projects || []).forEach(p => {
-        const key = p.slug || p.name;
-        if (!disabledSet.has(key)) items.push({ d, p, key });
-      });
-    });
-
-    const show = bannerCfg.slider !== false && items.length > 0;
-    marquee.style.display = show ? '' : 'none';
-    if (!show) return;
-
-    const looped = items.length > 1 ? [...items, ...items] : items;
-    track.innerHTML = looped.map(item => {
-      const { d, p, key } = item;
-      if (p.comingSoon || p.category === 'coming-soon') {
-        return `
-          <div class="gkn-cp-tile gkn-cp-tile-coming" role="button" tabindex="0" data-cp-zoom="${esc(key)}">
-            <span class="gkn-cp-tile-badge">COMING SOON</span>
-            <div class="gkn-cp-tile-coming-title">${esc(p.name)}</div>
-            <div class="gkn-cp-tile-coming-sub">${esc(p.locality)} · Tap for EOI</div>
-          </div>`;
-      }
-      return `
-        <div class="gkn-cp-tile" role="button" tabindex="0" data-cp-zoom="${esc(key)}">
-          <img src="${esc(safeUrl(p.image))}" alt="${esc(p.name)}" loading="eager" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
-          <span class="gkn-cp-tile-badge">${esc(p.stageLabel || d.shortName)}</span>
-        </div>`;
-    }).join('');
-  }
-
-  function renderRibbonAndStrip() {
-    const ribbon = document.getElementById('cpRibbonList');
-    const strip = document.getElementById('cpDevStrip');
-    const disabledSet = new Set(bannerCfg.disabled || []);
-    const partners = allPartners();
-
-    if (ribbon) {
-      const items = [];
-      partners.forEach(d => (d.projects || []).forEach(p => {
-        const key = p.slug || p.name;
-        if (!disabledSet.has(key)) items.push({ d, p, key });
-      }));
-      ribbon.innerHTML = items.map(item => `
-        <button type="button" class="gkn-cp-ribbon-item" data-cp-zoom="${esc(item.key)}">
-          <span class="gkn-cp-ribbon-dot" style="background:${esc(item.d.accentColor || '#c8651b')}"></span>
-          <span>${esc(item.p.shortTitle || item.p.name)}</span>
-        </button>
-      `).join('');
-    }
-
-    if (strip) {
-      strip.innerHTML = partners.map(d => `
-        <button type="button" class="gkn-cp-strip-pill${selectedDevId === d.id ? ' is-selected' : ''}" onclick="selectDeveloper('${esc(d.id)}')">
-          <span class="gkn-cp-mini-mono" style="background:${esc(d.accentColor || '#c8651b')}">${esc(d.initials || 'CP')}</span>
-          <span>${esc(d.shortName || d.name)}</span>
-        </button>
-      `).join('');
-    }
-  }
-
-  function renderCards() {
-    const mount = document.getElementById('cpMount');
-    if (!mount) return;
-    const rows = [];
-    allPartners().forEach(d => {
-      if (selectedDevId && d.id !== selectedDevId) return;
-      (d.projects || []).forEach(p => {
-        if (activeFilter !== 'all' && p.category !== activeFilter) return;
-        const hay = `${d.name} ${p.name} ${p.locality} ${p.configs}`.toLowerCase();
-        if (searchTerm && !hay.includes(searchTerm.toLowerCase())) return;
-        rows.push({ d, p, key: p.slug || p.name });
-      });
-    });
-
-    if (!rows.length) {
-      mount.innerHTML = '<div class="text-center py-4 text-muted">No matching partner projects.</div>';
-      return;
-    }
-
-    mount.innerHTML = rows.map(({ d, p, key }) => {
-      const wa = encodeURIComponent(p.waText || `Hello GharKhojoNa, please share details for ${p.name} (${d.name}).`);
-      return `
-        <article class="gkn-cp-card" data-cp-zoom="${esc(key)}">
-          <div class="gkn-cp-card-media">
-            <img src="${esc(safeUrl(p.image))}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
-            <span class="gkn-cp-tile-badge">${esc(p.stageLabel || 'Partner')}</span>
-          </div>
-          <div class="gkn-cp-card-body">
-            <div class="gkn-cp-devtag">${esc(d.shortName || d.name)}</div>
-            <h3 class="gkn-cp-card-title">${esc(p.name)}</h3>
-            <div class="gkn-cp-card-meta">${esc(p.locality)} · ${esc(p.configs)}</div>
-            <div class="gkn-cp-card-actions">
-              <button type="button" class="gkn-cp-btn-det" data-cp-zoom="${esc(key)}">Details</button>
-              <a href="https://wa.me/${WA_NUMBER}?text=${wa}" target="_blank" rel="noopener" class="gkn-cp-btn-wa" onclick="event.stopPropagation()"><i class="bi bi-whatsapp"></i> WhatsApp</a>
-            </div>
-          </div>
-        </article>`;
-    }).join('');
-  }
-
-  function renderAllPartnersUI() {
-    rebuildIndex();
-    renderMarquee();
-    renderRibbonAndStrip();
-    renderCards();
-  }
-
-  window.selectDeveloper = function (id) {
-    selectedDevId = selectedDevId === id ? '' : id;
-    renderRibbonAndStrip();
-    renderCards();
-  };
-
-  window.openCpModal = function (key) {
-    const entry = indexMap.get(key);
-    const modal = document.getElementById('cpDetailModal');
-    if (!entry || !modal) return;
-    const { d, p } = entry;
-    document.getElementById('cpModalImg').src = safeUrl(p.image);
-    document.getElementById('cpModalDev').textContent = d.name;
-    document.getElementById('cpModalTitle').textContent = p.name;
-    document.getElementById('cpModalNote').textContent = p.note || '';
-    document.getElementById('cpModalConfigs').textContent = p.configs ? `Configurations: ${p.configs}` : '';
-    document.getElementById('cpModalHighlights').innerHTML = (p.highlights || []).map(h => `<li>${esc(h)}</li>`).join('');
-    document.getElementById('cpModalRera').textContent = `UP-RERA / Status: ${p.rera || d.reraNote || 'Verify on up-rera.in'}`;
-    document.getElementById('cpModalWa').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(p.waText || `Hello GharKhojoNa, details for ${p.name}`)}`;
-    document.getElementById('cpModalPage').href = p.url || '/luxe/';
-    requestAnimationFrame(() => modal.classList.add('is-open'));
-    document.body.style.overflow = 'hidden';
-  };
-
-  window.closeCpModal = function () {
-    const modal = document.getElementById('cpDetailModal');
-    if (!modal) return;
-    modal.classList.remove('is-open');
-    document.body.style.overflow = '';
-  };
-
-  window.openAdminModal = function () {
-    const m = document.getElementById('adminPartnerModal');
-    if (m) { m.classList.add('is-open'); document.body.style.overflow = 'hidden'; }
-  };
-
-  window.closeAdminModal = function () {
-    const m = document.getElementById('adminPartnerModal');
-    if (m) { m.classList.remove('is-open'); document.body.style.overflow = ''; }
-  };
-
-  window.closeShare = function () {
-    const m = document.getElementById('shareModal');
-    if (m) m.style.display = 'none';
-  };
-
-  window.shareProp = function (id) {
-    const p = liveProps.find(x => String(x.id) === String(id));
-    if (!p) return;
-
-    const url = propUrl(p.id);
-    const rawImg = safeUrl(p.img);
-    const mainImg = /^https?:\/\//i.test(rawImg) ? rawImg : (location.origin + '/' + rawImg.replace(/^\//, ''));
-    const title = p.title || 'Verified Property';
-
-    const lines = [
-      '🏠 *' + title + '*',
-      p.society ? '🏢 Society: ' + p.society : '',
-      p.loc ? '📍 ' + p.loc : '',
-      p.price ? '💰 ' + p.price : '',
-      (p.bhk || p.area) ? '📐 ' + [p.bhk, p.area ? p.area + ' sq.ft' : ''].filter(Boolean).join(' · ') : '',
-      p.desc ? '📝 ' + String(p.desc).slice(0, 180) : '',
-      '🖼️ Photo: ' + mainImg,
-      '🔗 Link: ' + url,
-      '— GharKhojoNa (+91 96250 27172)'
-    ].filter(Boolean);
-    const text = lines.join('\n');
-
-    document.getElementById('shTitle').textContent = title;
-    document.getElementById('shPreviewImg').src = safeUrl(p.img);
-    document.getElementById('shLink').value = url;
-    document.getElementById('shWa').href = 'https://wa.me/?text=' + encodeURIComponent(text);
-    document.getElementById('shMail').href =
-      'mailto:?subject=' + encodeURIComponent(title + ' — GharKhojoNa') +
-      '&body=' + encodeURIComponent(text);
-    document.getElementById('shCopy').onclick = () => {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text);
-      }
-    };
-
-    const moreBtn = document.getElementById('shMore');
-    if (moreBtn && navigator.share) {
-      moreBtn.style.display = 'inline-flex';
-      moreBtn.onclick = async () => {
-        try {
-          const resp = await fetch(mainImg, { mode: 'cors' });
-          const blob = await resp.blob();
-          const ext = (blob.type && blob.type.includes('png')) ? 'png' : 'jpg';
-          const file = new File([blob], 'property.' + ext, { type: blob.type || 'image/jpeg' });
-          if (navigator.canShare && navigator.canShare({ files: [file] })) {
-            await navigator.share({ title, text, url, files: [file] });
-            return;
-          }
-        } catch (_) {}
-        try { await navigator.share({ title, text, url }); } catch (_) {}
-      };
-    } else if (moreBtn) {
-      moreBtn.style.display = 'none';
-    }
-
-    document.getElementById('shareModal').style.display = 'flex';
-  };
-
-  window.handleAddPartnerSubmit = async function (e) {
-    e.preventDefault();
-    const devName = document.getElementById('npDevName').value.trim();
-    const projName = document.getElementById('npProjName').value.trim();
-    const category = document.getElementById('npCategory').value;
-    const locality = document.getElementById('npLocality').value.trim() || 'Ghaziabad';
-    const rera = document.getElementById('npRera').value.trim() || 'Pending confirmation';
-    const configs = document.getElementById('npConfigs').value.trim() || 'Details on request';
-    const image = document.getElementById('npImage').value.trim() || FALLBACK_IMG;
-    const note = document.getElementById('npNote').value.trim() || 'New developer mandate added via Admin.';
-
-    const slug = (devName + '-' + projName).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + Date.now().toString().slice(-4);
-    const initials = devName.split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase() || 'CP';
-
-    const partnerObj = {
-      id: 'custom-' + Date.now(),
-      name: devName,
-      shortName: devName,
-      initials,
-      accentColor: '#c8651b',
-      reraNote: rera,
-      projects: [{
-        name: projName,
-        slug,
-        url: '/luxe/',
-        category,
-        stageLabel: category === 'coming-soon' ? 'Coming Soon' : 'New Launch',
-        locality,
-        configs,
-        rera,
-        note,
-        highlights: [configs, locality],
-        image,
-        shortTitle: projName,
-        comingSoon: category === 'coming-soon',
-        waText: `Hello GharKhojoNa, please share details for ${projName} by ${devName}.`
-      }]
-    };
-
-    customPartners.unshift(partnerObj);
-    try { localStorage.setItem(CUSTOM_CP_KEY, JSON.stringify(customPartners)); } catch (_) {}
-    renderAllPartnersUI();
-    document.getElementById('addPartnerForm').reset();
-    closeAdminModal();
-
-    try {
-      await fetch(SHEET_URL, {
-        method: 'POST',
-        body: JSON.stringify({ action: 'savePartner', partner: partnerObj })
-      });
-    } catch (_) {}
-  };
-
-  document.addEventListener('click', function (e) {
-    const target = e.target.closest('[data-cp-zoom]');
-    if (!target) return;
-    const key = target.getAttribute('data-cp-zoom');
-    if (!indexMap.has(key)) return;
-    e.preventDefault();
-    target.classList.add('is-zooming');
-    setTimeout(() => {
-      target.classList.remove('is-zooming');
-      window.openCpModal(key);
-    }, 150);
-  });
-
-  document.querySelectorAll('[data-cp-filter]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      activeFilter = btn.dataset.cpFilter;
-      document.querySelectorAll('[data-cp-filter]').forEach(b => b.classList.toggle('is-active', b === btn));
-      renderCards();
-    });
-  });
-
-  const searchEl = document.getElementById('cpSearchInput');
-  if (searchEl) {
-    searchEl.addEventListener('input', () => {
-      searchTerm = searchEl.value.trim();
-      renderCards();
-    });
-  }
-
-  const seeMoreBtn = document.getElementById('cpSeeMoreBtn');
-  if (seeMoreBtn) {
-    seeMoreBtn.addEventListener('click', () => {
-      const luxe = document.getElementById('luxe');
-      if (luxe) luxe.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  }
-
-  window.updateBudget = function (val) {
-    const lakh = Math.round(10 + (parseInt(val, 10) / 100) * 490);
-    document.getElementById('budgetDisplay').textContent = lakh >= 100 ? ('₹' + (lakh / 100).toFixed(2).replace(/\.?0+$/, '') + ' Cr') : ('₹' + lakh + ' Lakh');
-  };
-  window.scrollToListings = function () {
-    document.getElementById('listings')?.scrollIntoView({ behavior: 'smooth' });
-  };
-  window.runGkCalc = function () {
-    const priceL = parseFloat(document.getElementById('calcPrice')?.value || 65);
-    const loanPct = parseFloat(document.getElementById('calcLoanPct')?.value || 80);
-    const buyer = document.getElementById('calcBuyer')?.value || 'male';
-    const priceRs = priceL * 100000;
-    document.getElementById('calcPriceLbl').textContent = '₹' + priceL + ' Lakh';
-    const principal = priceRs * (loanPct / 100);
-    let emi = 0;
-    if (principal > 0) {
-      const r = (8.5 / 12) / 100, n = 240;
-      emi = Math.round((principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1));
-    }
-    let stamp = priceRs * 0.07;
-    if (buyer === 'female') stamp -= Math.min(priceRs, 1000000) * 0.01;
-    const reg = priceRs * 0.01;
-    document.getElementById('outEmi').textContent = emi ? ('₹' + emi.toLocaleString('en-IN') + '/mo') : '₹0 (No Loan)';
-    document.getElementById('outStamp').textContent = '₹' + (stamp / 100000).toFixed(2) + ' Lakh';
-    document.getElementById('outTotalGov').textContent = '₹' + ((stamp + reg) / 100000).toFixed(2) + ' Lakh';
-  };
-
-  function badgeClass(p) {
-    if (p.type === 'luxe' || p.badge === 'luxe') return 'badge-luxe';
-    if (p.type === 'commercial' || p.badge === 'comm') return 'badge-comm';
-    if (p.cat === 'rent' || p.badge === 'rent') return 'badge-rent';
-    if (p.cat === 'new' || p.badge === 'new') return 'badge-new';
-    return 'badge-buy';
-  }
-
-  function renderCard(p, isLuxe) {
-    const id = p.id || ('prop-' + Math.random().toString(36).slice(2, 8));
-    const title = p.title || 'Verified Property';
-    const price = p.price || 'On Request';
-    const loc = p.loc || p.society || 'Ghaziabad';
-    const desc = p.desc ? `<div class="prop-desc">${esc(p.desc)}</div>` : '';
-    const meta = [
-      p.bhk ? `<span><i class="bi bi-door-open"></i> ${esc(p.bhk)}</span>` : '',
-      p.area ? `<span><i class="bi bi-arrows-fullscreen"></i> ${esc(p.area)} sq.ft</span>` : '',
-      p.floor ? `<span><i class="bi bi-layers"></i> ${esc(p.floor)}</span>` : ''
-    ].filter(Boolean).join('');
-    const waMsg = encodeURIComponent(`Hello GharKhojoNa, I want details for ${title} (${price}) in ${loc}.`);
-
-    return `
-      <div class="col-6 col-md-4 col-xl-3">
-        <div class="prop-card${isLuxe ? ' prop-card-luxe' : ''}">
-          <div class="prop-img-wrap">
-            <img src="${esc(safeUrl(p.img))}" alt="${esc(title)}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
-            <span class="prop-badge ${badgeClass(p)}">${esc(isLuxe ? 'Luxe' : (p.badge || p.cat || 'Verified'))}</span>
-            ${p.society ? `<span class="prop-cat-tag">${esc(p.society)}</span>` : ''}
-          </div>
-          <div class="prop-body">
-            <div class="prop-price">${esc(price)}</div>
-            <div class="prop-title">${esc(title)}</div>
-            <div class="prop-location"><i class="bi bi-geo-alt-fill"></i> ${esc(loc)}</div>
-            ${desc}
-          </div>
-          <div class="prop-footer">
-            ${meta}
-            <button type="button" class="prop-share" onclick="event.stopPropagation();shareProp('${esc(id)}')" aria-label="Share ${esc(title)}"><i class="bi bi-share-fill"></i> Share</button>
-          </div>
-          <a class="prop-wa" href="https://wa.me/${WA_NUMBER}?text=${waMsg}" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
-        </div>
-      </div>`;
-  }
-
-  async function hydrateLiveListings() {
-    const resGrid = document.getElementById('resGrid');
-    const commGrid = document.getElementById('commGrid');
-    const luxeGrid = document.getElementById('luxeGrid');
-
-    try {
-      const r = await fetch(SHEET_URL + '?action=get', { cache: 'no-store' });
-      const items = await r.json();
-      if (Array.isArray(items) && items.length) {
-        liveProps = items
-          .filter(p => ['active', 'sold', 'rented'].includes(p.status || 'active'))
-          .map((p, i) => ({ ...p, id: p.id || ('sheet_' + i) }));
-        const res = liveProps.filter(p => p.type === 'residential');
-        const comm = liveProps.filter(p => p.type === 'commercial');
-        const luxe = liveProps.filter(p => p.type === 'luxe' || p.badge === 'luxe');
-        if (resGrid) resGrid.innerHTML = res.slice(0, 8).map(p => renderCard(p, false)).join('');
-        if (commGrid) commGrid.innerHTML = comm.slice(0, 8).map(p => renderCard(p, false)).join('');
-        if (luxeGrid) {
-          luxeGrid.innerHTML = luxe.length
-            ? luxe.slice(0, 8).map(p => renderCard(p, true)).join('')
-            : renderCard({ id: 'luxe-fallback', title: '4 BHK Stilt Luxury Builder Floor', price: 'On Request', loc: 'Raj Nagar Extension & Indirapuram', desc: 'Private lift, wide balconies, and gated security available on request.', bhk: '4 BHK+' }, true);
-        }
-        return;
-      }
-    } catch (_) {}
-
-    liveProps = [
-      { id: 'fb-res-1', title: '3 BHK Verified Flat – KW Srishti', price: '₹78 Lakh', loc: 'Raj Nagar Extension', desc: 'Ready-to-move society residence with park facing view.', bhk: '3 BHK', area: '1,450', img: FALLBACK_IMG },
-      { id: 'fb-comm-1', title: 'High Street Retail Unit – KW Delhi 6', price: '₹65 Lakh', loc: 'Raj Nagar Extension', desc: 'Footfall-driven retail space near main entry.', area: '420', img: FALLBACK_IMG },
-      { id: 'fb-luxe-1', title: 'Independent Villa & Luxury Floor', price: 'On Request', loc: 'Raj Nagar Extension & Indirapuram', desc: 'Private collection villas and floors with concierge desk.', bhk: '4 BHK+', img: FALLBACK_IMG }
-    ];
-    if (resGrid) resGrid.innerHTML = renderCard(liveProps[0], false);
-    if (commGrid) commGrid.innerHTML = renderCard(liveProps[1], false);
-    if (luxeGrid) luxeGrid.innerHTML = renderCard(liveProps[2], true);
-  }
-
-  fetch(SHEET_URL + '?action=getSettings', { cache: 'no-store' })
-    .then(r => r.json())
-    .then(data => {
-      if (data && data.ok && data.settings) {
-        bannerCfg = {
-          slider: data.settings.slider !== false,
-          popup: data.settings.popup !== false,
-          disabled: Array.isArray(data.settings.disabled) ? data.settings.disabled.map(String) : []
-        };
-        try { localStorage.setItem(CFG_KEY, JSON.stringify(bannerCfg)); } catch (_) {}
-        renderAllPartnersUI();
-      }
-    })
-    .catch(() => {});
-
-  const leadForm = document.getElementById('lead-form');
-  if (leadForm) {
-    leadForm.addEventListener('submit', async e => {
-      e.preventDefault();
-      const btn = document.getElementById('submit-btn');
-      btn.disabled = true;
-      try {
-        const res = await fetch(leadForm.action, { method: 'POST', body: new FormData(leadForm), headers: { Accept: 'application/json' } });
-        if (res.ok) { leadForm.style.display = 'none'; document.getElementById('form-success').style.display = 'block'; }
-      } finally { btn.disabled = false; }
-    });
-  }
-
-  renderAllPartnersUI();
-  runGkCalc();
-  hydrateLiveListings();
-})();
-</script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGkht2SeK9sbfTAJBTNjsAup4G-Q2rlo-BS3NGd6wQ5fgHMvR/exec';
+const FALLBACK_IMG = 'assets/Rajnagar_extension.jpeg';
+const BANNER_CFG_KEY = 'gkn_banner_cfg_v1';
+const POPUP_LAST_KEY = 'gkn_popup_last_cp_v1';
+const PARTNER_CFG_VERSION = 4;
+const PUBLIC_STATUSES = ['active', 'sold', 'rented'];
+
+const SOCIETIES_RES = [
+  'KW Srishti','SG Grand Rajnagar Extension','SCC Sapphire Rajnagar Extn.','MCC Signature Heights','River Heights',
+  'Ajnara Integrity','Ajnara Fragrance','VVIP Addresses','VVIP Mangal','Charms Castle','Charms County',
+  'SVP Gulmohur Garden','Uninav Heights','Uninav Residena','Vasu Fortune Residency','Techman Moti Residency',
+  'Mahagun Puram','Migsun Roof','Migsun Migente','JKG Palm Resort','KDP Grand Savanna','LR Bluemoon Homes',
+  'Nilaya Greens','Proview Officer City','Gaurs Cascades','Mittal Rajnagar Residency','Meghna Atulyam Residency',
+  'T&T Atlas','SG Orchard','SG Vista','SCC Blossom','Uninav Eden','Addela Palm Resort','VVIP Nest','VVIP Namah',
+  'Windsor Majesty','Migsun Atharva','Eureka Diya Greencity','LandCraft MetroHomes','Baba Kailasha Estate',
+  'Indus Palm Drive','Homfix Brookside Valley','Ascent Laxmi Villas','MNG Smart Villa','Planet Royal Green City',
+  'Jagdishpuram Grand Homz','Aamra Nivaasa','Harnandipuram Township','SKA Siddharth Vihar','AU Siddharth Vihar'
+];
+const SOCIETIES_COMM = [
+  'KW Delhi 6 Mall','VVIP Style Mall','The Great Northern Bazaar (GNB Mall)','City Centre Raj Nagar Extension',
+  'ANSA City Center','Charms 58 High Street','AVS City Palace','Himalaya City Center Gold','Ajnara Fragrance Walk',
+  'Migsun Roof Commercial','AVS City Square','JKB Commercial Hub','Grand Home Commercial','KDMG Central Point',
+  'Himalaya City Center','SVP Anandam Square','Shrinath The Grand Emporio','GKY Gold Square','Jyotisuper The Hub',
+  'Progressive Bluemoon Central','Global City Walk','Spacetech Spotlite The Mall Of Joy','MNG Smart I',
+  'Nakshatr AVS High Street','Shivoy High Street','Grace World'
+];
+
+function populateSocietySelectors() {
+  const sSel = document.getElementById('societySelect');
+  const cSel = document.getElementById('contactSocietySelect');
+  const dl = document.getElementById('societyList');
+  const buildOpts = (sel) => {
+    if (!sel) return;
+    sel.innerHTML = '<option value="">Select Society / Area</option>' +
+      '<optgroup label="Residential">' + SOCIETIES_RES.map(n => `<option>${n}</option>`).join('') + '</optgroup>' +
+      '<optgroup label="Commercial">' + SOCIETIES_COMM.map(n => `<option>${n}</option>`).join('') + '</optgroup>';
+  };
+  buildOpts(sSel); buildOpts(cSel);
+  if (dl) dl.innerHTML = SOCIETIES_RES.concat(SOCIETIES_COMM).map(n => `<option value="${n}"></option>`).join('');
+}
+
+/* Channel Partners Only (update img paths or add/toggle in Admin Panel) */
+const DEFAULT_PARTNERS = [
+  { id: 'atulyam-cp', name: 'Atulyam Residency', tagline: 'Channel Partner · Rajnagar Extension', img: 'assets/atulyam-hero.jpg', enabled: true },
+  { id: 'entilliea-cp', name: 'Entilliea', tagline: 'Channel Partner · Ghaziabad', img: 'assets/entilliea-hero.jpg', enabled: true },
+  { id: 'cp-coming-soon', name: 'Coming Soon', tagline: 'More Channel Partners Joining', img: 'assets/Rajnagar_extension.jpeg', enabled: true, isPlaceholder: true }
+];
+
+let _props = [];
+let _adminAuth = null;
+let _partnerCfg = loadPartnerCfg();
+
+function safeImgOnError(img, fallback) {
+  if (img.dataset.fbDone) { img.style.display = 'none'; return; }
+  img.dataset.fbDone = '1';
+  img.src = fallback || FALLBACK_IMG;
+}
+
+function loadPartnerCfg() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(BANNER_CFG_KEY) || 'null');
+    if (raw && raw.version === PARTNER_CFG_VERSION && Array.isArray(raw.banners) && raw.banners.length) {
+      return raw.banners;
+    }
+  } catch (e) {}
+  return DEFAULT_PARTNERS.slice();
+}
+function savePartnerCfg(cfg) {
+  _partnerCfg = cfg;
+  try { localStorage.setItem(BANNER_CFG_KEY, JSON.stringify({ version: PARTNER_CFG_VERSION, banners: cfg })); } catch (e) {}
+}
+function resetPartnersToChannel() {
+  savePartnerCfg(DEFAULT_PARTNERS.slice());
+  renderPartnerControlsInAdmin();
+  renderPartnerMarquee();
+}
+
+function renderPartnerMarquee() {
+  const track = document.getElementById('partnerMarqueeTrack');
+  if (!track) return;
+  const active = _partnerCfg.filter(p => p.enabled !== false);
+  const base = active.length ? active : DEFAULT_PARTNERS;
+  const tileHtml = (p, isDup) => `
+    <div class="partner-tile" tabindex="0" ${isDup ? 'data-dup="1" aria-hidden="true"' : ''}
+         onclick="openPartnerModal('${encodeURIComponent(p.id)}')"
+         onkeydown="if(event.key==='Enter')openPartnerModal('${encodeURIComponent(p.id)}')">
+      <img src="${p.img || FALLBACK_IMG}" alt="${isDup ? '' : p.name}" loading="eager" decoding="async"
+           onerror="safeImgOnError(this, '${FALLBACK_IMG}')">
+      <div class="partner-tile-body">
+        <div class="partner-tile-name">${p.name}</div>
+        <div class="partner-tile-sub">${p.tagline || 'Channel Partner'}</div>
+      </div>
+    </div>
+  `;
+  track.innerHTML = base.map(p => tileHtml(p, false)).join('') + base.map(p => tileHtml(p, true)).join('');
+  track.style.setProperty('--marquee-duration', Math.max(22, base.length * 7) + 's');
+}
+
+function openPartnerModal(encodedId) {
+  const id = decodeURIComponent(encodedId);
+  const p = _partnerCfg.find(x => x.id === id) || DEFAULT_PARTNERS[0];
+  const imgSrc = p.img || FALLBACK_IMG;
+  const imgEl = document.getElementById('cpModalImg');
+  imgEl.dataset.fbDone = '';
+  imgEl.style.display = 'block';
+  imgEl.src = imgSrc;
+  document.getElementById('cpModalFullImg').href = imgSrc;
+  document.getElementById('cpModalTitle').textContent = p.name;
+  document.getElementById('cpModalSub').textContent = p.tagline || 'Verified channel partner in Ghaziabad.';
+  document.getElementById('cpModalWa').href = 'https://wa.me/919625027172?text=' + encodeURIComponent('Hello GharKhojoNa, please share details for channel partner ' + p.name + '.');
+  document.getElementById('cpDetailModal').classList.add('is-open');
+  document.body.style.overflow = 'hidden';
+}
+function closePartnerModal() {
+  document.getElementById('cpDetailModal').classList.remove('is-open');
+  document.body.style.overflow = '';
+}
+
+function renderPartnerControlsInAdmin() {
+  const wrap = document.getElementById('partnerToggleList');
+  if (!wrap) return;
+  wrap.innerHTML = _partnerCfg.map((p, idx) => `
+    <div class="col-md-6 col-lg-4">
+      <div class="p-2 border rounded-3 bg-light d-flex justify-content-between align-items-center">
+        <div><div class="fw-bold small">${p.name}</div><div class="text-muted" style="font-size:.72rem;">${p.tagline || ''}</div></div>
+        <label class="gk-switch mb-0">
+          <input type="checkbox" ${p.enabled !== false ? 'checked' : ''} onchange="togglePartnerEnabled(${idx}, this.checked)">
+          <span class="gk-slider"></span>
+        </label>
+      </div>
+    </div>
+  `).join('');
+}
+function togglePartnerEnabled(idx, enabled) {
+  const next = _partnerCfg.slice();
+  if (!next[idx]) return;
+  next[idx] = Object.assign({}, next[idx], { enabled });
+  savePartnerCfg(next);
+  renderPartnerMarquee();
+}
+function addPartnerBanner() {
+  const name = (document.getElementById('npName').value || '').trim();
+  const tagline = (document.getElementById('npTagline').value || '').trim() || 'Channel Partner · Ghaziabad';
+  const img = (document.getElementById('npImg').value || '').trim() || FALLBACK_IMG;
+  if (!name) return;
+  const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-' + Date.now().toString(36);
+  savePartnerCfg(_partnerCfg.concat([{ id, name, tagline, img, enabled: true }]));
+  document.getElementById('npName').value = '';
+  document.getElementById('npTagline').value = '';
+  document.getElementById('npImg').value = '';
+  renderPartnerControlsInAdmin();
+  renderPartnerMarquee();
+}
+async function syncPartnerSettingsToSheet() {
+  if (!_adminAuth) { alert('Log in as Admin to sync settings with Google Sheets.'); return; }
+  try {
+    const res = await fetch(SHEET_URL, {
+      method: 'POST',
+      body: JSON.stringify({ action: 'saveSettings', auth: _adminAuth, settings: { kind: 'channel_partners', banners: _partnerCfg } })
+    });
+    const data = await res.json();
+    document.getElementById('partnerCfgStatus').textContent = data && data.ok ? 'Synced with Sheet' : 'Saved Locally';
+  } catch (e) {
+    document.getElementById('partnerCfgStatus').textContent = 'Saved Locally (Offline)';
+  }
+}
+
+function isLuxeProp(p) { return p.type === 'luxe' || p.badge === 'luxe'; }
+
+function buildCardHTML(p) {
+  const luxe = isLuxeProp(p);
+  const badgeMap = {
+    buy: ['badge-buy', 'For Sale'], rent: ['badge-rent', 'For Rent'],
+    new: ['badge-sell', 'New Launch'], comm: ['badge-comm', 'Commercial'],
+    luxe: ['badge-luxe', '✦ Luxe Exclusive']
+  };
+  const [badgeCls, badgeLabel] = badgeMap[p.badge] || (luxe ? badgeMap.luxe : badgeMap.buy);
+  const catCls = luxe ? 'cat-luxe' : (p.type === 'residential' ? 'cat-residential' : 'cat-commercial');
+  const catLbl = luxe ? 'Luxe' : (p.type === 'residential' ? 'Residential' : 'Commercial');
+  const src = p.img || FALLBACK_IMG;
+  const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in ' + p.title + ' (' + p.price + ').');
+  return `
+  <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-type="${p.type}" data-cat="${p.cat}" data-badge="${p.badge || ''}" data-society="${p.society || ''}">
+    <div class="prop-card${luxe ? ' prop-card-luxe' : ''}">
+      <div class="prop-img-wrap">
+        <img src="${src}" alt="${p.title}" loading="lazy" decoding="async" onerror="safeImgOnError(this, '${FALLBACK_IMG}')">
+        <span class="prop-badge ${badgeCls}">${badgeLabel}</span>
+        <span class="prop-cat-tag ${catCls}">${catLbl}</span>
+      </div>
+      <div class="prop-body">
+        <div class="prop-price">${p.price}</div>
+        <div class="prop-title">${p.title}</div>
+        <div class="prop-location"><i class="bi bi-geo-alt-fill"></i> ${p.loc}</div>
+        <div class="prop-desc">${p.desc || ''}</div>
+      </div>
+      <div class="prop-footer">
+        ${p.bhk ? `<span><i class="bi bi-door-open"></i> ${p.bhk}</span>` : ''}
+        ${p.area ? `<span><i class="bi bi-arrows-fullscreen"></i> ${p.area} sq.ft</span>` : ''}
+        <button type="button" class="prop-share" onclick="shareProp('${p.id}')"><i class="bi bi-share-fill"></i> Share</button>
+      </div>
+      <a class="prop-wa" href="https://wa.me/919625027172?text=${waText}" target="_blank" rel="noopener">
+        <i class="bi bi-whatsapp"></i>
+        <span class="wa-long">${luxe ? 'WhatsApp Luxe Desk' : 'WhatsApp about this property'}</span>
+        <span class="wa-short">WhatsApp</span>
+      </a>
+    </div>
+  </div>`;
+}
+
+function renderWebsiteCards() {
+  const live = _props.filter(p => PUBLIC_STATUSES.includes(p.status || 'active'));
+  const luxe = live.filter(p => isLuxeProp(p));
+  const res  = live.filter(p => !isLuxeProp(p) && p.type === 'residential');
+  const comm = live.filter(p => !isLuxeProp(p) && p.type === 'commercial');
+  document.getElementById('resGrid').innerHTML  = res.length  ? res.map(buildCardHTML).join('')  : '<div class="col-12 text-center py-4 text-muted">No residential listings yet.</div>';
+  document.getElementById('commGrid').innerHTML = comm.length ? comm.map(buildCardHTML).join('') : '<div class="col-12 text-center py-4 text-muted">No commercial listings yet.</div>';
+  document.getElementById('luxeGrid').innerHTML = luxe.length ? luxe.map(buildCardHTML).join('') : '<div class="col-12 text-center py-4" style="color:rgba(255,255,255,.75);">Private Villas &amp; 4 BHK Luxury Floors available on request. <a href="/luxe/" style="color:#f5c842;font-weight:700;">Open /luxe/</a></div>';
+  updateStats();
+}
+
+function updateStats() {
+  const live = _props.filter(p => PUBLIC_STATUSES.includes(p.status || 'active'));
+  document.getElementById('statRes').textContent  = live.filter(p => !isLuxeProp(p) && p.type === 'residential').length;
+  document.getElementById('statComm').textContent = live.filter(p => !isLuxeProp(p) && p.type === 'commercial').length;
+  document.getElementById('statLuxe').textContent = live.filter(p => isLuxeProp(p)).length;
+  document.getElementById('statBuy').textContent  = live.filter(p => p.cat === 'buy').length;
+  document.getElementById('statRent').textContent = live.filter(p => p.cat === 'rent').length;
+}
+
+async function loadProps() {
+  try {
+    const res = await fetch(SHEET_URL + '?action=get');
+    const data = await res.json();
+    if (Array.isArray(data)) _props = data;
+  } catch (e) {}
+  renderWebsiteCards();
+}
+
+let currentMode = 'buy';
+function updateBudget(val) {
+  val = parseInt(val, 10);
+  const el = document.getElementById('budgetDisplay');
+  if (currentMode === 'rent') {
+    const amt = Math.round(3000 + (val / 100) * 97000);
+    el.textContent = '₹' + (amt / 1000).toFixed(1).replace('.0', '') + 'K/mo';
+  } else {
+    const lakh = Math.round(10 + (val / 100) * 490);
+    el.textContent = lakh >= 100 ? '₹' + (lakh / 100).toFixed(2).replace(/\.?0+$/, '') + ' Cr' : '₹' + lakh + ' Lakh';
+  }
+}
+document.querySelectorAll('#searchTabs .stab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('#searchTabs .stab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    currentMode = tab.dataset.mode;
+    updateBudget(document.getElementById('budgetSlider').value);
+  });
+});
+function scrollToListings() { document.getElementById('listings').scrollIntoView({ behavior: 'smooth' }); }
+
+function runGkCalc() {
+  const priceL = parseFloat(document.getElementById('calcPrice').value || 65);
+  const loanPct = parseFloat(document.getElementById('calcLoanPct').value || 80);
+  const years = parseInt(document.getElementById('calcTenure').value || 20, 10);
+  const rate = parseFloat(document.getElementById('calcRate').value || 8.5);
+  const buyer = document.getElementById('calcBuyer').value;
+  const priceRs = priceL * 100000;
+  document.getElementById('calcPriceLbl').textContent = priceL >= 100 ? '₹' + (priceL / 100).toFixed(2).replace(/\.?0+$/, '') + ' Cr' : '₹' + priceL + ' Lakh';
+  const principal = priceRs * (loanPct / 100);
+  let emi = 0;
+  if (principal > 0) {
+    const r = (rate / 12) / 100, n = years * 12;
+    emi = Math.round((principal * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1));
+  }
+  let stamp = priceRs * 0.07;
+  if (buyer === 'female') stamp -= Math.min(priceRs, 1000000) * 0.01;
+  const reg = priceRs * 0.01;
+  const fmtL = v => '₹' + (v / 100000).toFixed(2) + ' Lakh';
+  document.getElementById('outEmi').textContent = emi ? '₹' + emi.toLocaleString('en-IN') + '/mo' : '₹0';
+  document.getElementById('outStamp').textContent = fmtL(stamp);
+  document.getElementById('outReg').textContent = fmtL(reg);
+  document.getElementById('outTotalGov').textContent = fmtL(stamp + reg);
+}
+
+function shareProp(id) {
+  const p = _props.find(x => String(x.id) === String(id));
+  if (!p) return;
+  const url = location.origin + location.pathname + '?p=' + encodeURIComponent(p.id);
+  document.getElementById('shTitle').textContent = p.title;
+  document.getElementById('shLink').value = url;
+  document.getElementById('shWa').href = 'https://wa.me/?text=' + encodeURIComponent(p.title + ' - ' + p.price + '\n' + url);
+  document.getElementById('shCopy').onclick = () => navigator.clipboard && navigator.clipboard.writeText(url);
+  document.getElementById('shNativeShare').onclick = async () => {
+    if (navigator.share) { try { await navigator.share({ title: p.title, text: p.price + ' — ' + p.loc, url }); } catch (e) {} }
+  };
+  document.getElementById('shareModal').style.display = 'flex';
+}
+function closeShare() { document.getElementById('shareModal').style.display = 'none'; }
+
+function openDrawer() { document.getElementById('sideDrawer').style.transform = 'translateX(0)'; document.getElementById('drawerOverlay').style.display = 'block'; }
+function closeDrawer() { document.getElementById('sideDrawer').style.transform = 'translateX(-100%)'; document.getElementById('drawerOverlay').style.display = 'none'; }
+
+function openAdminLogin() { document.getElementById('adminLoginModal').style.display = 'flex'; }
+function closeAdminLogin() { document.getElementById('adminLoginModal').style.display = 'none'; }
+async function doAdminLogin() {
+  const user = document.getElementById('adminUserInput').value.trim();
+  const pass = document.getElementById('adminPwInput').value;
+  const res = await fetch(SHEET_URL, { method: 'POST', body: JSON.stringify({ action: 'login', auth: { user, pass } }) });
+  const data = await res.json();
+  if (data && data.ok) {
+    _adminAuth = { user, pass };
+    closeAdminLogin();
+    renderPartnerControlsInAdmin();
+    renderAdminTable();
+    document.getElementById('adminPanel').style.display = 'block';
+  } else {
+    const err = document.getElementById('loginError');
+    err.textContent = 'Invalid credentials.';
+    err.style.display = 'block';
+  }
+}
+function closeAdminPanel() { document.getElementById('adminPanel').style.display = 'none'; }
+function doLogout() { _adminAuth = null; closeAdminPanel(); }
+
+function renderAdminTable() {
+  const q = (document.getElementById('adminSearch').value || '').toLowerCase();
+  const f = document.getElementById('adminFilter').value;
+  const rows = _props.filter(p => (f === 'all' || p.type === f || p.cat === f) && (!q || (p.title + p.loc).toLowerCase().includes(q)));
+  document.getElementById('adminTableBody').innerHTML = rows.map(p => `
+    <tr>
+      <td><img src="${p.img || FALLBACK_IMG}" style="width:48px;height:36px;object-fit:cover;border-radius:6px;" onerror="safeImgOnError(this, '${FALLBACK_IMG}')"></td>
+      <td><strong>${p.title}</strong><div class="small text-muted">${p.loc}</div></td>
+      <td>${p.price}</td><td>${p.type}</td><td>${p.cat}</td>
+      <td><button class="btn btn-sm btn-outline-secondary" onclick="editProp('${p.id}')">Edit</button></td>
+    </tr>
+  `).join('');
+}
+function openPropModal(p) {
+  document.getElementById('eid').value = p ? p.id : '';
+  document.getElementById('fTitle').value = p ? p.title : '';
+  document.getElementById('fPrice').value = p ? p.price : '';
+  document.getElementById('fLoc').value = p ? p.loc : '';
+  document.getElementById('fSociety').value = p ? p.society : '';
+  document.getElementById('fType').value = p ? p.type : 'residential';
+  document.getElementById('fCat').value = p ? p.cat : 'buy';
+  document.getElementById('fBhk').value = p ? p.bhk || '' : '';
+  document.getElementById('fArea').value = p ? p.area || '' : '';
+  document.getElementById('fFloor').value = p ? p.floor || '' : '';
+  document.getElementById('fImg').value = p ? p.img || '' : '';
+  document.getElementById('fBadge').value = p ? p.badge || 'buy' : 'buy';
+  document.getElementById('fDesc').value = p ? p.desc || '' : '';
+  document.getElementById('propModal').style.display = 'flex';
+}
+function closePropModal() { document.getElementById('propModal').style.display = 'none'; }
+function editProp(id) { const p = _props.find(x => String(x.id) === String(id)); if (p) openPropModal(p); }
+async function saveProp() {
+  if (!_adminAuth) return;
+  const eid = document.getElementById('eid').value;
+  const p = {
+    id: eid || 'p_' + Date.now(),
+    title: document.getElementById('fTitle').value.trim(),
+    price: document.getElementById('fPrice').value.trim(),
+    loc: document.getElementById('fLoc').value.trim(),
+    society: document.getElementById('fSociety').value.trim(),
+    type: document.getElementById('fType').value,
+    cat: document.getElementById('fCat').value,
+    bhk: document.getElementById('fBhk').value.trim(),
+    area: document.getElementById('fArea').value.trim(),
+    floor: document.getElementById('fFloor').value.trim(),
+    img: document.getElementById('fImg').value.trim(),
+    badge: document.getElementById('fBadge').value,
+    desc: document.getElementById('fDesc').value.trim(),
+    status: 'active'
+  };
+  await fetch(SHEET_URL, { method: 'POST', body: JSON.stringify({ action: eid ? 'update' : 'add', auth: _adminAuth, prop: p }) });
+  if (eid) { const i = _props.findIndex(x => String(x.id) === String(eid)); if (i >= 0) _props[i] = p; }
+  else { _props.unshift(p); }
+  closePropModal(); renderWebsiteCards(); renderAdminTable();
+}
+
+/* No-Repeat Channel Partner Banner Popup Rotation */
+function pickNextPopupPartner() {
+  const eligible = _partnerCfg.filter(p =>
+    p.enabled !== false &&
+    !p.isPlaceholder &&
+    !/coming\s*soon/i.test(p.name || '')
+  );
+  if (!eligible.length) return null;
+  if (eligible.length === 1) return eligible[0];
+
+  let lastId = '';
+  try { lastId = localStorage.getItem(POPUP_LAST_KEY) || ''; } catch (e) {}
+
+  const lastIdx = eligible.findIndex(p => p.id === lastId);
+  const nextPartner = eligible[(lastIdx + 1) % eligible.length];
+
+  try { localStorage.setItem(POPUP_LAST_KEY, nextPartner.id); } catch (e) {}
+  return nextPartner;
+}
+
+function openBannerPopup() {
+  const partner = pickNextPopupPartner();
+  if (!partner) return;
+
+  const imgEl = document.getElementById('gkPopupImg');
+  imgEl.dataset.fbDone = '';
+  imgEl.style.display = 'block';
+  imgEl.src = partner.img || FALLBACK_IMG;
+  imgEl.alt = partner.name;
+
+  document.getElementById('gkPopupTitle').textContent = partner.name;
+  document.getElementById('gkPopupSub').textContent = partner.tagline || 'Verified Channel Partner · Ghaziabad';
+  document.getElementById('gkPopupWa').href =
+    'https://wa.me/919625027172?text=' +
+    encodeURIComponent('Hello GharKhojoNa, I would like details about ' + partner.name + ' (featured banner).');
+
+  document.getElementById('gkBannerPopup').classList.add('is-open');
+}
+function closeBannerPopup() { document.getElementById('gkBannerPopup').classList.remove('is-open'); }
+
+document.addEventListener('DOMContentLoaded', async () => {
+  populateSocietySelectors();
+  renderPartnerMarquee();
+  runGkCalc();
+  await loadProps();
+  try {
+    if (!sessionStorage.getItem('gk_banner_popup_shown')) {
+      setTimeout(() => {
+        openBannerPopup();
+        sessionStorage.setItem('gk_banner_popup_shown', '1');
+      }, 12000);
+    }
+  } catch (e) {}
+});
+</script>
 </body>
 </html>

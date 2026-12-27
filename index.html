@@ -153,23 +153,25 @@
 
     /* Smooth Infinite Channel Partner Marquee */
     .partner-marquee-wrap{position:relative;overflow:hidden;border-radius:16px;background:#fff;border:1px solid var(--border);padding:18px 16px;margin-bottom:28px;box-shadow:0 6px 24px rgba(0,0,0,.04);}
+    .partner-marquee-wrap::before,.partner-marquee-wrap::after{content:'';position:absolute;top:0;bottom:0;width:36px;z-index:2;pointer-events:none;}
+    .partner-marquee-wrap::before{left:0;background:linear-gradient(to right,#fff,transparent);}
+    .partner-marquee-wrap::after{right:0;background:linear-gradient(to left,#fff,transparent);}
     .partner-marquee-track{display:flex;align-items:stretch;gap:16px;width:max-content;will-change:transform;animation:gknMarquee var(--marquee-duration,32s) linear infinite;}
     .partner-marquee-wrap:hover .partner-marquee-track,
     .partner-marquee-wrap:focus-within .partner-marquee-track{animation-play-state:paused;}
     @keyframes gknMarquee{0%{transform:translate3d(0,0,0);}100%{transform:translate3d(calc(-50% - 8px),0,0);}}
-    .partner-tile{flex:0 0 320px;width:320px;min-width:320px;background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;}
+    .partner-tile{flex:0 0 320px;width:320px;min-width:320px;background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;}
     .partner-tile:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.1);}
     .partner-tile img{width:100%;height:175px;object-fit:cover;display:block;background:#0d1018;}
-    .partner-tile-body{padding:12px 14px;}
+    .partner-soon-top{width:100%;height:175px;background:linear-gradient(135deg,#0f1626 0%,#1a1410 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;}
+    .partner-soon-top .soon-icon{width:48px;height:48px;border-radius:50%;background:rgba(245,200,66,.16);border:1px solid rgba(245,200,66,.45);color:#f5c842;display:flex;align-items:center;justify-content:center;font-size:1.35rem;}
+    .partner-soon-top .soon-pill{background:rgba(245,200,66,.14);border:1px solid rgba(245,200,66,.5);color:#f5c842;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;}
+    .partner-tile-body{padding:12px 14px;background:#fff;}
     .partner-tile-name{font-weight:700;font-size:.95rem;color:var(--dark);}
-    .partner-tile-sub{font-size:.78rem;color:var(--text-muted);margin-top:2px;}
-    .partner-tile-soon{background:linear-gradient(135deg,#181410 0%,#2b2116 100%);color:#fff;border-color:rgba(245,200,66,.45);justify-content:center;align-items:center;text-align:center;padding:24px;}
-    .partner-tile-soon .soon-icon{width:54px;height:54px;border-radius:50%;background:rgba(245,200,66,.16);color:#f5c842;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:12px;}
-    .partner-tile-soon .partner-tile-name{color:#f5c842;font-family:'Playfair Display',serif;font-size:1.15rem;}
-    .partner-tile-soon .partner-tile-sub{color:rgba(255,255,255,.78);margin-top:6px;}
+    .partner-tile-sub{font-size:.78rem;color:var(--text-muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
     @media (max-width:767.98px){
       .partner-tile{flex:0 0 265px;width:265px;min-width:265px;}
-      .partner-tile img{height:145px;}
+      .partner-tile img,.partner-soon-top{height:145px;}
     }
     @media (prefers-reduced-motion:reduce){
       .partner-marquee-track{animation:none;flex-wrap:wrap;width:100%;}
@@ -989,7 +991,7 @@ const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwPvCqOIFuDRVuqLPSUGk
 const FALLBACK_IMG = 'assets/Rajnagar_extension.jpeg';
 const BANNER_CFG_KEY = 'gkn_banner_cfg_v1';
 const POPUP_LAST_KEY = 'gkn_popup_last_cp_v1';
-const PARTNER_CFG_VERSION = 5;
+const PARTNER_CFG_VERSION = 6;
 const PUBLIC_STATUSES = ['active', 'sold', 'rented'];
 
 const SOCIETIES_RES = [
@@ -1042,12 +1044,12 @@ const PARTNER_DETAIL_PRESETS = {
   }
 };
 
-/* Default 3 Channel Partners + 1 Coming Soon Tile */
+/* Default 3 Channel Partners + 1 Matching Coming Soon Tile */
 const DEFAULT_PARTNERS = [
   { id: 'atulyam-cp', name: 'Atulyam Residency', tagline: '3 & 4 BHK · Tulip & Lotus · Raj Nagar Extension', img: 'assets/atulyam-banner.png', enabled: true },
   { id: 'entillia-one-cp', name: 'Entillia One', tagline: 'Retail Shops · Anchor Stores · Studio Suites', img: 'assets/entillia-one-banner.png', enabled: true },
   { id: 'kingdom-homes-cp', name: 'Kingdom Homes', tagline: '2 & 3 BHK Residences · Raj Nagar Extension', img: 'assets/kingdom-homes-banner.png', enabled: true },
-  { id: 'cp-coming-soon', name: 'New Project Coming Soon', tagline: 'More Authorized Channel Partners Launching Soon', img: '', enabled: true, isPlaceholder: true }
+  { id: 'cp-coming-soon', name: 'New Project Coming Soon', tagline: 'More Channel Partners Launching Soon', img: '', enabled: true, isPlaceholder: true }
 ];
 
 let _props = [];
@@ -1153,10 +1155,15 @@ function renderPartnerMarquee() {
   const tileHtml = (p, isDup) => {
     if (p.isPlaceholder || /coming\s*soon/i.test(p.name || '')) {
       return `
-      <div class="partner-tile partner-tile-soon" ${isDup ? 'data-dup="1" aria-hidden="true"' : ''}>
-        <div class="soon-icon"><i class="bi bi-stars"></i></div>
-        <div class="partner-tile-name">${p.name}</div>
-        <div class="partner-tile-sub">${p.tagline || 'More Authorized Channel Partners Launching Soon'}</div>
+      <div class="partner-tile" ${isDup ? 'data-dup="1" aria-hidden="true"' : ''} style="cursor:default;">
+        <div class="partner-soon-top">
+          <div class="soon-icon"><i class="bi bi-stars"></i></div>
+          <span class="soon-pill">Upcoming Launch</span>
+        </div>
+        <div class="partner-tile-body">
+          <div class="partner-tile-name">${p.name}</div>
+          <div class="partner-tile-sub">${p.tagline || 'More Channel Partners Launching Soon'}</div>
+        </div>
       </div>`;
     }
     return `

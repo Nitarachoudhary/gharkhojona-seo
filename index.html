@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>GharKhojoNa – Property in Ghaziabad (Rajnagar Extension &amp; Indirapuram) | Buy, Sell &amp; Rent Flats, Villas &amp; Shops</title>
-  <meta name="description" content="GharKhojoNa – Ghaziabad's trusted real estate platform. Buy, sell or rent verified flats, luxury villas, builder floors &amp; commercial shops in Rajnagar Extension, Indirapuram &amp; Ghaziabad. 300+ listings. Call +91 96250 27172"/>
+  <title>GharKhojoNa – Verified Property in Ghaziabad (Raj Nagar Extension &amp; Indirapuram) | Buy, Sell &amp; Rent</title>
+  <meta name="description" content="GharKhojoNa – Ghaziabad's hyper-local real estate advisor. Buy, sell or rent physically checked flats, luxury builder floors, villas &amp; commercial shops in Raj Nagar Extension &amp; Ghaziabad. Call +91 96250 27172"/>
   <meta name="keywords" content="property in ghaziabad, property in rajnagar extension, property in indirapuram, flat for sale ghaziabad, flat for sale rajnagar extension, house for rent ghaziabad, 2 bhk flat ghaziabad, 3 bhk flat ghaziabad, luxury floor ghaziabad, villa rajnagar extension, commercial shop ghaziabad, gharkhojona, KW Srishti flat, Ajnara Integrity flat, VVIP Addresses ghaziabad"/>
   <link rel="icon" href="/assets/favicon.png" type="image/png"/>
   <link rel="apple-touch-icon" href="/assets/favicon.png"/>
@@ -28,19 +28,23 @@
       else if(href.indexOf('tel:') === 0) gtag('event', 'call_click', {page_path: location.pathname, society_name: soc});
       else if(href === '#contact') gtag('event', 'post_property_click', {page_path: location.pathname});
     }, true);
-    document.addEventListener('submit', function(e){ if(e.target && e.target.id === 'lead-form') gtag('event', 'generate_lead', {form: 'enquiry', page_path: location.pathname}); }, true);
+    document.addEventListener('submit', function(e){
+      if(e.target && (e.target.id === 'lead-form' || e.target.id === 'owner-form')) {
+        gtag('event', 'generate_lead', {form: e.target.id, page_path: location.pathname});
+      }
+    }, true);
   </script>
   <link rel="canonical" href="https://www.gharkhojona.com/"/>
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="GharKhojoNa – Buy, Sell &amp; Rent Property in Ghaziabad"/>
-  <meta property="og:description" content="Ghaziabad's most trusted property platform. 300+ verified flats, luxury floors, villas &amp; commercial spaces. Call +91 96250 27172"/>
+  <meta property="og:title" content="GharKhojoNa – Buy, Sell &amp; Rent Verified Property in Ghaziabad"/>
+  <meta property="og:description" content="Physically checked flats, luxury floors, villas &amp; commercial spaces in Raj Nagar Extension &amp; Ghaziabad. Transparent fees. Call +91 96250 27172"/>
   <meta property="og:url" content="https://www.gharkhojona.com/"/>
   <meta property="og:image" content="https://www.gharkhojona.com/assets/Rajnagar_extension.jpeg"/>
   <meta property="og:locale" content="en_IN"/>
   <meta property="og:site_name" content="GharKhojoNa"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="GharKhojoNa – Property in Ghaziabad"/>
-  <meta name="twitter:description" content="Buy, sell or rent verified flats, luxury villas &amp; commercial spaces in Ghaziabad. Call +91 96250 27172"/>
+  <meta name="twitter:description" content="Buy, sell or rent checked flats, luxury villas &amp; commercial spaces in Ghaziabad. Call +91 96250 27172"/>
   <meta name="twitter:image" content="https://www.gharkhojona.com/assets/Rajnagar_extension.jpeg"/>
   <meta name="geo.region" content="IN-UP"/>
   <meta name="geo.placename" content="Ghaziabad, Uttar Pradesh, India"/>
@@ -54,7 +58,7 @@
     "url": "https://www.gharkhojona.com",
     "logo": "https://www.gharkhojona.com/assets/Rajnagar_extension.jpeg",
     "image": "https://www.gharkhojona.com/assets/Rajnagar_extension.jpeg",
-    "description": "Ghaziabad's most trusted hyper-local real estate platform for buying, selling and renting verified residential flats, luxury villas & builder floors, and commercial spaces in Rajnagar Extension and Ghaziabad, Delhi NCR.",
+    "description": "Local real estate platform for buying, selling and renting physically checked residential flats, luxury villas & builder floors, and commercial spaces in Raj Nagar Extension and Ghaziabad, Uttar Pradesh.",
     "telephone": "+919625027172",
     "email": "care@gharkhojona.com",
     "address": {
@@ -71,6 +75,8 @@
     "openingHours": "Mo-Su 09:00-19:00",
     "sameAs": [
       "https://wa.me/919625027172",
+      "https://www.facebook.com/gharkhojona/",
+      "https://www.instagram.com/ghar_khojona/",
       "https://www.youtube.com/@GharKhojoNa"
     ],
     "areaServed": [
@@ -81,9 +87,7 @@
       "Crossing Republik",
       "Wave City",
       "Vaishali",
-      "Vasundhara",
-      "Noida",
-      "Delhi NCR"
+      "Vasundhara"
     ],
     "priceRange": "₹₹-₹₹₹"
   }
@@ -109,7 +113,7 @@
     .nav-link-luxe:hover{background:#000!important;color:#ffd659!important;}
     .btn-post{background:var(--primary);color:#fff!important;border-radius:6px;padding:8px 18px!important;font-weight:600;animation:gknPulseO 2.4s infinite;}
     .btn-post:hover{background:var(--primary-dark);}
-    .hero{min-height:90vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:stretch;position:relative;overflow:hidden;padding:40px 0;}
+    .hero{min-height:88vh;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:stretch;position:relative;overflow:hidden;padding:40px 0;}
     .hero-top{display:contents;}
     .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;}
     .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.55),rgba(12,12,12,.55));z-index:1;}
@@ -117,8 +121,8 @@
     @media (prefers-reduced-motion:reduce){.hero-video{display:none;}.btn-cta-post,.btn-post{animation:none;}}
     .hero-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.12;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.4);}
     .hero-title span{color:var(--accent);}
-    .hero-sub{color:rgba(255,255,255,.82);font-size:1rem;max-width:520px;margin-top:12px;}
-    .search-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.18);margin-top:36px;}
+    .hero-sub{color:rgba(255,255,255,.85);font-size:1rem;max-width:540px;margin-top:12px;}
+    .search-card{background:#fff;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.18);margin-top:32px;}
     .search-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
     .search-tabs .stab{background:var(--surface);border:1.5px solid var(--border);border-radius:8px;color:var(--dark);font-weight:600;font-size:.84rem;padding:7px 14px;cursor:pointer;transition:all .2s;}
     .search-tabs .stab.active{background:var(--primary);color:#fff;border-color:var(--primary);}
@@ -134,10 +138,10 @@
     .budget-val{font-weight:700;color:var(--primary);font-size:.9rem;}
     input[type=range]{-webkit-appearance:none;width:100%;height:4px;border-radius:4px;background:var(--border);outline:none;}
     input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--primary);cursor:pointer;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.2);}
-    .stats-bar{background:var(--primary);padding:20px 0;}
+    .stats-bar{background:var(--primary);padding:18px 0;}
     .stat-item{text-align:center;color:#fff;}
-    .stat-num{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;}
-    .stat-label{font-size:.78rem;opacity:.85;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;}
+    .stat-num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;}
+    .stat-label{font-size:.74rem;opacity:.9;letter-spacing:.08em;text-transform:uppercase;margin-top:2px;}
     .section-eyebrow{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--primary);font-weight:600;}
     .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,4vw,2.5rem);color:var(--dark);line-height:1.2;}
     .section-divider{width:48px;height:3px;background:var(--primary);border-radius:2px;margin:12px 0 0;}
@@ -186,7 +190,7 @@
     .btn-luxe-explore{background:linear-gradient(135deg,#f5c842,#d4af37);color:#0e0c09!important;font-weight:800;border-radius:30px;padding:10px 26px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 26px rgba(245,200,66,.22);transition:transform .2s;}
     .btn-luxe-explore:hover{transform:translateY(-2px);}
 
-    /* Cards (4-per-row desktop) */
+    /* Cards (4-per-row desktop, 1 full crisp card on mobile) */
     .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);transition:transform .28s,box-shadow .28s;border:1px solid var(--border);height:100%;display:flex;flex-direction:column;}
     .prop-card:hover{transform:translateY(-6px);box-shadow:0 14px 40px rgba(0,0,0,.13);}
     .prop-card-luxe{background:#15120e;border:1px solid rgba(245,200,66,.35);color:#fff;}
@@ -195,7 +199,7 @@
     .prop-card-luxe .prop-location,.prop-card-luxe .prop-desc{color:rgba(255,255,255,.72);}
     .prop-card-luxe .prop-location i,.prop-card-luxe .prop-footer i{color:var(--accent);}
     .prop-card-luxe .prop-footer{background:#0e0c09;border-top-color:rgba(245,200,66,.2);color:rgba(255,255,255,.78);}
-    .prop-img-wrap{position:relative;overflow:hidden;height:200px;}
+    .prop-img-wrap{position:relative;overflow:hidden;height:200px;background:#efe9e1;}
     .prop-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
     .prop-card:hover .prop-img-wrap img{transform:scale(1.06);}
     .prop-badge{position:absolute;top:10px;left:10px;padding:4px 11px;border-radius:20px;font-size:.72rem;font-weight:700;letter-spacing:.04em;}
@@ -226,6 +230,20 @@
     .prop-wa i{font-size:.9rem;}
     .prop-card-luxe .prop-wa{background:linear-gradient(135deg,#f5c842,#d4af37);border:none;color:#0e0c09!important;font-weight:600;}
     .prop-card-luxe .prop-wa:hover{filter:brightness(1.05);color:#0e0c09!important;}
+
+    /* Transparent Brokerage & Fees Section */
+    .fee-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px 22px;height:100%;display:flex;flex-direction:column;box-shadow:0 4px 20px rgba(0,0,0,.04);}
+    .fee-card.fee-zero{border-color:rgba(42,138,74,.45);background:linear-gradient(180deg,#f5fbf7,#fff);}
+    .fee-rate{font-family:'Playfair Display',serif;font-size:1.75rem;font-weight:900;color:var(--primary);margin:10px 0 6px;}
+    .fee-zero .fee-rate{color:#1f7a3f;}
+    .fee-list{list-style:none;padding:0;margin:12px 0 0;font-size:.84rem;color:var(--text-muted);}
+    .fee-list li{padding:5px 0;display:flex;align-items:flex-start;gap:8px;}
+    .fee-list i{color:var(--primary);margin-top:2px;}
+
+    /* Contact Form Tabs */
+    .cf-tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;}
+    .cf-tab{flex:1;min-width:150px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.8);border-radius:10px;padding:10px 14px;font-weight:700;font-size:.86rem;cursor:pointer;transition:all .2s;}
+    .cf-tab.active{background:var(--primary);border-color:var(--primary);color:#fff;}
 
     /* Full-banner Channel Partner Detail Modal (#cpDetailModal) */
     #cpDetailModal{display:none;position:fixed;inset:0;background:rgba(8,10,16,.84);z-index:100500;align-items:center;justify-content:center;padding:16px;overflow-y:auto;}
@@ -275,7 +293,7 @@
     .contact-section .section-title{color:#fff;}
     .contact-section .section-divider{background:var(--accent);}
     .contact-form .form-control,.contact-form .form-select{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);color:#fff;border-radius:8px;padding:11px 13px;font-size:.88rem;}
-    .contact-form .form-control::placeholder{color:rgba(255,255,255,.4);}
+    .contact-form .form-control::placeholder{color:rgba(255,255,255,.45);}
     .contact-form .form-control:focus,.contact-form .form-select:focus{background:rgba(255,255,255,.1);border-color:var(--primary);box-shadow:0 0 0 3px rgba(200,101,27,.25);color:#fff;outline:none;}
     .contact-form .form-select option{background:#2a2218;color:#fff;}
     .contact-info-item{display:flex;align-items:flex-start;gap:13px;margin-bottom:20px;}
@@ -284,17 +302,17 @@
     .contact-text-title{color:rgba(255,255,255,.6);font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;}
     .contact-text-val{color:#fff;font-weight:500;font-size:.92rem;margin-top:2px;}
     footer{position:relative;padding:48px 0 24px;background:linear-gradient(rgba(10,8,5,var(--footer-tint-top)),rgba(10,8,5,var(--footer-tint-bottom))),url('assets/Rajnagar_Extension_footer.jpeg') center/cover no-repeat;background-attachment:fixed;}
-    footer p,footer .footer-desc,footer .footer-links a,footer .footer-bottom a{color:rgba(255,255,255,.82)!important;text-shadow:0 1px 6px rgba(0,0,0,.6);}
+    footer p,footer .footer-desc,footer .footer-links a,footer .footer-bottom a{color:rgba(255,255,255,.84)!important;text-shadow:0 1px 6px rgba(0,0,0,.6);}
     footer .footer-links a:hover,footer .footer-bottom a:hover{color:var(--accent)!important;}
     @media (max-width:991px),(hover:none),(prefers-reduced-motion:reduce){footer{background-attachment:scroll;}}
     .footer-brand{font-family:'Playfair Display',serif;font-size:1.45rem;color:var(--primary);}
-    .footer-heading{color:rgba(255,255,255,.9);font-weight:700;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;}
+    .footer-heading{color:rgba(255,255,255,.92);font-weight:700;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;}
     .footer-links{list-style:none;padding:0;}
     .footer-links li{margin-bottom:8px;}
     .footer-links a{text-decoration:none;font-size:.85rem;}
-    .footer-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:38px;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
-    .social-icons a{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);display:inline-flex;align-items:center;justify-content:center;color:rgba(255,255,255,.7);font-size:.9rem;text-decoration:none;margin-right:7px;}
-    .social-icons a:hover{background:var(--primary);color:#fff;}
+    .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+    .social-icons a{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.1);display:inline-flex;align-items:center;justify-content:center;color:#fff!important;font-size:.95rem;text-decoration:none;margin-right:7px;transition:background .2s;}
+    .social-icons a:hover{background:var(--primary);}
 
     @keyframes gknPulseY{0%{box-shadow:0 0 0 0 rgba(245,200,66,.7)}70%{box-shadow:0 0 0 16px rgba(245,200,66,0)}100%{box-shadow:0 0 0 0 rgba(245,200,66,0)}}
     @keyframes gknPulseO{0%{box-shadow:0 0 0 0 rgba(200,101,27,.6)}70%{box-shadow:0 0 0 12px rgba(200,101,27,0)}100%{box-shadow:0 0 0 0 rgba(200,101,27,0)}}
@@ -335,15 +353,14 @@
     @media (max-width:767.98px){
       .hero{display:block;min-height:0;padding:0;background:var(--surface);}
       .hero::before,.hero::after{display:none;}
-      .hero-top{display:block;position:relative;overflow:hidden;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;padding:22px 0 26px;min-height:290px;}
-      .hero-top::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.5),rgba(12,12,12,.5));z-index:1;}
+      .hero-top{display:block;position:relative;overflow:hidden;background:#1a1a1a url('assets/Hero_poster.webp') center/cover no-repeat;padding:22px 0 26px;min-height:270px;}
+      .hero-top::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(12,12,12,.52),rgba(12,12,12,.52));z-index:1;}
       .hero-top .hero-video{z-index:0;}
       .hero-title{font-size:1.55rem;line-height:1.18;}
       .hero-sub{font-size:.84rem;margin-top:8px;}
       .search-card{margin:12px 0 6px;padding:14px;border-radius:14px;}
       .section-title{font-size:1.5rem;}
-      .wa-long{display:none;} .wa-short{display:inline;}
-      .prop-wa{margin:0 10px 10px;padding:8px 8px;font-size:.78rem;}
+      .prop-wa{margin:0 12px 12px;padding:9px 10px;font-size:.82rem;}
       .area-actions a{flex:1 1 0;max-width:none;height:44px;font-size:.84rem;padding:0 10px;}
       .btn-cta-post{flex:1 1 100%;}
       .pb-inner{padding:20px 18px;text-align:center;justify-content:center;}
@@ -364,13 +381,13 @@
     <div class="collapse navbar-collapse d-none d-lg-flex" id="navMenu">
       <ul class="navbar-nav ms-auto align-items-center gap-1">
         <li class="nav-item"><a class="nav-link" href="#listings">Buy</a></li>
-        <li class="nav-item"><a class="nav-link" href="#listings">Rent</a></li>
+        <li class="nav-item"><a class="nav-link" href="#listings" onclick="applyResFilter('rent')">Rent</a></li>
         <li class="nav-item"><a class="nav-link" href="#commercial">Commercial</a></li>
         <li class="nav-item"><a class="nav-link nav-link-luxe" href="#luxe"><i class="bi bi-gem me-1"></i>Luxe</a></li>
-        <li class="nav-item"><a class="nav-link" href="#localities">Societies</a></li>
+        <li class="nav-item"><a class="nav-link" href="#fees">Fees</a></li>
         <li class="nav-item"><a class="nav-link" href="/about-us/">About Us</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        <li class="nav-item ms-2"><a class="nav-link btn-post" href="#contact">+ Post Free Property</a></li>
+        <li class="nav-item ms-2"><a class="nav-link btn-post" href="#contact" onclick="switchContactTab('owner')">+ Post Free Property</a></li>
       </ul>
     </div>
   </div>
@@ -390,10 +407,11 @@
     <a href="#listings" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Buy &amp; Rent Homes</a>
     <a href="#commercial" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Commercial</a>
     <a href="/luxe/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;background:#12100d;color:#f5c842;text-decoration:none;font-weight:700;border-bottom:1px solid rgba(245,200,66,.3);">✦ Luxe Villas &amp; Floors</a>
-    <a href="#localities" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Societies</a>
+    <a href="#fees" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Brokerage &amp; Fees</a>
+    <a href="#areas" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Localities</a>
     <a href="/about-us/" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">About &amp; Verification</a>
     <a href="#calculator" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">EMI &amp; Stamp Duty</a>
-    <a href="#contact" onclick="closeDrawer()" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--dark);text-decoration:none;font-weight:600;border-bottom:1px solid var(--border);">Contact Us</a>
+    <a href="#contact" onclick="closeDrawer();switchContactTab('owner')" style="display:flex;align-items:center;gap:13px;padding:14px 20px;color:var(--primary);text-decoration:none;font-weight:700;border-bottom:1px solid var(--border);">+ Post Free Property</a>
   </nav>
 </div>
 
@@ -407,9 +425,9 @@
     <div class="container" style="position:relative;z-index:2">
       <div class="row">
         <div class="col-lg-7">
-          <p class="section-eyebrow text-white opacity-75">Ghaziabad</p>
-          <h1 class="hero-title">Find Your <span>Dream Home</span><br>in Rajnagar Extension &amp; Indirapuram</h1>
-          <p class="hero-sub">Buy, sell or rent verified residential flats, <strong>Luxe villas &amp; builder floors</strong>, and commercial properties in Ghaziabad. 300+ verified listings await.</p>
+          <p class="section-eyebrow text-white opacity-75">Ghaziabad · Uttar Pradesh</p>
+          <h1 class="hero-title">Find Your <span>Checked Home</span><br>in Raj Nagar Extension &amp; Ghaziabad</h1>
+          <p class="hero-sub">Buy, sell or rent physically checked residential flats, <strong>Luxe villas &amp; builder floors</strong>, and commercial properties. Transparent fees &amp; direct local support.</p>
         </div>
       </div>
     </div>
@@ -466,21 +484,21 @@
               </div>
             </div>
           </div>
-          <div class="hero-post-row"><span>Own a property?</span> <a href="#contact" class="hero-post-link"><i class="bi bi-plus-circle-fill"></i> Post it FREE</a> · <a href="/luxe/" style="color:#12100d;font-weight:800;text-decoration:none;"><i class="bi bi-gem" style="color:#c8651b;"></i> Explore Luxe Villas &amp; Floors</a></div>
+          <div class="hero-post-row"><span>Own a property?</span> <a href="#contact" onclick="switchContactTab('owner')" class="hero-post-link"><i class="bi bi-plus-circle-fill"></i> List it FREE</a> · <a href="#fees" style="color:var(--dark);font-weight:700;text-decoration:none;">View Clear Fees</a> · <a href="/luxe/" style="color:#12100d;font-weight:800;text-decoration:none;"><i class="bi bi-gem" style="color:#c8651b;"></i> Explore Luxe</a></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- STATS -->
+<!-- LIVE INVENTORY STATS (100% REAL NUMBERS FROM SHEET) -->
 <div class="stats-bar" id="statsBar">
   <div class="container">
     <div class="row text-center gy-3">
-      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">300+</div><div class="stat-label">Active Listings</div></div></div>
-      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Happy Families</div></div></div>
-      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">76+</div><div class="stat-label">Societies &amp; Hubs</div></div></div>
-      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num">10 Yrs</div><div class="stat-label">Local Expertise</div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num" id="liveTotalCount">—</div><div class="stat-label">Checked Listings Live</div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num" id="liveResCount">—</div><div class="stat-label">Residential Homes</div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num" id="liveRentalCount">—</div><div class="stat-label">Active Rentals</div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-item"><div class="stat-num" id="liveCommLuxeCount">—</div><div class="stat-label">Commercial &amp; Luxe</div></div></div>
     </div>
   </div>
 </div>
@@ -510,7 +528,7 @@
       <button class="fbtn f-residential" data-filter="rent">🔑 For Rent</button>
       <button class="fbtn f-residential" data-filter="new">✨ New Projects</button>
     </div>
-    <div id="no-results-res" style="display:none;"><p class="text-muted py-4 text-center">No properties match this filter.</p></div>
+    <div id="no-results-res" style="display:none;"><p class="text-muted py-4 text-center">No residential properties match this filter right now. <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20please%20share%20live%20residential%20options%20in%20Ghaziabad." target="_blank" rel="noopener" style="color:#146c35;font-weight:700;">WhatsApp your requirement</a>.</p></div>
     <div class="row g-3" id="resGrid"></div>
   </div>
 </section>
@@ -531,7 +549,7 @@
       <button class="fbtn f-commercial" data-filter="rent">🏪 Rent / Lease</button>
       <button class="fbtn f-commercial" data-filter="new">✨ New Launch</button>
     </div>
-    <div id="no-results-comm" style="display:none;"><p class="text-muted py-4 text-center">No commercial properties match this filter.</p></div>
+    <div id="no-results-comm" style="display:none;"><p class="text-muted py-4 text-center">No commercial properties match this filter right now. <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20please%20share%20live%20commercial%20options%20in%20Ghaziabad." target="_blank" rel="noopener" style="color:#146c35;font-weight:700;">Ask us on WhatsApp</a>.</p></div>
     <div class="row g-3" id="commGrid"></div>
   </div>
 </section>
@@ -560,15 +578,65 @@
   </div>
 </section>
 
+<!-- TRANSPARENT BROKERAGE & FEES (P1 #6) -->
+<section id="fees" class="py-5" style="background:#fff">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-eyebrow">Zero Hidden Charges</p>
+      <h2 class="section-title">Transparent Brokerage &amp; Fees</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="text-muted mx-auto mt-3" style="max-width:620px;">You pay only when a deal successfully closes. Listing your property on GharKhojoNa is completely free for owners.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="fee-card">
+          <span class="badge bg-primary align-self-start">Rentals</span>
+          <div class="fee-rate">15 Days Rent</div>
+          <div class="small text-muted">Standard Ghaziabad brokerage (from each side)</div>
+          <ul class="fee-list">
+            <li><i class="bi bi-check-circle-fill"></i><span>Payable only after agreement signing &amp; key handover</span></li>
+            <li><i class="bi bi-check-circle-fill"></i><span>Includes physical visit, police verification &amp; rent agreement support</span></li>
+            <li><i class="bi bi-check-circle-fill"></i><span>Zero upfront visiting or registration fees</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="fee-card">
+          <span class="badge bg-success align-self-start">Resale (Buy / Sell)</span>
+          <div class="fee-rate">1% of Deal Value</div>
+          <div class="small text-muted">From buyer &amp; seller on final agreed price</div>
+          <ul class="fee-list">
+            <li><i class="bi bi-check-circle-fill"></i><span>Payable only upon Agreement to Sell / Registry closure</span></li>
+            <li><i class="bi bi-check-circle-fill"></i><span>Includes title check guidance, loan coordination &amp; registry support</span></li>
+            <li><i class="bi bi-check-circle-fill"></i><span>Clear written fee confirmation before token money</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="fee-card fee-zero">
+          <span class="badge bg-dark text-warning align-self-start">New Launches &amp; Channel Partners</span>
+          <div class="fee-rate">0% Buyer Fee</div>
+          <div class="small text-muted">Direct builder pricing — zero brokerage from buyer</div>
+          <ul class="fee-list">
+            <li><i class="bi bi-check-circle-fill" style="color:#1f7a3f;"></i><span>Applies to authorized projects like Atulyam Residency, Entillia One &amp; Kingdom Homes</span></li>
+            <li><i class="bi bi-check-circle-fill" style="color:#1f7a3f;"></i><span>Direct builder allotment, RERA verification &amp; best floor selection</span></li>
+            <li><i class="bi bi-check-circle-fill" style="color:#1f7a3f;"></i><span>Free site visits across Raj Nagar Extension &amp; Ghaziabad</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- POST BANNER -->
 <section class="post-banner" id="postBannerSection">
   <div class="container">
     <div class="pb-inner">
       <div>
         <div class="pb-title">Own a flat, villa, floor or shop in Ghaziabad?</div>
-        <div class="pb-sub">List it FREE &mdash; genuine buyers and tenants contact you directly.</div>
+        <div class="pb-sub">List it FREE &mdash; structured owner intake for faster, verified tenants and buyers.</div>
       </div>
-      <a href="#contact" class="btn-cta-post"><i class="bi bi-plus-circle-fill"></i> Post Free Property <span class="free">FREE</span></a>
+      <a href="#contact" onclick="switchContactTab('owner')" class="btn-cta-post"><i class="bi bi-plus-circle-fill"></i> Post Free Property <span class="free">FREE</span></a>
     </div>
   </div>
 </section>
@@ -582,10 +650,10 @@
       <div class="section-divider mx-auto"></div>
     </div>
     <div class="row g-4">
-      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-patch-check-fill"></i></div><div class="why-title">100% Verified Listings</div><div class="why-desc">Every property in Ghaziabad is physically verified by our local agents. <a href="/verification-process/" style="color:var(--primary);font-weight:600;">See our 4-step process</a>.</div></div></div>
-      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-people-fill"></i></div><div class="why-title">Local Area Experts</div><div class="why-desc">Our team knows every society, builder, and project in Ghaziabad inside out.</div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-patch-check-fill"></i></div><div class="why-title">Physically Checked Homes</div><div class="why-desc">We inspect properties in Ghaziabad before listing. <a href="/verification-process/" style="color:var(--primary);font-weight:600;">See our 4-step process</a>.</div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-people-fill"></i></div><div class="why-title">Local Area Experts</div><div class="why-desc">On-ground knowledge of societies, builders, maintenance, and registry rules in Ghaziabad.</div></div></div>
       <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-shield-lock-fill"></i></div><div class="why-title">Safe Transactions</div><div class="why-desc">Registry assistance, legal paperwork, and home loan tie-ups ensure every deal is smooth and secure.</div></div></div>
-      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-lightning-charge-fill"></i></div><div class="why-title">Quick Turnaround</div><div class="why-desc">From site visit to possession — our streamlined process closes deals faster than anyone in the area.</div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="why-card"><div class="why-icon"><i class="bi bi-cash-coin"></i></div><div class="why-title">Clear Written Fees</div><div class="why-desc">Upfront brokerage terms with zero visiting charges and zero buyer fee on new launches.</div></div></div>
     </div>
   </div>
 </section>
@@ -600,14 +668,14 @@
     </div>
     <div class="area-feature mb-5">
       <div class="row g-0 align-items-stretch">
-        <div class="col-lg-5"><img loading="lazy" decoding="async" src="assets/Rajnagar_extension.jpeg" alt="Rajnagar Extension, Ghaziabad"></div>
+        <div class="col-lg-5"><img loading="lazy" decoding="async" src="assets/Rajnagar_extension.jpeg" alt="Raj Nagar Extension, Ghaziabad"></div>
         <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
           <span class="area-flag mb-3 align-self-start">&#9733; Primary Focus</span>
-          <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--dark)">Rajnagar Extension</h3>
-          <p class="text-muted">Our home market in Ghaziabad. Browse 75+ residential societies, luxury floors, and commercial properties here.</p>
+          <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--dark)">Raj Nagar Extension</h3>
+          <p class="text-muted">Our home market in Ghaziabad. Browse checked residential flats, luxury floors, and commercial spaces here.</p>
           <div class="area-actions">
             <a href="/property-in-rajnagar-extension/" class="aa-view"><i class="bi bi-buildings"></i> Explore Hub</a>
-            <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20am%20looking%20for%20property%20in%20Rajnagar%20Extension%2C%20Ghaziabad." target="_blank" rel="noopener" class="aa-wa"><i class="bi bi-whatsapp"></i> WhatsApp Us</a>
+            <a href="https://wa.me/919625027172?text=Hello%20GharKhojoNa%2C%20I%20am%20looking%20for%20property%20in%20Raj%20Nagar%20Extension%2C%20Ghaziabad." target="_blank" rel="noopener" class="aa-wa"><i class="bi bi-whatsapp"></i> WhatsApp Us</a>
           </div>
         </div>
       </div>
@@ -694,38 +762,106 @@
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT: QUALIFIED ENQUIRY + STRUCTURED OWNER INTAKE (P1 #8 & #10) -->
 <section id="contact" class="contact-section">
   <div class="container">
     <div class="row g-5">
       <div class="col-lg-5">
         <p class="section-eyebrow">Get In Touch</p>
-        <h2 class="section-title mb-3">We're Here to Help You Find Your Home</h2>
+        <h2 class="section-title mb-3">We're Here to Help You Find or List Your Property</h2>
         <div class="section-divider mb-4"></div>
         <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-telephone-fill"></i></div><div><div class="contact-text-title">Phone / WhatsApp</div><div class="contact-text-val"><a href="tel:+919625027172" style="color:inherit;text-decoration:none">+91 96250 27172</a></div></div></div>
         <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-envelope-fill"></i></div><div><div class="contact-text-title">Email</div><div class="contact-text-val"><a href="mailto:webservices.mng@gmail.com" style="color:inherit;text-decoration:none">care@gharkhojona.com</a></div></div></div>
+        <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div><div><div class="contact-text-title">Service Area</div><div class="contact-text-val">Raj Nagar Extension &amp; Ghaziabad, Uttar Pradesh</div></div></div>
         <div class="contact-info-item"><div class="contact-icon"><i class="bi bi-clock-fill"></i></div><div><div class="contact-text-title">Working Hours</div><div class="contact-text-val">Mon – Sun: 9:00 AM – 7:00 PM</div></div></div>
       </div>
       <div class="col-lg-7">
-        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:32px">
-          <div id="form-success" style="display:none;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);border-radius:10px;padding:20px;text-align:center;color:#fff;margin-bottom:20px"><strong>Thank you! We'll call you back within 2 hours.</strong></div>
+        <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:28px">
+          <div class="cf-tabs">
+            <button type="button" class="cf-tab active" id="tabEnquiryBtn" onclick="switchContactTab('enquiry')"><i class="bi bi-search me-1"></i>Buy / Rent Enquiry</button>
+            <button type="button" class="cf-tab" id="tabOwnerBtn" onclick="switchContactTab('owner')"><i class="bi bi-house-add-fill me-1"></i>List Your Property (Free)</button>
+          </div>
+
+          <div id="form-success" style="display:none;background:rgba(37,211,102,.15);border:1px solid rgba(37,211,102,.4);border-radius:10px;padding:20px;text-align:center;color:#fff;margin-bottom:16px">
+            <strong id="formSuccessTitle">Thank you! Our local advisor will call you back shortly.</strong>
+            <div class="mt-3"><a id="formSuccessWa" href="https://wa.me/919625027172" target="_blank" rel="noopener" class="btn btn-success btn-sm fw-bold"><i class="bi bi-whatsapp me-1"></i>Send Instant WhatsApp Confirmation</a></div>
+          </div>
+
+          <!-- TAB 1: QUALIFIED BUY / RENT ENQUIRY -->
           <form id="lead-form" action="https://formspree.io/f/mvzlqlve" method="POST" class="contact-form">
-            <input type="hidden" name="_subject" value="New Property Enquiry – GharKhojoNa Ghaziabad">
+            <input type="hidden" name="_subject" value="Qualified Property Enquiry – GharKhojoNa Ghaziabad">
             <input type="hidden" name="_replyto" value="webservices.mng@gmail.com">
-            <input type="hidden" name="source" value="gharkhojona-website">
+            <input type="hidden" name="form_type" value="buyer_tenant_enquiry">
+            <input type="hidden" name="lead_source" class="gk-lead-source" value="website">
             <div class="row g-3">
-              <div class="col-md-6"><input type="text" name="full_name" class="form-control" placeholder="Your Full Name" required></div>
-              <div class="col-md-6"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" required></div>
-              <div class="col-md-6"><input type="email" name="email" class="form-control" placeholder="Email Address (optional)"></div>
+              <div class="col-md-6"><input type="text" name="full_name" class="form-control" placeholder="Your Full Name *" required></div>
+              <div class="col-md-6"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number *" required></div>
               <div class="col-md-6">
                 <select name="enquiry_type" class="form-control form-select" required>
-                  <option value="">I want to...</option>
-                  <option>Buy a Property</option><option>Rent a Property</option><option>Luxe Villa / Luxury Floor</option><option>Sell my Property</option><option>List for Rent</option><option>Commercial Space</option><option>General Enquiry</option>
+                  <option value="">I want to... *</option>
+                  <option>Buy a Flat / Home</option>
+                  <option>Rent a Flat / Home</option>
+                  <option>Luxe Villa / Builder Floor</option>
+                  <option>Buy / Lease Commercial Space</option>
                 </select>
               </div>
-              <div class="col-12"><select name="society" class="form-control form-select" id="contactSocietySelect"><option value="">Preferred Society / Area</option></select></div>
-              <div class="col-12"><textarea name="message" class="form-control" rows="3" placeholder="Tell us your requirements..."></textarea></div>
-              <div class="col-12"><button type="submit" id="submit-btn" class="btn-search w-100 py-3">Send Enquiry — We'll Call Back in 2 Hrs</button></div>
+              <div class="col-md-6">
+                <select name="bhk" class="form-control form-select" required>
+                  <option value="">Preferred BHK / Unit *</option>
+                  <option>1 BHK / Studio</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK+</option><option>Shop / Office</option>
+                </select>
+              </div>
+              <div class="col-md-6"><input type="text" name="budget" class="form-control" placeholder="Budget (e.g. ₹18k/mo or ₹75 Lakh) *" required></div>
+              <div class="col-md-6">
+                <select name="timeline" class="form-control form-select" required>
+                  <option value="">Move-in / Buying Timeline *</option>
+                  <option>Immediate (Within 15 days)</option>
+                  <option>Within 1–2 Months</option>
+                  <option>Within 3–6 Months</option>
+                  <option>Just Exploring</option>
+                </select>
+              </div>
+              <div class="col-12"><select name="society" class="form-control form-select" id="contactSocietySelect"><option value="">Preferred Locality / Society</option></select></div>
+              <div class="col-12"><textarea name="message" class="form-control" rows="2" placeholder="Any extra preferences (floor, facing, furnishing...)"></textarea></div>
+              <div class="col-12"><button type="submit" id="submit-btn" class="btn-search w-100 py-3">Send Enquiry</button></div>
+            </div>
+          </form>
+
+          <!-- TAB 2: STRUCTURED OWNER PROPERTY INTAKE -->
+          <form id="owner-form" action="https://formspree.io/f/mvzlqlve" method="POST" class="contact-form" style="display:none;">
+            <input type="hidden" name="_subject" value="Owner Property Listing – GharKhojoNa Ghaziabad">
+            <input type="hidden" name="_replyto" value="webservices.mng@gmail.com">
+            <input type="hidden" name="form_type" value="owner_property_intake">
+            <input type="hidden" name="lead_source" class="gk-lead-source" value="website">
+            <div class="row g-3">
+              <div class="col-md-6"><input type="text" name="owner_name" class="form-control" placeholder="Owner Full Name *" required></div>
+              <div class="col-md-6"><input type="tel" name="owner_whatsapp" class="form-control" placeholder="Owner WhatsApp Number *" required></div>
+              <div class="col-md-6">
+                <select name="listing_for" class="form-control form-select" required>
+                  <option value="">Listing For... *</option>
+                  <option>For Rent</option><option>For Sale</option><option>Commercial Lease / Sale</option>
+                </select>
+              </div>
+              <div class="col-md-6"><select name="society" class="form-control form-select" id="ownerSocietySelect" required><option value="">Society / Project *</option></select></div>
+              <div class="col-md-4">
+                <select name="bhk" class="form-control form-select" required>
+                  <option value="">BHK / Type *</option>
+                  <option>1 BHK / Studio</option><option>2 BHK</option><option>3 BHK</option><option>4 BHK+</option><option>Villa / Floor</option><option>Shop / Office</option>
+                </select>
+              </div>
+              <div class="col-md-4"><input type="text" name="expected_price" class="form-control" placeholder="Rent/mo or Sale Price *" required></div>
+              <div class="col-md-4"><input type="text" name="maintenance" class="form-control" placeholder="Maintenance (e.g. ₹2,500/mo)"></div>
+              <div class="col-md-4"><input type="text" name="security_deposit" class="form-control" placeholder="Deposit (if Rent)"></div>
+              <div class="col-md-4">
+                <select name="furnishing" class="form-control form-select">
+                  <option value="">Furnishing Status</option>
+                  <option>Unfurnished</option><option>Semi-Furnished</option><option>Fully Furnished</option>
+                </select>
+              </div>
+              <div class="col-md-4"><input type="text" name="floor" class="form-control" placeholder="Floor (e.g. 6th of 14)"></div>
+              <div class="col-md-6"><input type="text" name="available_from" class="form-control" placeholder="Available From (e.g. Immediate / 1 Feb)"></div>
+              <div class="col-md-6"><input type="url" name="media_link" class="form-control" placeholder="Google Drive Photos/Video Link (optional)"></div>
+              <div class="col-12"><button type="submit" id="owner-submit-btn" class="btn-search w-100 py-3">Submit Free Owner Listing</button></div>
             </div>
           </form>
         </div>
@@ -734,15 +870,21 @@
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- FOOTER (Facebook + @ghar_khojona Instagram added; Admin Login removed) -->
 <footer>
   <div class="container">
     <div class="row g-4">
       <div class="col-lg-3 col-md-6">
         <div class="footer-brand"><i class="bi bi-house-heart-fill me-1"></i>GharKhojoNa</div>
-        <p class="footer-desc">Ghaziabad's most trusted real estate platform for residential, Luxe villas &amp; floors, and commercial properties.</p>
+        <p class="footer-desc">Hyper-local real estate advisor for checked residential, Luxe villas &amp; floors, and commercial properties in Ghaziabad, Uttar Pradesh.</p>
+        <p style="font-size:.78rem;margin-top:6px;">Serving Raj Nagar Extension, Indirapuram &amp; Ghaziabad, UP</p>
+        <!-- UP-RERA Agent Slot: uncomment once registration ID is issued
+        <p style="font-size:.75rem;margin-top:4px;">UP-RERA Agent Reg: YOUR_ID · <a href="https://www.up-rera.in" target="_blank" rel="noopener">up-rera.in</a></p>
+        -->
         <div class="social-icons mt-3">
           <a href="https://wa.me/919625027172" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.facebook.com/gharkhojona/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/ghar_khojona/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
           <a href="https://www.youtube.com/@GharKhojoNa" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
         </div>
       </div>
@@ -750,6 +892,7 @@
         <div class="footer-heading">Explore</div>
         <ul class="footer-links">
           <li><a href="/luxe/" style="color:#f5c842!important;font-weight:700;">✦ Luxe Villas &amp; Floors</a></li>
+          <li><a href="#fees">Brokerage &amp; Fees</a></li>
           <li><a href="/about-us/">About GharKhojoNa</a></li>
           <li><a href="/verification-process/">Verification Process</a></li>
           <li><a href="/contact-us/">Contact Us</a></li>
@@ -760,7 +903,7 @@
         <ul class="footer-links">
           <li><a href="/privacy-policy/">Privacy Policy</a></li>
           <li><a href="/terms/">Terms &amp; Disclaimer</a></li>
-          <li><a href="#" onclick="openAdminLogin();return false">Admin Login</a></li>
+          <li><a href="#contact" onclick="switchContactTab('owner')">List Your Property (Free)</a></li>
         </ul>
       </div>
       <div class="col-lg-3 col-md-6">
@@ -773,7 +916,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 GharKhojoNa – Ghaziabad (Rajnagar Extension &amp; Indirapuram). All rights reserved.</p>
+      <p>© 2026 GharKhojoNa – Ghaziabad, Uttar Pradesh. All rights reserved.</p>
       <p><a href="mailto:webservices.mng@gmail.com">care@gharkhojona.com</a></p>
     </div>
   </div>
@@ -827,7 +970,7 @@
   </div>
 </div>
 
-<!-- ADMIN LOGIN MODAL -->
+<!-- ADMIN LOGIN MODAL (Private: access via ?admin=1 or 5 clicks on logo) -->
 <div id="adminLoginModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:99000;align-items:center;justify-content:center;">
   <div style="background:#fff;border-radius:16px;width:100%;max-width:380px;margin:16px;overflow:hidden;">
     <div style="background:var(--primary);padding:18px 22px;color:#fff;display:flex;justify-content:space-between;align-items:center;">
@@ -1017,14 +1160,18 @@ const SOCIETIES_COMM = [
 function populateSocietySelectors() {
   const sSel = document.getElementById('societySelect');
   const cSel = document.getElementById('contactSocietySelect');
+  const oSel = document.getElementById('ownerSocietySelect');
   const dl = document.getElementById('societyList');
-  const buildOpts = (sel) => {
+  const buildOpts = (sel, placeholder) => {
     if (!sel) return;
-    sel.innerHTML = '<option value="">Select Society / Area</option>' +
+    sel.innerHTML = `<option value="">${placeholder}</option>` +
       '<optgroup label="Residential">' + SOCIETIES_RES.map(n => `<option>${n}</option>`).join('') + '</optgroup>' +
-      '<optgroup label="Commercial">' + SOCIETIES_COMM.map(n => `<option>${n}</option>`).join('') + '</optgroup>';
+      '<optgroup label="Commercial">' + SOCIETIES_COMM.map(n => `<option>${n}</option>`).join('') + '</optgroup>' +
+      '<option>Other / Not Listed</option>';
   };
-  buildOpts(sSel); buildOpts(cSel);
+  buildOpts(sSel, 'Select Society');
+  buildOpts(cSel, 'Preferred Locality / Society');
+  buildOpts(oSel, 'Society / Project *');
   if (dl) dl.innerHTML = SOCIETIES_RES.concat(SOCIETIES_COMM).map(n => `<option value="${n}"></option>`).join('');
 }
 
@@ -1063,15 +1210,17 @@ function safeImgOnError(img, fallback) {
   img.src = fallback || FALLBACK_IMG;
 }
 
+function cleanText(str) {
+  return String(str || '')
+    .replace(/maintainance/gi, 'Maintenance')
+    .replace(/uttar\s+prtadesh/gi, 'Uttar Pradesh');
+}
+
 function loadBannerSettings() {
   try {
     const raw = JSON.parse(localStorage.getItem(BANNER_CFG_KEY) || 'null');
     if (raw && raw.version === PARTNER_CFG_VERSION && Array.isArray(raw.banners) && raw.banners.length) {
-      return {
-        slider: raw.slider !== false,
-        popup: raw.popup !== false,
-        banners: raw.banners
-      };
+      return { slider: raw.slider !== false, popup: raw.popup !== false, banners: raw.banners };
     }
   } catch (e) {}
   return { slider: true, popup: true, banners: DEFAULT_PARTNERS.slice() };
@@ -1145,10 +1294,7 @@ function renderPartnerMarquee() {
   const sec = document.getElementById('partnerMarqueeSection');
   const track = document.getElementById('partnerMarqueeTrack');
   if (!track || !sec) return;
-  if (_bannerSettings.slider === false) {
-    sec.style.display = 'none';
-    return;
-  }
+  if (_bannerSettings.slider === false) { sec.style.display = 'none'; return; }
   sec.style.display = '';
   const active = _partnerCfg.filter(p => p.enabled !== false);
   const base = active.length ? active : DEFAULT_PARTNERS;
@@ -1194,33 +1340,20 @@ function openPartnerModal(encodedId) {
   imgEl.alt = p.name;
   document.getElementById('cpModalTitle').textContent = p.name;
   document.getElementById('cpModalSub').textContent = p.tagline || 'Authorized Channel Partner in Ghaziabad.';
-
   const preset = PARTNER_DETAIL_PRESETS[p.id] || null;
   const specsEl = document.getElementById('cpModalSpecs');
   const devEl = document.getElementById('cpModalDev');
   if (preset && preset.specs && preset.specs.length) {
     specsEl.innerHTML = preset.specs.map(s => `<div class="cp-spec-box"><i class="bi bi-check2-circle text-warning me-2"></i>${s}</div>`).join('');
     specsEl.style.display = 'grid';
-  } else {
-    specsEl.innerHTML = '';
-    specsEl.style.display = 'none';
-  }
-  if (preset && preset.developer) {
-    devEl.textContent = preset.developer;
-    devEl.style.display = 'block';
-  } else {
-    devEl.textContent = '';
-    devEl.style.display = 'none';
-  }
-
+  } else { specsEl.innerHTML = ''; specsEl.style.display = 'none'; }
+  if (preset && preset.developer) { devEl.textContent = preset.developer; devEl.style.display = 'block'; }
+  else { devEl.textContent = ''; devEl.style.display = 'none'; }
   document.getElementById('cpModalWa').href = 'https://wa.me/919625027172?text=' + encodeURIComponent('Hello GharKhojoNa, please share brochure & pricing for ' + p.name + '.');
   document.getElementById('cpDetailModal').classList.add('is-open');
   document.body.style.overflow = 'hidden';
 }
-function closePartnerModal() {
-  document.getElementById('cpDetailModal').classList.remove('is-open');
-  document.body.style.overflow = '';
-}
+function closePartnerModal() { document.getElementById('cpDetailModal').classList.remove('is-open'); document.body.style.overflow = ''; }
 
 function renderPartnerControlsInAdmin() {
   const wrap = document.getElementById('partnerToggleList');
@@ -1250,12 +1383,10 @@ function renderPartnerControlsInAdmin() {
 }
 
 function toggleGlobalSetting(key, val) {
-  const next = Object.assign({}, _bannerSettings, { [key]: val });
-  saveBannerSettingsLocal(next);
+  saveBannerSettingsLocal(Object.assign({}, _bannerSettings, { [key]: val }));
   renderPartnerMarquee();
   syncPartnerSettingsToSheet();
 }
-
 function togglePartnerEnabled(idx, enabled) {
   const nextBanners = _partnerCfg.slice();
   if (!nextBanners[idx]) return;
@@ -1264,10 +1395,8 @@ function togglePartnerEnabled(idx, enabled) {
   renderPartnerMarquee();
   syncPartnerSettingsToSheet();
 }
-
 function startEditPartner(idx) {
-  const p = _partnerCfg[idx];
-  if (!p) return;
+  const p = _partnerCfg[idx]; if (!p) return;
   document.getElementById('npEditId').value = p.id;
   document.getElementById('npName').value = p.name || '';
   document.getElementById('npTagline').value = p.tagline || '';
@@ -1276,7 +1405,6 @@ function startEditPartner(idx) {
   document.getElementById('npSaveBtn').textContent = 'Update Partner';
   document.getElementById('cancelPartnerEditBtn').style.display = 'inline-block';
 }
-
 function cancelPartnerEdit() {
   document.getElementById('npEditId').value = '';
   document.getElementById('npName').value = '';
@@ -1286,45 +1414,36 @@ function cancelPartnerEdit() {
   document.getElementById('npSaveBtn').textContent = 'Add Partner';
   document.getElementById('cancelPartnerEditBtn').style.display = 'none';
 }
-
 function savePartnerBanner() {
   const editId = (document.getElementById('npEditId').value || '').trim();
   const name = (document.getElementById('npName').value || '').trim();
   const tagline = (document.getElementById('npTagline').value || '').trim() || 'Authorized Channel Partner · Ghaziabad';
   const img = (document.getElementById('npImg').value || '').trim() || FALLBACK_IMG;
   if (!name) return;
-
   let nextBanners = _partnerCfg.slice();
   if (editId) {
     const idx = nextBanners.findIndex(p => p.id === editId);
-    if (idx >= 0) {
-      nextBanners[idx] = Object.assign({}, nextBanners[idx], { name, tagline, img });
-    }
+    if (idx >= 0) nextBanners[idx] = Object.assign({}, nextBanners[idx], { name, tagline, img });
   } else {
     const id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-' + Date.now().toString(36);
     const soonIdx = nextBanners.findIndex(p => p.isPlaceholder);
     const newItem = { id, name, tagline, img, enabled: true };
-    if (soonIdx >= 0) nextBanners.splice(soonIdx, 0, newItem);
-    else nextBanners.push(newItem);
+    if (soonIdx >= 0) nextBanners.splice(soonIdx, 0, newItem); else nextBanners.push(newItem);
   }
-
   saveBannerSettingsLocal(Object.assign({}, _bannerSettings, { banners: nextBanners }));
   cancelPartnerEdit();
   renderPartnerControlsInAdmin();
   renderPartnerMarquee();
   syncPartnerSettingsToSheet();
 }
-
 function deletePartnerBanner(idx) {
   const p = _partnerCfg[idx];
   if (!p || !confirm('Remove channel partner "' + p.name + '"?')) return;
-  const nextBanners = _partnerCfg.filter((_, i) => i !== idx);
-  saveBannerSettingsLocal(Object.assign({}, _bannerSettings, { banners: nextBanners }));
+  saveBannerSettingsLocal(Object.assign({}, _bannerSettings, { banners: _partnerCfg.filter((_, i) => i !== idx) }));
   renderPartnerControlsInAdmin();
   renderPartnerMarquee();
   syncPartnerSettingsToSheet();
 }
-
 function resetPartnersToChannel() {
   saveBannerSettingsLocal({ slider: true, popup: true, banners: DEFAULT_PARTNERS.slice() });
   cancelPartnerEdit();
@@ -1334,6 +1453,44 @@ function resetPartnersToChannel() {
 }
 
 function isLuxeProp(p) { return p.type === 'luxe' || p.badge === 'luxe'; }
+
+function cardMatchesFilter(card, filter) {
+  if (filter === 'all') return true;
+  const cat = (card.dataset.cat || '').toLowerCase();
+  const badge = (card.dataset.badge || '').toLowerCase();
+  if (filter === 'new') return cat === 'new' || badge === 'new' || badge === 'sell';
+  return cat === filter || badge === filter;
+}
+
+function applyFilterToGrid(barId, gridId, noResultsId, filter) {
+  const bar = document.getElementById(barId);
+  const grid = document.getElementById(gridId);
+  const noRes = document.getElementById(noResultsId);
+  if (!bar || !grid) return;
+  bar.querySelectorAll('.fbtn').forEach(b => b.classList.toggle('active', b.dataset.filter === filter));
+  const cards = grid.querySelectorAll('[data-cat]');
+  let visible = 0;
+  cards.forEach(card => {
+    const show = cardMatchesFilter(card, filter);
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  if (noRes) noRes.style.display = (cards.length > 0 && visible === 0) ? 'block' : 'none';
+}
+
+function applyResFilter(filter) {
+  applyFilterToGrid('resFilerBar', 'resGrid', 'no-results-res', filter);
+}
+
+function bindFilterBar(barId, gridId, noResultsId) {
+  const bar = document.getElementById(barId);
+  if (!bar) return;
+  bar.addEventListener('click', (e) => {
+    const btn = e.target.closest('.fbtn');
+    if (!btn) return;
+    applyFilterToGrid(barId, gridId, noResultsId, btn.dataset.filter || 'all');
+  });
+}
 
 function buildCardHTML(p) {
   const luxe = isLuxeProp(p);
@@ -1346,20 +1503,23 @@ function buildCardHTML(p) {
   const catCls = luxe ? 'cat-luxe' : (p.type === 'residential' ? 'cat-residential' : 'cat-commercial');
   const catLbl = luxe ? 'Luxe' : (p.type === 'residential' ? 'Residential' : 'Commercial');
   const src = p.img || FALLBACK_IMG;
-  const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in ' + p.title + ' (' + p.price + ').');
+  const title = cleanText(p.title);
+  const loc = cleanText(p.loc);
+  const desc = cleanText(p.desc);
+  const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in ' + title + ' (' + p.price + ').');
   return `
-  <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-type="${p.type}" data-cat="${p.cat}" data-badge="${p.badge || ''}" data-society="${p.society || ''}">
+  <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-type="${p.type || ''}" data-cat="${(p.cat || 'buy').toLowerCase()}" data-badge="${(p.badge || '').toLowerCase()}" data-society="${p.society || ''}">
     <div class="prop-card${luxe ? ' prop-card-luxe' : ''}">
       <div class="prop-img-wrap">
-        <img src="${src}" alt="${p.title}" loading="lazy" decoding="async" onerror="safeImgOnError(this, '${FALLBACK_IMG}')">
+        <img src="${src}" alt="${title}" loading="lazy" decoding="async" onerror="safeImgOnError(this, '${FALLBACK_IMG}')">
         <span class="prop-badge ${badgeCls}">${badgeLabel}</span>
         <span class="prop-cat-tag ${catCls}">${catLbl}</span>
       </div>
       <div class="prop-body">
         <div class="prop-price">${p.price}</div>
-        <div class="prop-title">${p.title}</div>
-        <div class="prop-location"><i class="bi bi-geo-alt-fill"></i> ${p.loc}</div>
-        <div class="prop-desc">${p.desc || ''}</div>
+        <div class="prop-title">${title}</div>
+        <div class="prop-location"><i class="bi bi-geo-alt-fill"></i> ${loc}</div>
+        <div class="prop-desc">${desc}</div>
       </div>
       <div class="prop-footer">
         ${p.bhk ? `<span><i class="bi bi-door-open"></i> ${p.bhk}</span>` : ''}
@@ -1380,19 +1540,36 @@ function renderWebsiteCards() {
   const luxe = live.filter(p => isLuxeProp(p));
   const res  = live.filter(p => !isLuxeProp(p) && p.type === 'residential');
   const comm = live.filter(p => !isLuxeProp(p) && p.type === 'commercial');
+
   document.getElementById('resGrid').innerHTML  = res.length  ? res.map(buildCardHTML).join('')  : '<div class="col-12 text-center py-4 text-muted">No residential listings yet.</div>';
   document.getElementById('commGrid').innerHTML = comm.length ? comm.map(buildCardHTML).join('') : '<div class="col-12 text-center py-4 text-muted">No commercial listings yet.</div>';
   document.getElementById('luxeGrid').innerHTML = luxe.length ? luxe.map(buildCardHTML).join('') : '<div class="col-12 text-center py-4" style="color:rgba(255,255,255,.75);">Private Villas &amp; 4 BHK Luxury Floors available on request. <a href="/luxe/" style="color:#f5c842;font-weight:700;">Open /luxe/</a></div>';
+
+  /* Default to 'all' on load so listings are always visible immediately */
+  applyFilterToGrid('resFilerBar', 'resGrid', 'no-results-res', 'all');
+  applyFilterToGrid('commFilterBar', 'commGrid', 'no-results-comm', 'all');
+  applyFilterToGrid('luxeFilterBar', 'luxeGrid', 'no-results-luxe', 'all');
   updateStats();
 }
 
 function updateStats() {
   const live = _props.filter(p => PUBLIC_STATUSES.includes(p.status || 'active'));
-  document.getElementById('statRes').textContent  = live.filter(p => !isLuxeProp(p) && p.type === 'residential').length;
-  document.getElementById('statComm').textContent = live.filter(p => !isLuxeProp(p) && p.type === 'commercial').length;
-  document.getElementById('statLuxe').textContent = live.filter(p => isLuxeProp(p)).length;
-  document.getElementById('statBuy').textContent  = live.filter(p => p.cat === 'buy').length;
-  document.getElementById('statRent').textContent = live.filter(p => p.cat === 'rent').length;
+  const resN = live.filter(p => !isLuxeProp(p) && p.type === 'residential').length;
+  const commN = live.filter(p => !isLuxeProp(p) && p.type === 'commercial').length;
+  const luxeN = live.filter(p => isLuxeProp(p)).length;
+  const rentN = live.filter(p => (p.cat || '').toLowerCase() === 'rent').length;
+  const buyN = live.filter(p => (p.cat || '').toLowerCase() === 'buy').length;
+
+  const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+  setText('liveTotalCount', live.length);
+  setText('liveResCount', resN);
+  setText('liveRentalCount', rentN);
+  setText('liveCommLuxeCount', commN + luxeN);
+  setText('statRes', resN);
+  setText('statComm', commN);
+  setText('statLuxe', luxeN);
+  setText('statBuy', buyN);
+  setText('statRent', rentN);
 }
 
 async function loadProps() {
@@ -1424,7 +1601,23 @@ document.querySelectorAll('#searchTabs .stab').forEach(tab => {
     updateBudget(document.getElementById('budgetSlider').value);
   });
 });
-function scrollToListings() { document.getElementById('listings').scrollIntoView({ behavior: 'smooth' }); }
+function scrollToListings() {
+  if (currentMode === 'sell') {
+    switchContactTab('owner');
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    return;
+  }
+  if (currentMode === 'commercial') {
+    document.getElementById('commercial').scrollIntoView({ behavior: 'smooth' });
+    return;
+  }
+  if (currentMode === 'luxe') {
+    document.getElementById('luxe').scrollIntoView({ behavior: 'smooth' });
+    return;
+  }
+  applyResFilter(currentMode === 'rent' ? 'rent' : (currentMode === 'new' ? 'new' : 'buy'));
+  document.getElementById('listings').scrollIntoView({ behavior: 'smooth' });
+}
 
 function runGkCalc() {
   const priceL = parseFloat(document.getElementById('calcPrice').value || 65);
@@ -1450,6 +1643,67 @@ function runGkCalc() {
   document.getElementById('outTotalGov').textContent = fmtL(stamp + reg);
 }
 
+/* Contact Tabs + Auto Lead Source Tagging + AJAX Submit */
+function switchContactTab(tab) {
+  const isOwner = tab === 'owner';
+  document.getElementById('tabEnquiryBtn').classList.toggle('active', !isOwner);
+  document.getElementById('tabOwnerBtn').classList.toggle('active', isOwner);
+  document.getElementById('lead-form').style.display = isOwner ? 'none' : 'block';
+  document.getElementById('owner-form').style.display = isOwner ? 'block' : 'none';
+  document.getElementById('form-success').style.display = 'none';
+}
+
+function detectLeadSource() {
+  try {
+    const sp = new URLSearchParams(location.search);
+    const utm = sp.get('utm_source') || sp.get('source');
+    if (utm) return utm;
+    if (document.referrer) {
+      const host = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (host && host.indexOf('gharkhojona') === -1) return host;
+    }
+  } catch (e) {}
+  return 'direct-website';
+}
+
+function wireContactForms() {
+  const src = detectLeadSource();
+  document.querySelectorAll('.gk-lead-source').forEach(el => { el.value = src; });
+
+  ['lead-form', 'owner-form'].forEach(formId => {
+    const f = document.getElementById(formId);
+    if (!f) return;
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = f.querySelector('button[type="submit"]');
+      const orig = btn.textContent;
+      btn.disabled = true; btn.textContent = 'Sending...';
+      try {
+        const fd = new FormData(f);
+        const res = await fetch(f.action, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } });
+        if (res.ok) {
+          f.style.display = 'none';
+          const box = document.getElementById('form-success');
+          const isOwner = formId === 'owner-form';
+          document.getElementById('formSuccessTitle').textContent = isOwner
+            ? 'Property details received! Our team will verify and list it shortly.'
+            : 'Thank you! Our local advisor will call you back shortly.';
+          const waMsg = isOwner
+            ? `Hello GharKhojoNa, I just submitted my ${fd.get('bhk') || ''} (${fd.get('listing_for') || ''}) in ${fd.get('society') || ''} at ${fd.get('expected_price') || ''}. Please confirm.`
+            : `Hello GharKhojoNa, I just enquired for ${fd.get('bhk') || ''} (${fd.get('enquiry_type') || ''}) with budget ${fd.get('budget') || ''}.`;
+          document.getElementById('formSuccessWa').href = 'https://wa.me/919625027172?text=' + encodeURIComponent(waMsg);
+          box.style.display = 'block';
+          f.reset();
+        } else {
+          btn.disabled = false; btn.textContent = 'Error – Please WhatsApp Us';
+        }
+      } catch (err) {
+        btn.disabled = false; btn.textContent = orig;
+      }
+    });
+  });
+}
+
 function shareProp(id) {
   const p = _props.find(x => String(x.id) === String(id));
   if (!p) return;
@@ -1468,8 +1722,22 @@ function closeShare() { document.getElementById('shareModal').style.display = 'n
 function openDrawer() { document.getElementById('sideDrawer').style.transform = 'translateX(0)'; document.getElementById('drawerOverlay').style.display = 'block'; }
 function closeDrawer() { document.getElementById('sideDrawer').style.transform = 'translateX(-100%)'; document.getElementById('drawerOverlay').style.display = 'none'; }
 
+/* Private Admin Login: ?admin=1 OR 5 clicks on navbar logo */
 function openAdminLogin() { document.getElementById('adminLoginModal').style.display = 'flex'; }
 function closeAdminLogin() { document.getElementById('adminLoginModal').style.display = 'none'; }
+(function initPrivateAdminTrigger() {
+  let clicks = 0, timer = null;
+  const logo = document.getElementById('logoTrigger');
+  if (logo) {
+    logo.addEventListener('click', (e) => {
+      clicks++;
+      clearTimeout(timer);
+      timer = setTimeout(() => { clicks = 0; }, 1600);
+      if (clicks >= 5) { e.preventDefault(); clicks = 0; openAdminLogin(); }
+    });
+  }
+})();
+
 async function doAdminLogin() {
   const user = document.getElementById('adminUserInput').value.trim();
   const pass = document.getElementById('adminPwInput').value;
@@ -1589,10 +1857,15 @@ function closeBannerPopup() { document.getElementById('gkBannerPopup').classList
 
 document.addEventListener('DOMContentLoaded', async () => {
   populateSocietySelectors();
+  bindFilterBar('resFilerBar', 'resGrid', 'no-results-res');
+  bindFilterBar('commFilterBar', 'commGrid', 'no-results-comm');
+  bindFilterBar('luxeFilterBar', 'luxeGrid', 'no-results-luxe');
+  wireContactForms();
   renderPartnerMarquee();
   runGkCalc();
   await Promise.all([loadProps(), fetchPartnerSettingsFromSheet()]);
   try {
+    if (new URLSearchParams(location.search).get('admin') === '1') openAdminLogin();
     if (!sessionStorage.getItem('gk_banner_popup_shown')) {
       setTimeout(() => {
         openBannerPopup();

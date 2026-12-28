@@ -6,9 +6,71 @@
   NODE_VERSION = "20"
 
 [[edge_functions]]
-  path = "/"
   function = "og-property"
+  path = "/"
 
+# ── P0 Dead-Slug Redirects ────────────────────────────────────
+[[redirects]]
+  from = "/properties/*"
+  to = "/#listings"
+  status = 301
+
+[[redirects]]
+  from = "/properties"
+  to = "/#listings"
+  status = 301
+
+[[redirects]]
+  from = "/luxe-villas-floors-ghaziabad/*"
+  to = "/luxe/"
+  status = 301
+
+[[redirects]]
+  from = "/luxe-villas-floors-ghaziabad"
+  to = "/luxe/"
+  status = 301
+
+[[redirects]]
+  from = "/sell/*"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/sell"
+  to = "/#contact"
+  status = 301
+
+[[redirects]]
+  from = "/terms-of-service/*"
+  to = "/terms/"
+  status = 301
+
+[[redirects]]
+  from = "/terms-of-service"
+  to = "/terms/"
+  status = 301
+
+[[redirects]]
+  from = "/societies"
+  to = "/#areas"
+  status = 301
+
+[[redirects]]
+  from = "/societies/"
+  to = "/#areas"
+  status = 301
+
+[[redirects]]
+  from = "/localities/*"
+  to = "/#areas"
+  status = 301
+
+[[redirects]]
+  from = "/localities"
+  to = "/#areas"
+  status = 301
+
+# ── Caching & Security Headers ────────────────────────────────
 [[headers]]
   for = "/assets/*"
   [headers.values]

@@ -190,7 +190,7 @@
     .btn-luxe-explore{background:linear-gradient(135deg,#f5c842,#d4af37);color:#0e0c09!important;font-weight:800;border-radius:30px;padding:10px 26px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 26px rgba(245,200,66,.22);transition:transform .2s;}
     .btn-luxe-explore:hover{transform:translateY(-2px);}
 
-    /* Cards (4-per-row desktop, 1 full crisp card on mobile) */
+    /* Cards (4-per-row desktop, 2-per-row mobile) */
     .prop-card{background:var(--card-bg);border-radius:14px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07);transition:transform .28s,box-shadow .28s;border:1px solid var(--border);height:100%;display:flex;flex-direction:column;}
     .prop-card:hover{transform:translateY(-6px);box-shadow:0 14px 40px rgba(0,0,0,.13);}
     .prop-card-luxe{background:#15120e;border:1px solid rgba(245,200,66,.35);color:#fff;}
@@ -364,6 +364,16 @@
       .area-actions a{flex:1 1 0;max-width:none;height:44px;font-size:.84rem;padding:0 10px;}
       .btn-cta-post{flex:1 1 100%;}
       .pb-inner{padding:20px 18px;text-align:center;justify-content:center;}
+    }
+    @media (max-width:575.98px){
+      .prop-img-wrap{height:130px;}
+      .prop-body{padding:10px 10px 8px;}
+      .prop-price{font-size:1rem;}
+      .prop-title{font-size:.82rem;}
+      .prop-footer{padding:7px 10px;gap:6px;font-size:.68rem;}
+      .prop-wa{margin:0 8px 8px;padding:7px 6px;font-size:.72rem;}
+      .wa-long{display:none;}
+      .wa-short{display:inline;}
     }
   </style>
 </head>
@@ -1508,7 +1518,7 @@ function buildCardHTML(p) {
   const desc = cleanText(p.desc);
   const waText = encodeURIComponent('Hello GharKhojoNa, I am interested in ' + title + ' (' + p.price + ').');
   return `
-  <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-type="${p.type || ''}" data-cat="${(p.cat || 'buy').toLowerCase()}" data-badge="${(p.badge || '').toLowerCase()}" data-society="${p.society || ''}">
+  <div class="col-6 col-sm-6 col-lg-4 col-xl-3" data-type="${p.type || ''}" data-cat="${(p.cat || 'buy').toLowerCase()}" data-badge="${(p.badge || '').toLowerCase()}" data-society="${p.society || ''}">
     <div class="prop-card${luxe ? ' prop-card-luxe' : ''}">
       <div class="prop-img-wrap">
         <img src="${src}" alt="${title}" loading="lazy" decoding="async" onerror="safeImgOnError(this, '${FALLBACK_IMG}')">
